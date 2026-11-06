@@ -1,0 +1,30 @@
+[project]
+name = "dsci-598-capstone"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "numpy",
+    "pandas",
+    "scikit-learn",
+    "matplotlib",
+    "seaborn",
+    "ipykernel",
+    "pyarrow>=26.0.1",
+    "fastparquet>=2026.9.0",
+]
+
+[dependency-groups]
+dev = ["ipykernel", "pytest", "ruff"]
+
+# On Linux, get torch from PyTorch's CUDA 13.0 index. Everything else still
+# comes from PyPI because of explicit = true.
+[tool.uv.sources]
+torch = [{ index = "pytorch-cu130", marker = "sys_platform == 'linux'" }]
+torchvision = [{ index = "pytorch-cu130", marker = "sys_platform == 'linux'" }]
+
+[[tool.uv.index]]
+name = "pytorch-cu130"
+url = "https://download.pytorch.org/whl/cu130"
+explicit = true
