@@ -1,5 +1,11 @@
-# Fine-Tuning Privacy Filter for PII and PHI
+<div align="center">
+	<h2>Capstone Project</h2>
+	<h1>Fine-Tuning OpenAI Privacy Filter for PII and PHI Detection</h1>
+	<p><em>Inspired by OpenMed's Privacy Filter Nemotron v2 model <a href="https://huggingface.co/OpenMed/privacy-filter-nemotron-v2">[7]</a></em></p>
+	<p><em>M.S. in Artificial Intelligence Candidate | Maryville University | Expected December 2026</em></p>
+</div>
 
+## Project Scope
 This project aims to fine-tune OpenAI Privacy Filter (OPF) to detect more than 55 categories of Personally Identifiable Information (PII) and Protected Health Information (PHI) in synthetic text from the NVIDIA Nemotron-PII dataset [3]. The goal is to evaluate the fine-tuned model on the held-out test split and compare it with the base model. Training and evaluation are project goals; the data conversion described below is preparation, not model training [4] [5] [6].
 
 Gretel and AI4Privacy are possible secondary evaluation datasets if their labels can be mapped consistently [1] [2]. Presidio is another related PII-detection tool [8].
