@@ -3,5 +3,14 @@ __pycache__/
 .pytest_cache/
 .ruff_cache/
 .ipynb_checkpoints/
+notes/
+
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.gguf
+/models/**/*.bin
 
 models/references/privacy-filter-main

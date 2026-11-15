@@ -1,1 +1,0 @@
-Do we just change the classification head to 255 possible outputs? 
