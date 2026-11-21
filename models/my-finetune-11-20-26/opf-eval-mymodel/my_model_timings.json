@@ -1,0 +1,48 @@
+{
+  "config": {
+    "category_version": "opf_pii_phi_v1",
+    "checkpoint": "/workspace/ckpt",
+    "dataset": "/workspace/data/fine-tuning-files/test.jsonl",
+    "dataset_variant": "full",
+    "decode_mode": "viterbi",
+    "device": "cuda",
+    "eval_mode": "typed",
+    "n_ctx": 128000,
+    "prediction_write_workers": 8,
+    "preprocess_workers": 8,
+    "window_batch_size": 1
+  },
+  "counts": {
+    "examples": 100000,
+    "padded_window_tokens": 20902829,
+    "tokens": 20902829,
+    "window_tokens": 20902829,
+    "windows": 100000
+  },
+  "schema_version": "opf.eval.timings.v1",
+  "throughput_notes": {
+    "inference_only_formula": "tokens / (model_forward + score_stitch + decode + prediction_assembly)"
+  },
+  "throughput_tokens_per_second": {
+    "eval_total_with_write": 10272.892054427875,
+    "inference_only": 10797.376978442346,
+    "model_forward_only": 11217.261942115427
+  },
+  "timings_seconds": {
+    "decode": 28.897076911991462,
+    "eval_core_total": 2018.0701644669753,
+    "eval_total_with_write": 2034.7560248129303,
+    "input_pipeline": 31.428626406242984,
+    "metrics_accuracy": 11.166280954203103,
+    "metrics_finalize": 0.0008169139618985355,
+    "metrics_prepare": 38.92648206296144,
+    "metrics_total": 87.8160185990273,
+    "model_forward": 1863.451982120514,
+    "overall_wall": 2040.0688340549823,
+    "prediction_assembly": 8.679250792309176,
+    "prediction_write": 16.685860345955007,
+    "score_stitch": 34.889000623254105,
+    "startup": 2.5378820030018687,
+    "window_stage_wall": 1929.769609150011
+  }
+}
