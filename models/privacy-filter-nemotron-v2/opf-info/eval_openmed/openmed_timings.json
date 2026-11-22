@@ -1,0 +1,48 @@
+{
+  "config": {
+    "category_version": "nemotron_fine_v1",
+    "checkpoint": "openmed_ckpt",
+    "dataset": "data/fine-tuning-files/test.jsonl",
+    "dataset_variant": "full",
+    "decode_mode": "viterbi",
+    "device": "cuda",
+    "eval_mode": "typed",
+    "n_ctx": 128000,
+    "prediction_write_workers": 8,
+    "preprocess_workers": 8,
+    "window_batch_size": 1
+  },
+  "counts": {
+    "examples": 100000,
+    "padded_window_tokens": 20902829,
+    "tokens": 20902829,
+    "window_tokens": 20902829,
+    "windows": 100000
+  },
+  "schema_version": "opf.eval.timings.v1",
+  "throughput_notes": {
+    "inference_only_formula": "tokens / (model_forward + score_stitch + decode + prediction_assembly)"
+  },
+  "throughput_tokens_per_second": {
+    "eval_total_with_write": 10295.792951086534,
+    "inference_only": 10837.491680149502,
+    "model_forward_only": 11258.709513375092
+  },
+  "timings_seconds": {
+    "decode": 28.435696210013703,
+    "eval_core_total": 2013.7656458680285,
+    "eval_total_with_write": 2030.2301240230445,
+    "input_pipeline": 31.02786414666093,
+    "metrics_accuracy": 12.755580111872405,
+    "metrics_finalize": 0.0008275230065919459,
+    "metrics_prepare": 39.94775390601717,
+    "metrics_total": 89.94163142802427,
+    "model_forward": 1856.5919100379945,
+    "overall_wall": 2036.1630199569627,
+    "prediction_assembly": 8.664691653917544,
+    "prediction_write": 16.464478155015968,
+    "score_stitch": 35.059263521339744,
+    "startup": 3.1768514319555834,
+    "window_stage_wall": 1922.6790377059951
+  }
+}
