@@ -12,5 +12,5 @@ notes/
 *.onnx
 *.gguf
 /models/**/*.bin
-
+scripts/hf_smoke_test.py
 models/references/privacy-filter-main
