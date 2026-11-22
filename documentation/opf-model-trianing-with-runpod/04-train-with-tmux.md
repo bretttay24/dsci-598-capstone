@@ -16,7 +16,7 @@ tmux is a program that runs terminal sessions on the pod itself. A tmux session 
 | You stop the pod | Stops | Stops | Erased |
 | You terminate the pod | Stops | Stops | Erased |
 
-The files are erased when the pod stops because my pod has no volume, and the container disk is cleared when a pod stops [4]. The pod also keeps billing every second it is running, whether or not you are connected.
+The files are erased when the pod stops because my pod has no volume, and the container disk is cleared when a pod stops [3]. The pod also keeps billing every second it is running, whether or not you are connected.
 
 ### The tmux Commands I Use
 
@@ -65,12 +65,12 @@ opf train /workspace/data/fine-tuning-files/train.jsonl \
 - **No `--max-train-examples`.** The run uses all 100,000 training examples.
 - **`--max-validation-examples 10000`.** After each epoch, the model is scored on 10,000 test examples. Scoring does not train the model, so it is much faster than training.
 - **`--epochs 5`.** The model makes 5 full passes through the training data.
-- **`--learning-rate 1e-4` and `--weight-decay 0.0`.** These settings, along with the 5 epochs, follow the recipe that OpenMed published for a full fine-tune of OPF on the same Nemotron-PII data [2].
-- **`--output-param-dtype bf16`.** The trained weights are saved in 16-bit brain floating point (bf16), a number format that takes half the space of the usual 32-bit format. The OpenMed recipe also trained in bf16 [2].
+- **`--learning-rate 1e-4` and `--weight-decay 0.0`.** These settings, along with the 5 epochs, follow the recipe that OpenMed published for a full fine-tune of OPF on the same Nemotron-PII data [1].
+- **`--output-param-dtype bf16`.** The trained weights are saved in 16-bit brain floating point (bf16), a number format that takes half the space of the usual 32-bit format. The OpenMed recipe also trained in bf16 [1].
 - **`2>&1 | tee /workspace/train.log`.** `2>&1` sends error messages to the same place as normal output. `tee` shows the output on screen and also saves it to `train.log`, so the scores can be plotted later.
 
 > [!IMPORTANT]
-> Known limitation. I used test.jsonl as the validation dataset, so the same 10,000 test examples were scored after every epoch. The model never trained on them, but their scores were used to pick the best epoch. That means results on the full test set would be slightly optimistic. A cleaner setup holds out validation data from train.jsonl with --validation-split and leaves the test file untouched. For final results I plan to evaluate on the 90,000 test examples that were not used for validation.
+> Known limitation. I used test.jsonl as the validation dataset, so the same 10,000 test examples were scored after every epoch. The model never trained on them, but their scores were used to pick the best epoch. That means results on the full test set would be slightly optimistic. A cleaner setup holds out validation data from train.jsonl with --validation-split and leaves the test file untouched. The [evaluation guide](../opf-model-evaluation-with-runpod/README.md) explains how I account for this when scoring the model.
 
 ### Why 5 Epochs and Not 2
 
@@ -136,12 +136,11 @@ The pod has no volume, so everything must be copied off before the pod is stoppe
 | --- | --- |
 | `/workspace/ckpt/` | The trained model, including `config.json`, `model.safetensors`, `finetune_summary.json`, and `USAGE.txt` |
 | `/workspace/train.log` | Everything the training run printed, used for plotting |
-| Evaluation output files | Scores from the full test set, once those runs exist |
 
 There are two planned ways to copy them.
 
 - **VS Code.** Right-click a file or folder in the Explorer panel and choose **Download**. This saves to a Windows folder. Then move the files into the Windows Subsystem for Linux (WSL) project through File Explorer at `\\wsl.localhost\Ubuntu\home\...`.
-- **Secure Copy Protocol (SCP) from the WSL terminal.** SCP copies files over SSH. The exposed Transmission Control Protocol (TCP) connection supports it [3]. Replace `PORT` and `POD_IP` with the values from the pod's **Connect** tab.
+- **Secure Copy Protocol (SCP) from the WSL terminal.** SCP copies files over SSH. The exposed Transmission Control Protocol (TCP) connection supports it [2]. Replace `PORT` and `POD_IP` with the values from the pod's **Connect** tab.
 
 ```bash
 scp -P PORT -r root@POD_IP:/workspace/ckpt ./
@@ -153,36 +152,18 @@ The SCP commands use the WSL key, which is also saved in my Runpod account.
 > [!WARNING]
 > Check that the files arrived and that `model.safetensors` has a reasonable size before you stop the pod. After the pod stops, the files are gone.
 
-## 7. Evaluate on the Full Test Set
-
-> [!NOTE]
-> Placeholder. This part of the project is planned but not started.
-
-I plan to use the same A100 pod to score two models on all 100,000 test examples.
-
-- My best checkpoint from this training run
-- OpenMed's published `privacy-filter-nemotron-v2` model, which uses the same Nemotron label schema [1]
-
-Then I will copy the evaluation outputs to my computer, plot the results, and compare the two models. The first step will be reading the evaluation options.
-
-```bash
-opf eval --help
-```
-
-The commands for this section will be added once I run them.
-
-## 8. Stop the Pod
+## 7. Stop the Pod
 
 Only after the files are safely on your computer, go to the Runpod **Pods** page and terminate the pod. With no volume there is nothing left on the pod to keep, and a terminated pod stops all billing.
+
+If you plan to evaluate the model on the same pod, do that before you stop it. The [evaluation guide](../opf-model-evaluation-with-runpod/README.md) covers that step.
 
 [Back to the guide overview](README.md)
 
 ## References
 
-[1] OpenMed. (n.d.). *privacy-filter-nemotron-v2* [Model]. Hugging Face. https://huggingface.co/OpenMed/privacy-filter-nemotron-v2
+[1] OpenMed. (2026). *OpenMed/privacy-filter-nemotron: Fine-grained PII extraction with 55 categories* [Model]. Hugging Face. https://huggingface.co/OpenMed/privacy-filter-nemotron
 
-[2] OpenMed. (2026). *OpenMed/privacy-filter-nemotron: Fine-grained PII extraction with 55 categories* [Model]. Hugging Face. https://huggingface.co/OpenMed/privacy-filter-nemotron
+[2] Runpod. (n.d.-a). *Connect to a Pod with SSH*. Runpod Documentation. https://docs.runpod.io/pods/configuration/use-ssh
 
-[3] Runpod. (n.d.-a). *Connect to a Pod with SSH*. Runpod Documentation. https://docs.runpod.io/pods/configuration/use-ssh
-
-[4] Runpod. (n.d.-b). *Storage options*. Runpod Documentation. https://docs.runpod.io/pods/storage/types
+[3] Runpod. (n.d.-b). *Storage options*. Runpod Documentation. https://docs.runpod.io/pods/storage/types

@@ -10,10 +10,6 @@ The main deliverable is a fine-tuned model and an evaluation on the held-out tes
 ## Data
 
 - `data/nvidia-nemotron-pii/` is the primary dataset. It contains 100,000 synthetic English records. Its labels mark the exact text spans for more than 55 PII and PHI categories [3].
-- `data/gretel-pii-masking-en-v1/` is a possible secondary evaluation dataset [2].
-- `data/ai4privacy-pii-masking-openpii-1m/` is another possible secondary evaluation dataset [1].
-- The datasets in this project are synthetic. Do not describe them as real personal or health records.
-- Use a secondary dataset only if its labels can be mapped to the model's labels in a clear and consistent way.
 
 ## Project Layout
 
@@ -21,13 +17,50 @@ The main deliverable is a fine-tuned model and an evaluation on the held-out tes
 .
 ├── data/
 │   ├── nvidia-nemotron-pii/
-│   ├── gretel-pii-masking-en-v1/
-│   ├── ai4privacy-pii-masking-openpii-1m/
+├── documentation/
+│   ├── converting-model-formats/
+│   ├── opf-model-evaluation-with-runpod/
+│   ├── opf-model-trianing-with-runpod/
+│   ├── hugging-face-models-evals/
+│   └── integrating-privacy-filter-with-presidio/
 ├── models/
+│   ├── base-privacy-filter/
+│   │   └── original/
+│   ├── opf_pii_phi_v1/
+│   │   ├── hf/
+│   │   └── opf-info/
+│   ├── privacy-filter-nemotron-v2/
+│   │   ├── hf/
+│   │   └── opf-info/
 │   └── references/
 │       └── privacy-filter-main/
-└── notes/
+├── notes/
+└── scripts/
 ```
+
+## Models
+
+Each model can be stored in two formats. The Hugging Face Transformers format is used by the Transformers library and the Hugging Face hub. The opf format is used by OpenAI's `opf` tool for `opf train`, `opf eval`, and `opf redact`. The two formats hold the same weights in a different layout.
+
+- `models/opf_pii_phi_v1/` is my fine-tuned model. It is published on Hugging Face as `bretttay24/opf_pii_phi_v1`.
+- `models/privacy-filter-nemotron-v2/` is OpenMed v2, the published model I compare against [7].
+- In both model folders, `hf/` holds the Transformers format. `opf-info/` holds the opf format, with the checkpoint in `opf-info/ckpt/` and the training log or evaluation outputs next to it.
+- `models/base-privacy-filter/` is OpenAI's base model from Hugging Face, kept for reference [6]. The Transformers files are at the top of the folder and the opf files are in `original/`. Having both formats of one model is how the conversion scripts in `scripts/` were proven exact.
+- `models/references/privacy-filter-main/` is OpenAI's Privacy Filter source code from GitHub. It holds no model weights. The Model and Training Source section below explains how to use it.
+- OpenMed v2's Transformers file stores its attention sinks in opf's base-2 units instead of the natural-log units Transformers expects. Use its converted opf checkpoint in `opf-info/ckpt/` for `opf eval`.
+- The large `.safetensors` weight files are not stored in git.
+
+## Documentation
+
+The `documentation/` folder holds procedural how-to guides that I and others can follow. Each guide folder has a `README.md` that explains the concepts, why they matter, and how the guides fit together. The `README.md` has no commands or step-by-step procedures. Those belong in the individual guide files. Write and edit these files with the Markdown skill in [.github/skills/write-markdown-documentation](.github/skills/write-markdown-documentation/SKILL.md).
+
+| Path | Description |
+| --- | --- |
+| [opf-model-trianing-with-runpod](documentation/opf-model-trianing-with-runpod/README.md) | Fine-tuning the model with `opf train` on a rented Runpod graphics processing unit |
+| [converting-model-formats](documentation/converting-model-formats/README.md) | Converting checkpoints between opf and Transformers formats |
+| [opf-model-evaluation-with-runpod](documentation/opf-model-evaluation-with-runpod/README.md) | Scoring my model and OpenMed v2 on the test split with `opf eval` |
+| `hugging-face-models-evals/` | Planned and still empty |
+| `integrating-privacy-filter-with-presidio/` | Planned and still empty |
 
 ## Model and Training Source
 

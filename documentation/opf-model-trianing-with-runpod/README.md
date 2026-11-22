@@ -3,13 +3,13 @@
 This guide shows how I fine-tuned the OpenAI Privacy Filter (OPF) model on a rented cloud computer from Runpod. I controlled everything from Visual Studio Code (VS Code) on my own laptop. 
 
 > [!NOTE]
-> This is a growing project. The setup, smoke test, and full training steps are documented. The download, evaluation, and analysis sections are placeholders that I will fill in as the project moves forward.
+> This is a growing project. The setup, smoke test, and full training steps are documented. The download and analysis sections are placeholders that I will fill in as the project moves forward. Evaluation has its own guide, [Evaluating the Models on Runpod](../opf-model-evaluation-with-runpod/README.md).
 
 ## What the Project Does
 
 OPF is an open model from OpenAI. It finds and masks personally identifiable information (PII) in text, such as names, email addresses, and phone numbers [1]. The model has 1.5 billion parameters in total, but only about 50 million of them are active for each piece of text it reads [1].
 
-Fine-tuning means taking a model that is already trained and training it a little more on your own labeled examples. In this project I fine-tuned OPF on the Nemotron-PII dataset from NVIDIA [3]. The dataset is fully synthetic, so it contains no real personal data. I used a custom label file so the model learns the 55 fine-grained PII categories in that dataset instead of its 8 default categories [1].
+Fine-tuning means taking a model that is already trained and training it a little more on your own labeled examples. In this project I fine-tuned OPF on the Nemotron-PII dataset from NVIDIA [2]. The dataset is fully synthetic, so it contains no real personal data. I used a custom label file so the model learns the 55 fine-grained PII categories in that dataset instead of its 8 default categories [1].
 
 ## Why a Cloud GPU
 
@@ -47,7 +47,7 @@ Secure Shell (SSH) is the secure connection between the two machines. A pod is R
 | [01-create-pod.md](01-create-pod.md) | Make an SSH key, add it to Runpod, and deploy a GPU pod |
 | [02-connect-vscode.md](02-connect-vscode.md) | Install the Remote - SSH extension, connect VS Code to the pod, and open `/workspace` |
 | [03-setup-and-smoke-test.md](03-setup-and-smoke-test.md) | Check the GPU, install OPF, add the data, and run a small test training job |
-| [04-train-with-tmux.md](04-train-with-tmux.md) | Run the full training inside a terminal multiplexer (tmux) session, monitor it, and plan the download and evaluation |
+| [04-train-with-tmux.md](04-train-with-tmux.md) | Run the full training inside a terminal multiplexer (tmux) session, monitor it, and copy the results to my computer |
 
 The screenshots live in the `images` folder next to these files.
 
@@ -107,14 +107,11 @@ opf train /workspace/data/fine-tuning-files/train.jsonl \
 - [x] Start the full 5-epoch training run
 - [ ] Download the trained model and training log
 - [ ] Plot training and validation curves
-- [ ] Evaluate my best model on the full 100,000-example test set
-- [ ] Evaluate the published OpenMed privacy-filter-nemotron-v2 model on the same test set [2]
-- [ ] Compare the two models and analyze the results
+
+The evaluation of the trained model is tracked in the [evaluation guide](../opf-model-evaluation-with-runpod/README.md).
 
 ## References
 
 [1] OpenAI. (n.d.). *OpenAI Privacy Filter* [Computer software]. GitHub. https://github.com/openai/privacy-filter
 
-[2] OpenMed. (n.d.). *privacy-filter-nemotron-v2* [Model]. Hugging Face. https://huggingface.co/OpenMed/privacy-filter-nemotron-v2
-
-[3] Steier, A., Manoel, A., Haushalter, A., & Van Segbroeck, M. (2025). *Nemotron-PII: Synthesized data for privacy-preserving AI* [Data set]. NVIDIA. https://huggingface.co/datasets/nvidia/Nemotron-PII
+[2] Steier, A., Manoel, A., Haushalter, A., & Van Segbroeck, M. (2025). *Nemotron-PII: Synthesized data for privacy-preserving AI* [Data set]. NVIDIA. https://huggingface.co/datasets/nvidia/Nemotron-PII

@@ -1,0 +1,2116 @@
+{
+  "base_repo": "openai/privacy-filter",
+  "verified_exact": true,
+  "uncertain_constant_tensors": [],
+  "head_dim": 64,
+  "hf_key_order": [
+    "model.layers.0.self_attn.sinks",
+    "model.layers.1.self_attn.sinks",
+    "model.layers.2.self_attn.sinks",
+    "model.layers.3.self_attn.sinks",
+    "model.layers.4.self_attn.sinks",
+    "model.layers.5.self_attn.sinks",
+    "model.layers.6.self_attn.sinks",
+    "model.layers.7.self_attn.sinks",
+    "model.embed_tokens.weight",
+    "model.layers.0.input_layernorm.weight",
+    "model.layers.0.mlp.experts.down_proj",
+    "model.layers.0.mlp.experts.down_proj_bias",
+    "model.layers.0.mlp.experts.gate_up_proj",
+    "model.layers.0.mlp.experts.gate_up_proj_bias",
+    "model.layers.0.mlp.router.bias",
+    "model.layers.0.mlp.router.weight",
+    "model.layers.0.post_attention_layernorm.weight",
+    "model.layers.0.self_attn.k_proj.bias",
+    "model.layers.0.self_attn.k_proj.weight",
+    "model.layers.0.self_attn.o_proj.bias",
+    "model.layers.0.self_attn.o_proj.weight",
+    "model.layers.0.self_attn.q_proj.bias",
+    "model.layers.0.self_attn.q_proj.weight",
+    "model.layers.0.self_attn.v_proj.bias",
+    "model.layers.0.self_attn.v_proj.weight",
+    "model.layers.1.input_layernorm.weight",
+    "model.layers.1.mlp.experts.down_proj",
+    "model.layers.1.mlp.experts.down_proj_bias",
+    "model.layers.1.mlp.experts.gate_up_proj",
+    "model.layers.1.mlp.experts.gate_up_proj_bias",
+    "model.layers.1.mlp.router.bias",
+    "model.layers.1.mlp.router.weight",
+    "model.layers.1.post_attention_layernorm.weight",
+    "model.layers.1.self_attn.k_proj.bias",
+    "model.layers.1.self_attn.k_proj.weight",
+    "model.layers.1.self_attn.o_proj.bias",
+    "model.layers.1.self_attn.o_proj.weight",
+    "model.layers.1.self_attn.q_proj.bias",
+    "model.layers.1.self_attn.q_proj.weight",
+    "model.layers.1.self_attn.v_proj.bias",
+    "model.layers.1.self_attn.v_proj.weight",
+    "model.layers.2.input_layernorm.weight",
+    "model.layers.2.mlp.experts.down_proj",
+    "model.layers.2.mlp.experts.down_proj_bias",
+    "model.layers.2.mlp.experts.gate_up_proj",
+    "model.layers.2.mlp.experts.gate_up_proj_bias",
+    "model.layers.2.mlp.router.bias",
+    "model.layers.2.mlp.router.weight",
+    "model.layers.2.post_attention_layernorm.weight",
+    "model.layers.2.self_attn.k_proj.bias",
+    "model.layers.2.self_attn.k_proj.weight",
+    "model.layers.2.self_attn.o_proj.bias",
+    "model.layers.2.self_attn.o_proj.weight",
+    "model.layers.2.self_attn.q_proj.bias",
+    "model.layers.2.self_attn.q_proj.weight",
+    "model.layers.2.self_attn.v_proj.bias",
+    "model.layers.2.self_attn.v_proj.weight",
+    "model.layers.3.input_layernorm.weight",
+    "model.layers.3.mlp.experts.down_proj",
+    "model.layers.3.mlp.experts.down_proj_bias",
+    "model.layers.3.mlp.experts.gate_up_proj",
+    "model.layers.3.mlp.experts.gate_up_proj_bias",
+    "model.layers.3.mlp.router.bias",
+    "model.layers.3.mlp.router.weight",
+    "model.layers.3.post_attention_layernorm.weight",
+    "model.layers.3.self_attn.k_proj.bias",
+    "model.layers.3.self_attn.k_proj.weight",
+    "model.layers.3.self_attn.o_proj.bias",
+    "model.layers.3.self_attn.o_proj.weight",
+    "model.layers.3.self_attn.q_proj.bias",
+    "model.layers.3.self_attn.q_proj.weight",
+    "model.layers.3.self_attn.v_proj.bias",
+    "model.layers.3.self_attn.v_proj.weight",
+    "model.layers.4.input_layernorm.weight",
+    "model.layers.4.mlp.experts.down_proj",
+    "model.layers.4.mlp.experts.down_proj_bias",
+    "model.layers.4.mlp.experts.gate_up_proj",
+    "model.layers.4.mlp.experts.gate_up_proj_bias",
+    "model.layers.4.mlp.router.bias",
+    "model.layers.4.mlp.router.weight",
+    "model.layers.4.post_attention_layernorm.weight",
+    "model.layers.4.self_attn.k_proj.bias",
+    "model.layers.4.self_attn.k_proj.weight",
+    "model.layers.4.self_attn.o_proj.bias",
+    "model.layers.4.self_attn.o_proj.weight",
+    "model.layers.4.self_attn.q_proj.bias",
+    "model.layers.4.self_attn.q_proj.weight",
+    "model.layers.4.self_attn.v_proj.bias",
+    "model.layers.4.self_attn.v_proj.weight",
+    "model.layers.5.input_layernorm.weight",
+    "model.layers.5.mlp.experts.down_proj",
+    "model.layers.5.mlp.experts.down_proj_bias",
+    "model.layers.5.mlp.experts.gate_up_proj",
+    "model.layers.5.mlp.experts.gate_up_proj_bias",
+    "model.layers.5.mlp.router.bias",
+    "model.layers.5.mlp.router.weight",
+    "model.layers.5.post_attention_layernorm.weight",
+    "model.layers.5.self_attn.k_proj.bias",
+    "model.layers.5.self_attn.k_proj.weight",
+    "model.layers.5.self_attn.o_proj.bias",
+    "model.layers.5.self_attn.o_proj.weight",
+    "model.layers.5.self_attn.q_proj.bias",
+    "model.layers.5.self_attn.q_proj.weight",
+    "model.layers.5.self_attn.v_proj.bias",
+    "model.layers.5.self_attn.v_proj.weight",
+    "model.layers.6.input_layernorm.weight",
+    "model.layers.6.mlp.experts.down_proj",
+    "model.layers.6.mlp.experts.down_proj_bias",
+    "model.layers.6.mlp.experts.gate_up_proj",
+    "model.layers.6.mlp.experts.gate_up_proj_bias",
+    "model.layers.6.mlp.router.bias",
+    "model.layers.6.mlp.router.weight",
+    "model.layers.6.post_attention_layernorm.weight",
+    "model.layers.6.self_attn.k_proj.bias",
+    "model.layers.6.self_attn.k_proj.weight",
+    "model.layers.6.self_attn.o_proj.bias",
+    "model.layers.6.self_attn.o_proj.weight",
+    "model.layers.6.self_attn.q_proj.bias",
+    "model.layers.6.self_attn.q_proj.weight",
+    "model.layers.6.self_attn.v_proj.bias",
+    "model.layers.6.self_attn.v_proj.weight",
+    "model.layers.7.input_layernorm.weight",
+    "model.layers.7.mlp.experts.down_proj",
+    "model.layers.7.mlp.experts.down_proj_bias",
+    "model.layers.7.mlp.experts.gate_up_proj",
+    "model.layers.7.mlp.experts.gate_up_proj_bias",
+    "model.layers.7.mlp.router.bias",
+    "model.layers.7.mlp.router.weight",
+    "model.layers.7.post_attention_layernorm.weight",
+    "model.layers.7.self_attn.k_proj.bias",
+    "model.layers.7.self_attn.k_proj.weight",
+    "model.layers.7.self_attn.o_proj.bias",
+    "model.layers.7.self_attn.o_proj.weight",
+    "model.layers.7.self_attn.q_proj.bias",
+    "model.layers.7.self_attn.q_proj.weight",
+    "model.layers.7.self_attn.v_proj.bias",
+    "model.layers.7.self_attn.v_proj.weight",
+    "model.norm.weight",
+    "score.bias",
+    "score.weight"
+  ],
+  "mapping": {
+    "model.layers.0.self_attn.sinks": {
+      "transpose": false,
+      "slice": null,
+      "post": "mul_ln2_f32",
+      "source": "block.0.attn.sinks",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "F32",
+      "target_shape": [
+        14
+      ]
+    },
+    "model.layers.1.self_attn.sinks": {
+      "transpose": false,
+      "slice": null,
+      "post": "mul_ln2_f32",
+      "source": "block.1.attn.sinks",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "F32",
+      "target_shape": [
+        14
+      ]
+    },
+    "model.layers.2.self_attn.sinks": {
+      "transpose": false,
+      "slice": null,
+      "post": "mul_ln2_f32",
+      "source": "block.2.attn.sinks",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "F32",
+      "target_shape": [
+        14
+      ]
+    },
+    "model.layers.3.self_attn.sinks": {
+      "transpose": false,
+      "slice": null,
+      "post": "mul_ln2_f32",
+      "source": "block.3.attn.sinks",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "F32",
+      "target_shape": [
+        14
+      ]
+    },
+    "model.layers.4.self_attn.sinks": {
+      "transpose": false,
+      "slice": null,
+      "post": "mul_ln2_f32",
+      "source": "block.4.attn.sinks",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "F32",
+      "target_shape": [
+        14
+      ]
+    },
+    "model.layers.5.self_attn.sinks": {
+      "transpose": false,
+      "slice": null,
+      "post": "mul_ln2_f32",
+      "source": "block.5.attn.sinks",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "F32",
+      "target_shape": [
+        14
+      ]
+    },
+    "model.layers.6.self_attn.sinks": {
+      "transpose": false,
+      "slice": null,
+      "post": "mul_ln2_f32",
+      "source": "block.6.attn.sinks",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "F32",
+      "target_shape": [
+        14
+      ]
+    },
+    "model.layers.7.self_attn.sinks": {
+      "transpose": false,
+      "slice": null,
+      "post": "mul_ln2_f32",
+      "source": "block.7.attn.sinks",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "F32",
+      "target_shape": [
+        14
+      ]
+    },
+    "model.embed_tokens.weight": {
+      "transpose": false,
+      "slice": null,
+      "post": null,
+      "source": "embedding.weight",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        200064,
+        640
+      ]
+    },
+    "model.layers.0.input_layernorm.weight": {
+      "transpose": false,
+      "slice": null,
+      "post": null,
+      "source": "block.0.attn.norm.scale",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        640
+      ]
+    },
+    "model.layers.0.mlp.experts.down_proj": {
+      "transpose": false,
+      "slice": null,
+      "post": null,
+      "source": "block.0.mlp.out.weight",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        128,
+        640,
+        640
+      ]
+    },
+    "model.layers.0.mlp.experts.down_proj_bias": {
+      "transpose": false,
+      "slice": null,
+      "post": null,
+      "source": "block.0.mlp.out.bias",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        128,
+        640
+      ]
+    },
+    "model.layers.0.mlp.experts.gate_up_proj": {
+      "transpose": false,
+      "slice": null,
+      "post": null,
+      "source": "block.0.mlp.swiglu.weight",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        128,
+        640,
+        1280
+      ]
+    },
+    "model.layers.0.mlp.experts.gate_up_proj_bias": {
+      "transpose": false,
+      "slice": null,
+      "post": null,
+      "source": "block.0.mlp.swiglu.bias",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        128,
+        1280
+      ]
+    },
+    "model.layers.0.mlp.router.bias": {
+      "transpose": false,
+      "slice": null,
+      "post": null,
+      "source": "block.0.mlp.gate.bias",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        128
+      ]
+    },
+    "model.layers.0.mlp.router.weight": {
+      "transpose": false,
+      "slice": null,
+      "post": null,
+      "source": "block.0.mlp.gate.weight",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        128,
+        640
+      ]
+    },
+    "model.layers.0.post_attention_layernorm.weight": {
+      "transpose": false,
+      "slice": null,
+      "post": null,
+      "source": "block.0.mlp.norm.scale",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        640
+      ]
+    },
+    "model.layers.0.self_attn.k_proj.bias": {
+      "transpose": false,
+      "slice": [
+        896,
+        1024
+      ],
+      "post": null,
+      "source": "block.0.attn.qkv.bias",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        128
+      ]
+    },
+    "model.layers.0.self_attn.k_proj.weight": {
+      "transpose": false,
+      "slice": [
+        896,
+        1024
+      ],
+      "post": null,
+      "source": "block.0.attn.qkv.weight",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        128,
+        640
+      ]
+    },
+    "model.layers.0.self_attn.o_proj.bias": {
+      "transpose": false,
+      "slice": null,
+      "post": null,
+      "source": "block.0.attn.out.bias",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        640
+      ]
+    },
+    "model.layers.0.self_attn.o_proj.weight": {
+      "transpose": false,
+      "slice": null,
+      "post": null,
+      "source": "block.0.attn.out.weight",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        640,
+        896
+      ]
+    },
+    "model.layers.0.self_attn.q_proj.bias": {
+      "transpose": false,
+      "slice": [
+        0,
+        896
+      ],
+      "post": null,
+      "source": "block.0.attn.qkv.bias",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        896
+      ]
+    },
+    "model.layers.0.self_attn.q_proj.weight": {
+      "transpose": false,
+      "slice": [
+        0,
+        896
+      ],
+      "post": null,
+      "source": "block.0.attn.qkv.weight",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        896,
+        640
+      ]
+    },
+    "model.layers.0.self_attn.v_proj.bias": {
+      "transpose": false,
+      "slice": [
+        1024,
+        1152
+      ],
+      "post": null,
+      "source": "block.0.attn.qkv.bias",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        128
+      ]
+    },
+    "model.layers.0.self_attn.v_proj.weight": {
+      "transpose": false,
+      "slice": [
+        1024,
+        1152
+      ],
+      "post": null,
+      "source": "block.0.attn.qkv.weight",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        128,
+        640
+      ]
+    },
+    "model.layers.1.input_layernorm.weight": {
+      "transpose": false,
+      "slice": null,
+      "post": null,
+      "source": "block.1.attn.norm.scale",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        640
+      ]
+    },
+    "model.layers.1.mlp.experts.down_proj": {
+      "transpose": false,
+      "slice": null,
+      "post": null,
+      "source": "block.1.mlp.out.weight",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        128,
+        640,
+        640
+      ]
+    },
+    "model.layers.1.mlp.experts.down_proj_bias": {
+      "transpose": false,
+      "slice": null,
+      "post": null,
+      "source": "block.1.mlp.out.bias",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        128,
+        640
+      ]
+    },
+    "model.layers.1.mlp.experts.gate_up_proj": {
+      "transpose": false,
+      "slice": null,
+      "post": null,
+      "source": "block.1.mlp.swiglu.weight",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        128,
+        640,
+        1280
+      ]
+    },
+    "model.layers.1.mlp.experts.gate_up_proj_bias": {
+      "transpose": false,
+      "slice": null,
+      "post": null,
+      "source": "block.1.mlp.swiglu.bias",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        128,
+        1280
+      ]
+    },
+    "model.layers.1.mlp.router.bias": {
+      "transpose": false,
+      "slice": null,
+      "post": null,
+      "source": "block.1.mlp.gate.bias",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        128
+      ]
+    },
+    "model.layers.1.mlp.router.weight": {
+      "transpose": false,
+      "slice": null,
+      "post": null,
+      "source": "block.1.mlp.gate.weight",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        128,
+        640
+      ]
+    },
+    "model.layers.1.post_attention_layernorm.weight": {
+      "transpose": false,
+      "slice": null,
+      "post": null,
+      "source": "block.1.mlp.norm.scale",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        640
+      ]
+    },
+    "model.layers.1.self_attn.k_proj.bias": {
+      "transpose": false,
+      "slice": [
+        896,
+        1024
+      ],
+      "post": null,
+      "source": "block.1.attn.qkv.bias",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        128
+      ]
+    },
+    "model.layers.1.self_attn.k_proj.weight": {
+      "transpose": false,
+      "slice": [
+        896,
+        1024
+      ],
+      "post": null,
+      "source": "block.1.attn.qkv.weight",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        128,
+        640
+      ]
+    },
+    "model.layers.1.self_attn.o_proj.bias": {
+      "transpose": false,
+      "slice": null,
+      "post": null,
+      "source": "block.1.attn.out.bias",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        640
+      ]
+    },
+    "model.layers.1.self_attn.o_proj.weight": {
+      "transpose": false,
+      "slice": null,
+      "post": null,
+      "source": "block.1.attn.out.weight",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        640,
+        896
+      ]
+    },
+    "model.layers.1.self_attn.q_proj.bias": {
+      "transpose": false,
+      "slice": [
+        0,
+        896
+      ],
+      "post": null,
+      "source": "block.1.attn.qkv.bias",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        896
+      ]
+    },
+    "model.layers.1.self_attn.q_proj.weight": {
+      "transpose": false,
+      "slice": [
+        0,
+        896
+      ],
+      "post": null,
+      "source": "block.1.attn.qkv.weight",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        896,
+        640
+      ]
+    },
+    "model.layers.1.self_attn.v_proj.bias": {
+      "transpose": false,
+      "slice": [
+        1024,
+        1152
+      ],
+      "post": null,
+      "source": "block.1.attn.qkv.bias",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        128
+      ]
+    },
+    "model.layers.1.self_attn.v_proj.weight": {
+      "transpose": false,
+      "slice": [
+        1024,
+        1152
+      ],
+      "post": null,
+      "source": "block.1.attn.qkv.weight",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        128,
+        640
+      ]
+    },
+    "model.layers.2.input_layernorm.weight": {
+      "transpose": false,
+      "slice": null,
+      "post": null,
+      "source": "block.2.attn.norm.scale",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        640
+      ]
+    },
+    "model.layers.2.mlp.experts.down_proj": {
+      "transpose": false,
+      "slice": null,
+      "post": null,
+      "source": "block.2.mlp.out.weight",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        128,
+        640,
+        640
+      ]
+    },
+    "model.layers.2.mlp.experts.down_proj_bias": {
+      "transpose": false,
+      "slice": null,
+      "post": null,
+      "source": "block.2.mlp.out.bias",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        128,
+        640
+      ]
+    },
+    "model.layers.2.mlp.experts.gate_up_proj": {
+      "transpose": false,
+      "slice": null,
+      "post": null,
+      "source": "block.2.mlp.swiglu.weight",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        128,
+        640,
+        1280
+      ]
+    },
+    "model.layers.2.mlp.experts.gate_up_proj_bias": {
+      "transpose": false,
+      "slice": null,
+      "post": null,
+      "source": "block.2.mlp.swiglu.bias",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        128,
+        1280
+      ]
+    },
+    "model.layers.2.mlp.router.bias": {
+      "transpose": false,
+      "slice": null,
+      "post": null,
+      "source": "block.2.mlp.gate.bias",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        128
+      ]
+    },
+    "model.layers.2.mlp.router.weight": {
+      "transpose": false,
+      "slice": null,
+      "post": null,
+      "source": "block.2.mlp.gate.weight",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        128,
+        640
+      ]
+    },
+    "model.layers.2.post_attention_layernorm.weight": {
+      "transpose": false,
+      "slice": null,
+      "post": null,
+      "source": "block.2.mlp.norm.scale",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        640
+      ]
+    },
+    "model.layers.2.self_attn.k_proj.bias": {
+      "transpose": false,
+      "slice": [
+        896,
+        1024
+      ],
+      "post": null,
+      "source": "block.2.attn.qkv.bias",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        128
+      ]
+    },
+    "model.layers.2.self_attn.k_proj.weight": {
+      "transpose": false,
+      "slice": [
+        896,
+        1024
+      ],
+      "post": null,
+      "source": "block.2.attn.qkv.weight",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        128,
+        640
+      ]
+    },
+    "model.layers.2.self_attn.o_proj.bias": {
+      "transpose": false,
+      "slice": null,
+      "post": null,
+      "source": "block.2.attn.out.bias",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        640
+      ]
+    },
+    "model.layers.2.self_attn.o_proj.weight": {
+      "transpose": false,
+      "slice": null,
+      "post": null,
+      "source": "block.2.attn.out.weight",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        640,
+        896
+      ]
+    },
+    "model.layers.2.self_attn.q_proj.bias": {
+      "transpose": false,
+      "slice": [
+        0,
+        896
+      ],
+      "post": null,
+      "source": "block.2.attn.qkv.bias",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        896
+      ]
+    },
+    "model.layers.2.self_attn.q_proj.weight": {
+      "transpose": false,
+      "slice": [
+        0,
+        896
+      ],
+      "post": null,
+      "source": "block.2.attn.qkv.weight",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        896,
+        640
+      ]
+    },
+    "model.layers.2.self_attn.v_proj.bias": {
+      "transpose": false,
+      "slice": [
+        1024,
+        1152
+      ],
+      "post": null,
+      "source": "block.2.attn.qkv.bias",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        128
+      ]
+    },
+    "model.layers.2.self_attn.v_proj.weight": {
+      "transpose": false,
+      "slice": [
+        1024,
+        1152
+      ],
+      "post": null,
+      "source": "block.2.attn.qkv.weight",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        128,
+        640
+      ]
+    },
+    "model.layers.3.input_layernorm.weight": {
+      "transpose": false,
+      "slice": null,
+      "post": null,
+      "source": "block.3.attn.norm.scale",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        640
+      ]
+    },
+    "model.layers.3.mlp.experts.down_proj": {
+      "transpose": false,
+      "slice": null,
+      "post": null,
+      "source": "block.3.mlp.out.weight",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        128,
+        640,
+        640
+      ]
+    },
+    "model.layers.3.mlp.experts.down_proj_bias": {
+      "transpose": false,
+      "slice": null,
+      "post": null,
+      "source": "block.3.mlp.out.bias",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        128,
+        640
+      ]
+    },
+    "model.layers.3.mlp.experts.gate_up_proj": {
+      "transpose": false,
+      "slice": null,
+      "post": null,
+      "source": "block.3.mlp.swiglu.weight",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        128,
+        640,
+        1280
+      ]
+    },
+    "model.layers.3.mlp.experts.gate_up_proj_bias": {
+      "transpose": false,
+      "slice": null,
+      "post": null,
+      "source": "block.3.mlp.swiglu.bias",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        128,
+        1280
+      ]
+    },
+    "model.layers.3.mlp.router.bias": {
+      "transpose": false,
+      "slice": null,
+      "post": null,
+      "source": "block.3.mlp.gate.bias",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        128
+      ]
+    },
+    "model.layers.3.mlp.router.weight": {
+      "transpose": false,
+      "slice": null,
+      "post": null,
+      "source": "block.3.mlp.gate.weight",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        128,
+        640
+      ]
+    },
+    "model.layers.3.post_attention_layernorm.weight": {
+      "transpose": false,
+      "slice": null,
+      "post": null,
+      "source": "block.3.mlp.norm.scale",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        640
+      ]
+    },
+    "model.layers.3.self_attn.k_proj.bias": {
+      "transpose": false,
+      "slice": [
+        896,
+        1024
+      ],
+      "post": null,
+      "source": "block.3.attn.qkv.bias",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        128
+      ]
+    },
+    "model.layers.3.self_attn.k_proj.weight": {
+      "transpose": false,
+      "slice": [
+        896,
+        1024
+      ],
+      "post": null,
+      "source": "block.3.attn.qkv.weight",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        128,
+        640
+      ]
+    },
+    "model.layers.3.self_attn.o_proj.bias": {
+      "transpose": false,
+      "slice": null,
+      "post": null,
+      "source": "block.3.attn.out.bias",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        640
+      ]
+    },
+    "model.layers.3.self_attn.o_proj.weight": {
+      "transpose": false,
+      "slice": null,
+      "post": null,
+      "source": "block.3.attn.out.weight",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        640,
+        896
+      ]
+    },
+    "model.layers.3.self_attn.q_proj.bias": {
+      "transpose": false,
+      "slice": [
+        0,
+        896
+      ],
+      "post": null,
+      "source": "block.3.attn.qkv.bias",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        896
+      ]
+    },
+    "model.layers.3.self_attn.q_proj.weight": {
+      "transpose": false,
+      "slice": [
+        0,
+        896
+      ],
+      "post": null,
+      "source": "block.3.attn.qkv.weight",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        896,
+        640
+      ]
+    },
+    "model.layers.3.self_attn.v_proj.bias": {
+      "transpose": false,
+      "slice": [
+        1024,
+        1152
+      ],
+      "post": null,
+      "source": "block.3.attn.qkv.bias",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        128
+      ]
+    },
+    "model.layers.3.self_attn.v_proj.weight": {
+      "transpose": false,
+      "slice": [
+        1024,
+        1152
+      ],
+      "post": null,
+      "source": "block.3.attn.qkv.weight",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        128,
+        640
+      ]
+    },
+    "model.layers.4.input_layernorm.weight": {
+      "transpose": false,
+      "slice": null,
+      "post": null,
+      "source": "block.4.attn.norm.scale",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        640
+      ]
+    },
+    "model.layers.4.mlp.experts.down_proj": {
+      "transpose": false,
+      "slice": null,
+      "post": null,
+      "source": "block.4.mlp.out.weight",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        128,
+        640,
+        640
+      ]
+    },
+    "model.layers.4.mlp.experts.down_proj_bias": {
+      "transpose": false,
+      "slice": null,
+      "post": null,
+      "source": "block.4.mlp.out.bias",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        128,
+        640
+      ]
+    },
+    "model.layers.4.mlp.experts.gate_up_proj": {
+      "transpose": false,
+      "slice": null,
+      "post": null,
+      "source": "block.4.mlp.swiglu.weight",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        128,
+        640,
+        1280
+      ]
+    },
+    "model.layers.4.mlp.experts.gate_up_proj_bias": {
+      "transpose": false,
+      "slice": null,
+      "post": null,
+      "source": "block.4.mlp.swiglu.bias",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        128,
+        1280
+      ]
+    },
+    "model.layers.4.mlp.router.bias": {
+      "transpose": false,
+      "slice": null,
+      "post": null,
+      "source": "block.4.mlp.gate.bias",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        128
+      ]
+    },
+    "model.layers.4.mlp.router.weight": {
+      "transpose": false,
+      "slice": null,
+      "post": null,
+      "source": "block.4.mlp.gate.weight",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        128,
+        640
+      ]
+    },
+    "model.layers.4.post_attention_layernorm.weight": {
+      "transpose": false,
+      "slice": null,
+      "post": null,
+      "source": "block.4.mlp.norm.scale",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        640
+      ]
+    },
+    "model.layers.4.self_attn.k_proj.bias": {
+      "transpose": false,
+      "slice": [
+        896,
+        1024
+      ],
+      "post": null,
+      "source": "block.4.attn.qkv.bias",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        128
+      ]
+    },
+    "model.layers.4.self_attn.k_proj.weight": {
+      "transpose": false,
+      "slice": [
+        896,
+        1024
+      ],
+      "post": null,
+      "source": "block.4.attn.qkv.weight",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        128,
+        640
+      ]
+    },
+    "model.layers.4.self_attn.o_proj.bias": {
+      "transpose": false,
+      "slice": null,
+      "post": null,
+      "source": "block.4.attn.out.bias",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        640
+      ]
+    },
+    "model.layers.4.self_attn.o_proj.weight": {
+      "transpose": false,
+      "slice": null,
+      "post": null,
+      "source": "block.4.attn.out.weight",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        640,
+        896
+      ]
+    },
+    "model.layers.4.self_attn.q_proj.bias": {
+      "transpose": false,
+      "slice": [
+        0,
+        896
+      ],
+      "post": null,
+      "source": "block.4.attn.qkv.bias",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        896
+      ]
+    },
+    "model.layers.4.self_attn.q_proj.weight": {
+      "transpose": false,
+      "slice": [
+        0,
+        896
+      ],
+      "post": null,
+      "source": "block.4.attn.qkv.weight",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        896,
+        640
+      ]
+    },
+    "model.layers.4.self_attn.v_proj.bias": {
+      "transpose": false,
+      "slice": [
+        1024,
+        1152
+      ],
+      "post": null,
+      "source": "block.4.attn.qkv.bias",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        128
+      ]
+    },
+    "model.layers.4.self_attn.v_proj.weight": {
+      "transpose": false,
+      "slice": [
+        1024,
+        1152
+      ],
+      "post": null,
+      "source": "block.4.attn.qkv.weight",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        128,
+        640
+      ]
+    },
+    "model.layers.5.input_layernorm.weight": {
+      "transpose": false,
+      "slice": null,
+      "post": null,
+      "source": "block.5.attn.norm.scale",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        640
+      ]
+    },
+    "model.layers.5.mlp.experts.down_proj": {
+      "transpose": false,
+      "slice": null,
+      "post": null,
+      "source": "block.5.mlp.out.weight",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        128,
+        640,
+        640
+      ]
+    },
+    "model.layers.5.mlp.experts.down_proj_bias": {
+      "transpose": false,
+      "slice": null,
+      "post": null,
+      "source": "block.5.mlp.out.bias",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        128,
+        640
+      ]
+    },
+    "model.layers.5.mlp.experts.gate_up_proj": {
+      "transpose": false,
+      "slice": null,
+      "post": null,
+      "source": "block.5.mlp.swiglu.weight",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        128,
+        640,
+        1280
+      ]
+    },
+    "model.layers.5.mlp.experts.gate_up_proj_bias": {
+      "transpose": false,
+      "slice": null,
+      "post": null,
+      "source": "block.5.mlp.swiglu.bias",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        128,
+        1280
+      ]
+    },
+    "model.layers.5.mlp.router.bias": {
+      "transpose": false,
+      "slice": null,
+      "post": null,
+      "source": "block.5.mlp.gate.bias",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        128
+      ]
+    },
+    "model.layers.5.mlp.router.weight": {
+      "transpose": false,
+      "slice": null,
+      "post": null,
+      "source": "block.5.mlp.gate.weight",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        128,
+        640
+      ]
+    },
+    "model.layers.5.post_attention_layernorm.weight": {
+      "transpose": false,
+      "slice": null,
+      "post": null,
+      "source": "block.5.mlp.norm.scale",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        640
+      ]
+    },
+    "model.layers.5.self_attn.k_proj.bias": {
+      "transpose": false,
+      "slice": [
+        896,
+        1024
+      ],
+      "post": null,
+      "source": "block.5.attn.qkv.bias",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        128
+      ]
+    },
+    "model.layers.5.self_attn.k_proj.weight": {
+      "transpose": false,
+      "slice": [
+        896,
+        1024
+      ],
+      "post": null,
+      "source": "block.5.attn.qkv.weight",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        128,
+        640
+      ]
+    },
+    "model.layers.5.self_attn.o_proj.bias": {
+      "transpose": false,
+      "slice": null,
+      "post": null,
+      "source": "block.5.attn.out.bias",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        640
+      ]
+    },
+    "model.layers.5.self_attn.o_proj.weight": {
+      "transpose": false,
+      "slice": null,
+      "post": null,
+      "source": "block.5.attn.out.weight",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        640,
+        896
+      ]
+    },
+    "model.layers.5.self_attn.q_proj.bias": {
+      "transpose": false,
+      "slice": [
+        0,
+        896
+      ],
+      "post": null,
+      "source": "block.5.attn.qkv.bias",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        896
+      ]
+    },
+    "model.layers.5.self_attn.q_proj.weight": {
+      "transpose": false,
+      "slice": [
+        0,
+        896
+      ],
+      "post": null,
+      "source": "block.5.attn.qkv.weight",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        896,
+        640
+      ]
+    },
+    "model.layers.5.self_attn.v_proj.bias": {
+      "transpose": false,
+      "slice": [
+        1024,
+        1152
+      ],
+      "post": null,
+      "source": "block.5.attn.qkv.bias",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        128
+      ]
+    },
+    "model.layers.5.self_attn.v_proj.weight": {
+      "transpose": false,
+      "slice": [
+        1024,
+        1152
+      ],
+      "post": null,
+      "source": "block.5.attn.qkv.weight",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        128,
+        640
+      ]
+    },
+    "model.layers.6.input_layernorm.weight": {
+      "transpose": false,
+      "slice": null,
+      "post": null,
+      "source": "block.6.attn.norm.scale",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        640
+      ]
+    },
+    "model.layers.6.mlp.experts.down_proj": {
+      "transpose": false,
+      "slice": null,
+      "post": null,
+      "source": "block.6.mlp.out.weight",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        128,
+        640,
+        640
+      ]
+    },
+    "model.layers.6.mlp.experts.down_proj_bias": {
+      "transpose": false,
+      "slice": null,
+      "post": null,
+      "source": "block.6.mlp.out.bias",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        128,
+        640
+      ]
+    },
+    "model.layers.6.mlp.experts.gate_up_proj": {
+      "transpose": false,
+      "slice": null,
+      "post": null,
+      "source": "block.6.mlp.swiglu.weight",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        128,
+        640,
+        1280
+      ]
+    },
+    "model.layers.6.mlp.experts.gate_up_proj_bias": {
+      "transpose": false,
+      "slice": null,
+      "post": null,
+      "source": "block.6.mlp.swiglu.bias",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        128,
+        1280
+      ]
+    },
+    "model.layers.6.mlp.router.bias": {
+      "transpose": false,
+      "slice": null,
+      "post": null,
+      "source": "block.6.mlp.gate.bias",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        128
+      ]
+    },
+    "model.layers.6.mlp.router.weight": {
+      "transpose": false,
+      "slice": null,
+      "post": null,
+      "source": "block.6.mlp.gate.weight",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        128,
+        640
+      ]
+    },
+    "model.layers.6.post_attention_layernorm.weight": {
+      "transpose": false,
+      "slice": null,
+      "post": null,
+      "source": "block.6.mlp.norm.scale",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        640
+      ]
+    },
+    "model.layers.6.self_attn.k_proj.bias": {
+      "transpose": false,
+      "slice": [
+        896,
+        1024
+      ],
+      "post": null,
+      "source": "block.6.attn.qkv.bias",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        128
+      ]
+    },
+    "model.layers.6.self_attn.k_proj.weight": {
+      "transpose": false,
+      "slice": [
+        896,
+        1024
+      ],
+      "post": null,
+      "source": "block.6.attn.qkv.weight",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        128,
+        640
+      ]
+    },
+    "model.layers.6.self_attn.o_proj.bias": {
+      "transpose": false,
+      "slice": null,
+      "post": null,
+      "source": "block.6.attn.out.bias",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        640
+      ]
+    },
+    "model.layers.6.self_attn.o_proj.weight": {
+      "transpose": false,
+      "slice": null,
+      "post": null,
+      "source": "block.6.attn.out.weight",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        640,
+        896
+      ]
+    },
+    "model.layers.6.self_attn.q_proj.bias": {
+      "transpose": false,
+      "slice": [
+        0,
+        896
+      ],
+      "post": null,
+      "source": "block.6.attn.qkv.bias",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        896
+      ]
+    },
+    "model.layers.6.self_attn.q_proj.weight": {
+      "transpose": false,
+      "slice": [
+        0,
+        896
+      ],
+      "post": null,
+      "source": "block.6.attn.qkv.weight",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        896,
+        640
+      ]
+    },
+    "model.layers.6.self_attn.v_proj.bias": {
+      "transpose": false,
+      "slice": [
+        1024,
+        1152
+      ],
+      "post": null,
+      "source": "block.6.attn.qkv.bias",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        128
+      ]
+    },
+    "model.layers.6.self_attn.v_proj.weight": {
+      "transpose": false,
+      "slice": [
+        1024,
+        1152
+      ],
+      "post": null,
+      "source": "block.6.attn.qkv.weight",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        128,
+        640
+      ]
+    },
+    "model.layers.7.input_layernorm.weight": {
+      "transpose": false,
+      "slice": null,
+      "post": null,
+      "source": "block.7.attn.norm.scale",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        640
+      ]
+    },
+    "model.layers.7.mlp.experts.down_proj": {
+      "transpose": false,
+      "slice": null,
+      "post": null,
+      "source": "block.7.mlp.out.weight",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        128,
+        640,
+        640
+      ]
+    },
+    "model.layers.7.mlp.experts.down_proj_bias": {
+      "transpose": false,
+      "slice": null,
+      "post": null,
+      "source": "block.7.mlp.out.bias",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        128,
+        640
+      ]
+    },
+    "model.layers.7.mlp.experts.gate_up_proj": {
+      "transpose": false,
+      "slice": null,
+      "post": null,
+      "source": "block.7.mlp.swiglu.weight",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        128,
+        640,
+        1280
+      ]
+    },
+    "model.layers.7.mlp.experts.gate_up_proj_bias": {
+      "transpose": false,
+      "slice": null,
+      "post": null,
+      "source": "block.7.mlp.swiglu.bias",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        128,
+        1280
+      ]
+    },
+    "model.layers.7.mlp.router.bias": {
+      "transpose": false,
+      "slice": null,
+      "post": null,
+      "source": "block.7.mlp.gate.bias",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        128
+      ]
+    },
+    "model.layers.7.mlp.router.weight": {
+      "transpose": false,
+      "slice": null,
+      "post": null,
+      "source": "block.7.mlp.gate.weight",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        128,
+        640
+      ]
+    },
+    "model.layers.7.post_attention_layernorm.weight": {
+      "transpose": false,
+      "slice": null,
+      "post": null,
+      "source": "block.7.mlp.norm.scale",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        640
+      ]
+    },
+    "model.layers.7.self_attn.k_proj.bias": {
+      "transpose": false,
+      "slice": [
+        896,
+        1024
+      ],
+      "post": null,
+      "source": "block.7.attn.qkv.bias",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        128
+      ]
+    },
+    "model.layers.7.self_attn.k_proj.weight": {
+      "transpose": false,
+      "slice": [
+        896,
+        1024
+      ],
+      "post": null,
+      "source": "block.7.attn.qkv.weight",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        128,
+        640
+      ]
+    },
+    "model.layers.7.self_attn.o_proj.bias": {
+      "transpose": false,
+      "slice": null,
+      "post": null,
+      "source": "block.7.attn.out.bias",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        640
+      ]
+    },
+    "model.layers.7.self_attn.o_proj.weight": {
+      "transpose": false,
+      "slice": null,
+      "post": null,
+      "source": "block.7.attn.out.weight",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        640,
+        896
+      ]
+    },
+    "model.layers.7.self_attn.q_proj.bias": {
+      "transpose": false,
+      "slice": [
+        0,
+        896
+      ],
+      "post": null,
+      "source": "block.7.attn.qkv.bias",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        896
+      ]
+    },
+    "model.layers.7.self_attn.q_proj.weight": {
+      "transpose": false,
+      "slice": [
+        0,
+        896
+      ],
+      "post": null,
+      "source": "block.7.attn.qkv.weight",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        896,
+        640
+      ]
+    },
+    "model.layers.7.self_attn.v_proj.bias": {
+      "transpose": false,
+      "slice": [
+        1024,
+        1152
+      ],
+      "post": null,
+      "source": "block.7.attn.qkv.bias",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        128
+      ]
+    },
+    "model.layers.7.self_attn.v_proj.weight": {
+      "transpose": false,
+      "slice": [
+        1024,
+        1152
+      ],
+      "post": null,
+      "source": "block.7.attn.qkv.weight",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        128,
+        640
+      ]
+    },
+    "model.norm.weight": {
+      "transpose": false,
+      "slice": null,
+      "post": null,
+      "source": "norm.scale",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        640
+      ]
+    },
+    "score.bias": {
+      "source": null,
+      "zeros": true,
+      "matched_by": "zeros",
+      "target_dtype": "BF16",
+      "target_shape": [
+        33
+      ]
+    },
+    "score.weight": {
+      "transpose": false,
+      "slice": null,
+      "post": null,
+      "source": "unembedding.weight",
+      "cast": null,
+      "matched_by": "name",
+      "target_dtype": "BF16",
+      "target_shape": [
+        33,
+        640
+      ]
+    }
+  },
+  "layer_rules": {
+    "self_attn.sinks": [
+      "{\"cast\": null, \"post\": \"mul_ln2_f32\", \"slice\": null, \"source\": \"block.{i}.attn.sinks\", \"transpose\": false, \"zeros\": null}"
+    ],
+    "input_layernorm.weight": [
+      "{\"cast\": null, \"post\": null, \"slice\": null, \"source\": \"block.{i}.attn.norm.scale\", \"transpose\": false, \"zeros\": null}"
+    ],
+    "mlp.experts.down_proj": [
+      "{\"cast\": null, \"post\": null, \"slice\": null, \"source\": \"block.{i}.mlp.out.weight\", \"transpose\": false, \"zeros\": null}"
+    ],
+    "mlp.experts.down_proj_bias": [
+      "{\"cast\": null, \"post\": null, \"slice\": null, \"source\": \"block.{i}.mlp.out.bias\", \"transpose\": false, \"zeros\": null}"
+    ],
+    "mlp.experts.gate_up_proj": [
+      "{\"cast\": null, \"post\": null, \"slice\": null, \"source\": \"block.{i}.mlp.swiglu.weight\", \"transpose\": false, \"zeros\": null}"
+    ],
+    "mlp.experts.gate_up_proj_bias": [
+      "{\"cast\": null, \"post\": null, \"slice\": null, \"source\": \"block.{i}.mlp.swiglu.bias\", \"transpose\": false, \"zeros\": null}"
+    ],
+    "mlp.router.bias": [
+      "{\"cast\": null, \"post\": null, \"slice\": null, \"source\": \"block.{i}.mlp.gate.bias\", \"transpose\": false, \"zeros\": null}"
+    ],
+    "mlp.router.weight": [
+      "{\"cast\": null, \"post\": null, \"slice\": null, \"source\": \"block.{i}.mlp.gate.weight\", \"transpose\": false, \"zeros\": null}"
+    ],
+    "post_attention_layernorm.weight": [
+      "{\"cast\": null, \"post\": null, \"slice\": null, \"source\": \"block.{i}.mlp.norm.scale\", \"transpose\": false, \"zeros\": null}"
+    ],
+    "self_attn.k_proj.bias": [
+      "{\"cast\": null, \"post\": null, \"slice\": [896, 1024], \"source\": \"block.{i}.attn.qkv.bias\", \"transpose\": false, \"zeros\": null}"
+    ],
+    "self_attn.k_proj.weight": [
+      "{\"cast\": null, \"post\": null, \"slice\": [896, 1024], \"source\": \"block.{i}.attn.qkv.weight\", \"transpose\": false, \"zeros\": null}"
+    ],
+    "self_attn.o_proj.bias": [
+      "{\"cast\": null, \"post\": null, \"slice\": null, \"source\": \"block.{i}.attn.out.bias\", \"transpose\": false, \"zeros\": null}"
+    ],
+    "self_attn.o_proj.weight": [
+      "{\"cast\": null, \"post\": null, \"slice\": null, \"source\": \"block.{i}.attn.out.weight\", \"transpose\": false, \"zeros\": null}"
+    ],
+    "self_attn.q_proj.bias": [
+      "{\"cast\": null, \"post\": null, \"slice\": [0, 896], \"source\": \"block.{i}.attn.qkv.bias\", \"transpose\": false, \"zeros\": null}"
+    ],
+    "self_attn.q_proj.weight": [
+      "{\"cast\": null, \"post\": null, \"slice\": [0, 896], \"source\": \"block.{i}.attn.qkv.weight\", \"transpose\": false, \"zeros\": null}"
+    ],
+    "self_attn.v_proj.bias": [
+      "{\"cast\": null, \"post\": null, \"slice\": [1024, 1152], \"source\": \"block.{i}.attn.qkv.bias\", \"transpose\": false, \"zeros\": null}"
+    ],
+    "self_attn.v_proj.weight": [
+      "{\"cast\": null, \"post\": null, \"slice\": [1024, 1152], \"source\": \"block.{i}.attn.qkv.weight\", \"transpose\": false, \"zeros\": null}"
+    ]
+  },
+  "unused_opf_tensors": [],
+  "failures": []
+}
