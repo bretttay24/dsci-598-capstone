@@ -15,7 +15,7 @@ Both formats hold exactly the same numbers. They differ in how the weights are n
 
 The project compares two models on the same test data, and each one starts in a different format.
 
-- **My fine-tuned model starts in opf format.** I trained it with `opf train`, as described in the [Runpod training guide](../opf-model-trianing-with-runpod/README.md). Converting it to Transformers format lets me publish it on Hugging Face and load it with the Transformers library.
+- **My fine-tuned model started in OPF format.** I trained it with `opf train`, as described in the [Runpod training guide](../opf-model-trianing-with-runpod/README.md). I converted the checkpoint to Transformers format but have not verified its predictions there. My reported test scores come from OPF.
 - **OpenMed v2 starts in Transformers format.** OpenMed publishes its model only in that format [3]. Converting it to opf format lets me score it with `opf eval`, the same tool and the same scoring rules I used for my own model. That keeps the comparison fair.
 
 ## How the Conversion Stays Exact
@@ -33,7 +33,7 @@ models/
 ├── base-privacy-filter/          <- OpenAI's base model, used to prove the mapping
 │   ├── model.safetensors         <- Transformers format
 │   └── original/                 <- opf format
-├── opf_pii_phi_v1/               <- my fine-tuned model
+├── opf_pii_phi_fine_tuned/       <- my fine-tuned model
 │   ├── hf/                       <- Transformers format
 │   └── opf-info/ckpt/            <- opf format
 └── privacy-filter-nemotron-v2/   <- OpenMed v2

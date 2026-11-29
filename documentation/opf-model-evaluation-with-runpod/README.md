@@ -3,7 +3,7 @@
 This guide shows how I score two models on the full Nemotron-PII test set with `opf eval`. The evaluations run on the same kind of rented Runpod graphics processing unit (GPU) pod that I used for training.
 
 > [!NOTE]
-> This is a growing project. The evaluation of my fine-tuned model is done. The OpenMed v2 evaluation is planned but not run yet. The comparison and analysis will come after both runs exist.
+> I evaluated both models on the same 100,000 test records. The [comparison notebook](../../opf-model-eval-comparison.ipynb) shows their saved scores side by side.
 
 ## What Evaluation Means
 
@@ -21,7 +21,7 @@ Recall gets extra attention in this project. A missed piece of personal informat
 
 | Model | Where it comes from | Checkpoint on my computer |
 | --- | --- | --- |
-| My fine-tuned model | Trained with `opf train` in the [Runpod training guide](../opf-model-trianing-with-runpod/README.md). opf saved the epoch 3 weights, which had the lowest validation loss. | `models/opf_pii_phi_v1/opf-info/ckpt/` |
+| My fine-tuned model | I trained it with `opf train`. Epoch 5 had the lowest validation loss. | [Fine-tuned checkpoint summary](../../models/opf_pii_phi_fine_tuned/opf-info/ckpt/finetune_summary.json) |
 | OpenMed v2 | Published by OpenMed in Transformers format [2]. I converted it to opf format with the [conversion guide](../converting-model-formats/transformers-to-opf.md). | `models/privacy-filter-nemotron-v2/opf-info/ckpt/` |
 
 Both models use the same 55 categories from Nemotron-PII [3], so their scores can be compared category by category.
@@ -35,11 +35,11 @@ Both models are scored the same way.
 - **Same decoding.** Decoding turns the model's per-token guesses into labeled spans. Neither checkpoint has a `viterbi_calibration.json` file, so opf decodes both with its neutral default settings.
 - **Same scoring rules.** opf's typed mode, with spans measured in characters.
 
-## Known Limitation
+## What the Test Set Shows
 
-During training I used the first 10,000 records of `test.jsonl` as validation data. Their scores decided which epoch to keep. My model never trained on them, but they still helped choose it, so its score on the full test file is slightly optimistic. OpenMed v2 had no such advantage. The [training guide](../opf-model-trianing-with-runpod/04-train-with-tmux.md) describes this in more detail.
+I used only the training split to fine-tune my model and [choose the checkpoint](../opf-model-trianing-with-runpod/04-train-with-tmux.md#2-start-the-full-training-run). OpenMed lists Nemotron-PII as a training source but does not say whether it used any records from the test split [2].
 
-Both evaluations save every prediction. That makes it possible to score both models again on only the other 90,000 records later, on my own computer, without paying for the pod again.
+These scores measure performance on synthetic test records. They do not establish how either model performs on real personal or health information.
 
 ## How the Guides Fit Together
 
@@ -55,9 +55,8 @@ The evaluation builds on two other guides. The pod setup comes from the [Runpod 
 
 - [x] Evaluate my fine-tuned model on the full 100,000-example test set
 - [x] Convert OpenMed v2 to opf format and check it on 500 test examples
-- [ ] Evaluate OpenMed v2 on the full test set
-- [ ] Score both models on the 90,000 examples that were not used for validation
-- [ ] Compare the two models and analyze the results
+- [x] Evaluate OpenMed v2 on the full test set
+- [x] Compare the two models on all 100,000 test records
 
 ## References
 

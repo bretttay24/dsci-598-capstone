@@ -1,6 +1,6 @@
 # Step 1. Evaluate My Fine-Tuned Model
 
-In this step I score my fine-tuned model on all 100,000 examples in the test file. The model is the checkpoint that `opf train` saved in `/workspace/ckpt`, which holds the epoch 3 weights.
+I scored my fine-tuned model on all 100,000 examples in the test file. I used the epoch 5 checkpoint from `/workspace/ckpt`. It had the lowest validation loss on the records set aside from the training split.
 
 [Back to the guide overview](README.md)
 
@@ -29,10 +29,10 @@ opf eval /workspace/data/fine-tuning-files/test.jsonl \
   --eval-mode typed \
   --per-class \
   --label-counts \
-  --metrics-out /workspace/eval/my_model_metrics.json \
-  --predictions-out /workspace/eval/my_model_predictions.jsonl \
-  --timings-out /workspace/eval/my_model_timings.json \
-  --progress-every 10000 2>&1 | tee /workspace/eval/my_model_eval.log
+  --metrics-out /workspace/eval/v2_metrics.json \
+  --predictions-out /workspace/eval/v2_predictions.jsonl \
+  --timings-out /workspace/eval/v2_timings.json \
+  --progress-every 10000 2>&1 | tee /workspace/eval/v2_eval.log
 ```
 
 | Option | What it does |
@@ -57,31 +57,29 @@ These settings were not in the command. The timings file records what opf used.
 
 ## 3. How It Ran
 
-Each block of 10,000 examples took about 205 seconds, at roughly 10,300 tokens per second. A token is one of the small pieces of text the model reads. The whole test set has about 20.9 million tokens and took about 34 minutes.
+A token is one of the small pieces of text the model reads. The run processed about 20.9 million tokens in 33 minutes, at about 10,634 tokens per second including time spent writing predictions.
 
 ## 4. Copy the Results
 
-The run wrote four files to `/workspace/eval/`. I copied them to `models/opf_pii_phi_v1/opf-info/opf-eval-mymodel/` on my computer.
+Copy the four files from `/workspace/eval/` to `models/opf_pii_phi_fine_tuned/opf-info/opf-eval-v2/`. The saved filenames retain the run's `v2` prefix.
 
-| File | What it holds |
+| Path | Description |
 | --- | --- |
-| `my_model_metrics.json` | Every score, overall and for each category |
-| `my_model_predictions.jsonl` | The predicted spans for every test example |
-| `my_model_timings.json` | Speed numbers and the settings opf used |
-| `my_model_eval.log` | Everything the run printed |
+| [v2_metrics.json](../../models/opf_pii_phi_fine_tuned/opf-info/opf-eval-v2/v2_metrics.json) | Saved evaluation scores |
+| [v2_predictions.jsonl](../../models/opf_pii_phi_fine_tuned/opf-info/opf-eval-v2/v2_predictions.jsonl) | Predicted spans for every test example |
+| [v2_timings.json](../../models/opf_pii_phi_fine_tuned/opf-info/opf-eval-v2/v2_timings.json) | Runtime and evaluation settings |
+| [v2_eval.log](../../models/opf_pii_phi_fine_tuned/opf-info/opf-eval-v2/v2_eval.log) | Full output, including scores by category |
 
 ## 5. Top-Level Results
 
 | Level | Precision | Recall | F1 |
 | --- | --- | --- | --- |
-| Spans, category must match | 0.965 | 0.935 | 0.950 |
-| Tokens, any category | 0.989 | 0.978 | 0.983 |
+| Spans, category must match | 96.38% | 93.39% | 94.86% |
+| Tokens, any category | 98.78% | 97.77% | 98.27% |
 
 - **Span level.** A span is one stretch of personal information, such as a full phone number. A predicted span counts as correct when it falls inside a true span of the same category. A true span counts as found when a predicted span of the same category covers all of it.
 - **Token level.** Each token is checked on its own. This row only asks whether the model flagged a token as personal information, not which category it chose.
-- **What it means.** The model finds about 93.5% of the spans with the right category. It flags 97.8% of the personal information tokens in some form. The gap between the two rows suggests that many misses are partial spans or wrong categories rather than information the model skipped entirely. The per-category scores will show where.
-
-These scores include the 10,000 examples that helped choose the epoch, so they are slightly optimistic. The [overview](README.md#known-limitation) explains this.
+- **What it means.** The model found 93.39% of the reference spans with the right category. It flagged 97.77% of sensitive tokens when the category did not have to match.
 
 ## Next Step
 

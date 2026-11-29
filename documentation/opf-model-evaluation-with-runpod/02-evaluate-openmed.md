@@ -2,9 +2,6 @@
 
 In this step I score OpenMed's published model on the same 100,000 test examples, with the same command I used for my own model [1].
 
-> [!NOTE]
-> Placeholder. These are the planned steps. I have not run the full evaluation yet.
-
 [Back to the guide overview](README.md)
 
 ## Before You Start
@@ -47,20 +44,24 @@ opf eval /workspace/data/fine-tuning-files/test.jsonl \
   --progress-every 10000 2>&1 | tee /workspace/eval_openmed/openmed_eval.log
 ```
 
-The options are the same as in [Step 1](01-evaluate-my-model.md#2-run-the-evaluation). Only the checkpoint folder and the output file names are different. The two models have the same size, so this run should also take about 34 minutes.
+The options are the same as in [Step 1](01-evaluate-my-model.md#2-run-the-evaluation). Only the checkpoint and output paths differ. The [saved timings](../../models/privacy-filter-nemotron-v2/opf-info/eval_openmed/openmed_timings.json) show that the full run took about 34 minutes.
 
 ## 4. Check That the Run Looks Right
 
-Right after the conversion, I scored the converted model on the first 500 test examples on my laptop. It reached a span F1 of 0.953. The full run should land in the same general range. A much lower score would point to a broken copy of the checkpoint.
+Right after the conversion, I scored the converted model on the first 500 test examples on my laptop. It reached a span F1 of 0.953. That was a smoke test. I used the full run below for the comparison.
 
 ## 5. Copy the Results
 
-Copy the four files from `/workspace/eval_openmed/` to `models/privacy-filter-nemotron-v2/opf-info/opf-eval-openmed/` on my computer. That mirrors the layout of my own model's results. Then terminate the pod as described in the [training guide](../opf-model-trianing-with-runpod/04-train-with-tmux.md#7-stop-the-pod).
+Copy the four files from `/workspace/eval_openmed/` to `models/privacy-filter-nemotron-v2/opf-info/eval_openmed/` on your computer. Verify the copies before you [stop the pod](../opf-model-trianing-with-runpod/04-train-with-tmux.md#6-stop-the-pod-or-evaluate-the-model).
 
 ## Results
 
-> [!NOTE]
-> Placeholder. I will add the top-level scores after the run.
+The [saved metrics](../../models/privacy-filter-nemotron-v2/opf-info/eval_openmed/openmed_metrics.json) cover all 100,000 test records.
+
+| Level | Precision | Recall | F1 |
+| --- | --- | --- | --- |
+| Spans, category must match | 97.09% | 93.35% | 95.18% |
+| Tokens, any category | 99.06% | 97.63% | 98.34% |
 
 [Back to the guide overview](README.md)
 

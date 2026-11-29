@@ -108,9 +108,9 @@ This prints every option for `opf train`. These are the ones I used.
 | Option | What it does |
 | --- | --- |
 | `dataset` | The training file. It is the first value after `opf train` and has no flag name. |
-| `--validation-dataset` | A separate file used to score the model after each epoch |
+| `--validation-split` | Fraction of the training records to set aside for validation |
+| `--shuffle-seed` | Keeps the split repeatable for the same input records |
 | `--max-train-examples` | Loads only this many training examples. I used it for the smoke test. |
-| `--max-validation-examples` | Loads only this many validation examples |
 | `--label-space-json` | A JSON file that defines custom labels |
 | `--epochs` | How many full passes to make through the training data |
 | `--learning-rate` | How big each update to the model's weights is |
@@ -132,14 +132,14 @@ The second line of output should start with `['O', ...`.
 
 ## 7. Smoke Test the Training
 
-This run trains on only 1,000 examples for 1 epoch and scores the model on 200 test examples. Putting `time` in front of the command reports how long it took.
+Use a small sample of the training file for one epoch. Set aside 10% of the sample for validation and leave the test file for the final evaluation. The smoke test writes to its own checkpoint folder.
 
 ```bash
 cd /workspace
 time opf train /workspace/data/fine-tuning-files/train.jsonl \
-  --validation-dataset /workspace/data/fine-tuning-files/test.jsonl \
   --max-train-examples 1000 \
-  --max-validation-examples 200 \
+  --validation-split 0.10 \
+  --shuffle-seed 0 \
   --label-space-json /workspace/data/fine-tuning-files/label_space.json \
   --epochs 1 \
   --output-dir /workspace/ckpt_test
@@ -147,7 +147,7 @@ time opf train /workspace/data/fine-tuning-files/train.jsonl \
 
 The `\` at the end of each line tells the terminal that the command continues on the next line.
 
-This is a shortened copy of my output.
+The output below is from my earlier smoke test, which used 200 test records for validation. It shows what a completed run looks like. The counts, scores, and timing are not results from the training-only command above.
 
 ```text
 Default OPF checkpoint not found at /root/.opf/privacy_filter. Downloading from HuggingFace repo 'openai/privacy-filter' to /root/.opf/privacy_filter.

@@ -3,7 +3,7 @@
 This guide shows how I fine-tuned the OpenAI Privacy Filter (OPF) model on a rented cloud computer from Runpod. I controlled everything from Visual Studio Code (VS Code) on my own laptop. 
 
 > [!NOTE]
-> This is a growing project. The setup, smoke test, and full training steps are documented. The download and analysis sections are placeholders that I will fill in as the project moves forward. Evaluation has its own guide, [Evaluating the Models on Runpod](../opf-model-evaluation-with-runpod/README.md).
+> I used 90,000 training records to fine-tune the model and the remaining 10,000 training records to choose the checkpoint. I kept the test file separate for [evaluation](../opf-model-evaluation-with-runpod/README.md).
 
 ## What the Project Does
 
@@ -51,61 +51,13 @@ Secure Shell (SSH) is the secure connection between the two machines. A pod is R
 
 The screenshots live in the `images` folder next to these files.
 
-## Command Summary
-
-These are the commands I ran on the pod, in order. Each step page explains what they do.
-
-```bash
-# Step 3. Go to the workspace and download the OPF code
-cd /workspace
-git clone https://github.com/openai/privacy-filter
-
-# Step 3. Smoke test the GPU
-nvidia-smi
-python -c "import torch; print(torch.cuda.is_available())"
-
-# Step 3. Install OPF, then check the GPU again
-cd /workspace/privacy-filter
-pip install -e .
-python -c "import torch; print(torch.cuda.is_available())"
-
-# Step 3. Read the training options
-opf train --help
-
-# Step 3. Check the label file (the first label must be "O")
-python -c "import json; d=json.load(open('/workspace/data/fine-tuning-files/label_space.json')); print(list(d)); print(d.get('span_class_names', [])[:5])"
-
-# Step 3. Smoke test training on 1,000 examples
-cd /workspace
-time opf train /workspace/data/fine-tuning-files/train.jsonl \
-  --validation-dataset /workspace/data/fine-tuning-files/test.jsonl \
-  --max-train-examples 1000 \
-  --max-validation-examples 200 \
-  --label-space-json /workspace/data/fine-tuning-files/label_space.json \
-  --epochs 1 \
-  --output-dir /workspace/ckpt_test
-
-# Step 4. Start a tmux session, then run the full training inside it
-tmux new -s train
-cd /workspace
-opf train /workspace/data/fine-tuning-files/train.jsonl \
-  --validation-dataset /workspace/data/fine-tuning-files/test.jsonl \
-  --max-validation-examples 10000 \
-  --label-space-json /workspace/data/fine-tuning-files/label_space.json \
-  --epochs 5 \
-  --learning-rate 1e-4 \
-  --weight-decay 0.0 \
-  --output-param-dtype bf16 \
-  --output-dir /workspace/ckpt 2>&1 | tee /workspace/train.log
-```
-
 ## Project Status
 
 - [x] Create a Runpod pod with an A100 GPU
 - [x] Connect VS Code to the pod
 - [x] Install OPF and run the smoke test
-- [x] Start the full 5-epoch training run
-- [ ] Download the trained model and training log
+- [x] Finish the full five-epoch training run
+- [x] Download the checkpoint with its [training summary](../../models/opf_pii_phi_fine_tuned/opf-info/ckpt/finetune_summary.json) and the [training log](../../models/opf_pii_phi_fine_tuned/opf-info/train.log)
 - [ ] Plot training and validation curves
 
 The evaluation of the trained model is tracked in the [evaluation guide](../opf-model-evaluation-with-runpod/README.md).

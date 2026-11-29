@@ -102,7 +102,7 @@ The `eta_total` value in each `train progress` line shows how much time is left.
 
 The Runpod **Pods** page also shows live use. During my run the GPU was at 91% utilization and was using 30% of its memory, which is about 24 gigabytes (GB) of the 80 GB.
 
-<img src="images/runpod_running.png" alt="Runpod Pods page showing the opf_training pod with 91 percent GPU utilization, 30 percent GPU memory, and a cost of 2.20 dollars per hour" width="800">
+<img src="images/runpod%20running.png" alt="Runpod Pods page showing the opf_training pod with 91 percent GPU utilization, 30 percent GPU memory, and a cost of 2.20 dollars per hour" width="800">
 
 ## 5. Copy the Checkpoint and Log to My Computer
 
