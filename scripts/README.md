@@ -6,13 +6,13 @@ The scripts in this folder convert OpenAI Privacy Filter checkpoints between two
 
 The same model can be saved in two layouts.
 
-- **opf format.** This is the format used by OpenAI's `opf` command line tool [1]. The commands `opf train`, `opf eval`, and `opf redact` all read and write this format.
-- **Hugging Face Transformers format.** This is the format used by the Transformers library and the Hugging Face model hub [2]. Most other tools, including Presidio, expect this format.
+- **OpenAI Privacy Filter (OPF) format.** The `opf train` command writes a checkpoint in this format. The `opf eval` and `opf redact` commands read it to score the model or redact text [1].
+- **Hugging Face Transformers format.** The Transformers library loads models in this format [2].
 
 Both layouts hold the same model. They only differ in how the weights are named, grouped, and stored. This project needs to move in both directions.
 
-- Our fine-tuned model was trained with `opf train`, so it starts in opf format. Converting it to Transformers format lets us share it on Hugging Face and use it with other tools.
-- The OpenMed v2 model that we compare against is published only in Transformers format [3]. Converting it to opf format lets us evaluate it with `opf eval`, the same tool we used for our own model.
+- I trained and evaluated my fine-tuned model in OPF format. I converted the checkpoint to Transformers format but have not verified its predictions in Transformers.
+- OpenMed published its v2 model only in Transformers format [3]. I converted it to OPF format so I could evaluate it with `opf eval`, the same tool I used for my model.
 
 ## Files
 
@@ -32,14 +32,14 @@ The `verify` step learns the conversion rules. OpenAI publishes its base model i
 python scripts/convert_opf_to_hf.py verify
 ```
 
-The `convert` step applies those rules to a fine-tuned opf checkpoint. It writes a new `model.safetensors` file in Transformers format. It also copies in the Transformers `config.json` and the tokenizer files. As a check, it compares the tensor names and shapes against OpenMed v2, which has the same architecture and the same 221 labels.
+The `convert` step applies those rules to a fine-tuned OPF checkpoint. It writes the Transformers weights and places the configuration and tokenizer files alongside them. When OpenMed v2's reference metadata is available, the script compares tensor names and shapes. This checks the layout, not the predictions. To try a sample prediction, add `--check-transformers` and make sure PyTorch and Transformers are installed.
 
 ```bash
 python scripts/convert_opf_to_hf.py convert \
-  --opf-dir models/opf_pii_phi_v1/opf-info/ckpt \
-  --hf-config models/opf_pii_phi_v1/hf/config.json \
-  --tokenizer-dir models/opf_pii_phi_v1/hf \
-  --out-dir models/opf_pii_phi_v1/hf
+  --opf-dir models/opf_pii_phi_fine_tuned/opf-info/ckpt \
+  --hf-config models/opf_pii_phi_fine_tuned/hf/config.json \
+  --tokenizer-dir models/opf_pii_phi_fine_tuned/hf \
+  --out-dir models/opf_pii_phi_fine_tuned/hf
 ```
 
 The conversion never changes a weight's value except where the two formats use different units. The main changes are listed below.
@@ -73,7 +73,7 @@ The two formats store this number in different units.
 - opf stores it as a base-2 logarithm and converts it while the model runs [1].
 - Transformers stores it as a natural logarithm and uses it directly.
 
-To move from opf units to Transformers units, you multiply by the natural log of 2, which is about 0.693. OpenAI's published base model follows this rule, and so does our converted model.
+To move from opf units to Transformers units, you multiply by the natural log of 2, which is about 0.693. OpenAI's published base model follows this rule, and so does my converted model.
 
 OpenMed v2 does not follow this rule. Its Transformers file still holds the opf base-2 values. Its sinks are within about 0.04 of OpenAI's base-2 values but about 1.3 away from OpenAI's natural log values. This means OpenMed v2 runs with attention sinks that are about 1.44 times too large when it is loaded with Transformers. The option `--sinks-units log2` tells the script to copy these values unchanged, which gives opf the same sink values that OpenMed trained with.
 
@@ -83,10 +83,12 @@ Use the default `--sinks-units ln` for files that follow OpenAI's format. If the
 
 These checks were run on November 22, 2026.
 
-- **Our fine-tuned model.** We converted the Transformers copy back to opf format. All 107 weights and the `config.json` matched the original `opf train` checkpoint bit for bit.
-- **OpenAI's base model.** We converted the published Transformers copy back to opf format. 100 of the 107 weights matched the published opf copy bit for bit. In the other 7 weights, 17 attention sink values differ by the smallest possible step. Two neighboring opf values can turn into the same Transformers value, so the original value cannot be recovered from the Transformers file alone. Both versions produce identical Transformers weights.
+- **Earlier fine-tuned model (v1).** I converted its Transformers copy back to OPF format. All 107 weights and the configuration matched the original v1 checkpoint bit for bit. This result applies only to v1.
+- **OpenAI's base model.** I converted the published Transformers copy back to opf format. 100 of the 107 weights matched the published opf copy bit for bit. In the other 7 weights, 17 attention sink values differ by the smallest possible step. Two neighboring opf values can turn into the same Transformers value, so the original value cannot be recovered from the Transformers file alone. Both versions produce identical Transformers weights.
 - **OpenMed v2.** The converted checkpoint loaded in `opf redact` and correctly labeled the names, date, record number, phone number, and email in the example sentence from its model card [3].
-- **A small evaluation of OpenMed v2.** We ran `opf eval` on the first 500 records of the test split. It reached a span F1 score of 0.953 and a span recall of 0.932. This shows the conversion works. It is not a full comparison with our model, which was evaluated on all 100,000 test records.
+- **A small evaluation of OpenMed v2.** I ran `opf eval` on the first 500 records of the test split as a smoke test. It reached a span F1 score of 0.953 and a span recall of 0.932.
+
+I later evaluated both OPF checkpoints on all 100,000 test records. The [evaluation comparison notebook](../opf-model-eval-comparison.ipynb) shows the results for my current fine-tuned model and OpenMed v2.
 
 ## References
 

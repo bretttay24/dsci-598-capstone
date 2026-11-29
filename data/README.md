@@ -6,8 +6,6 @@ This directory contains the project datasets, analysis notebook, and conversion 
 
 | Path | Description |
 | --- | --- |
-| [ai4privacy-pii-masking-openpii-1m/](https://huggingface.co/datasets/ai4privacy/pii-masking-openpii-1m) | Reserved for a possible secondary evaluation dataset. The local directory is currently empty. |
-| [gretel-pii-masking-en-v1/](gretel-pii-masking-en-v1/README.md) | Contains the Gretel English dataset, including its train, validation, and test Parquet files. |
 | [nvidia-nemotron-pii/](nvidia-nemotron-pii/README.md) | Contains the primary Nemotron-PII dataset. Its train and test splits are Parquet files with text and span annotations for Personally Identifiable Information (PII) and Protected Health Information (PHI). The `fine-tuning-files/` directory holds the converted files. |
 | [scripts/](scripts/prepare_nemotron_opf.py) | Contains the script that converts Nemotron Parquet files to the OpenAI Privacy Filter (OPF) training format. |
 | [data_analysis_nvidia.ipynb](data_analysis_nvidia.ipynb) | Notebook for exploring the Nemotron dataset. |
@@ -25,6 +23,38 @@ uv run --no-sync python data/scripts/prepare_nemotron_opf.py --output-dir data/n
 This produced `train.jsonl`, `test.jsonl`, and `label_space.json`. These files prepare the dataset for OPF fine-tuning. The command does not train a model.
 
 The local Parquet files contain 100,000 rows in each split. Each UID has one `us` row and one `intl` row with different text, so the conversion keeps both. This differs from the dataset README's stated 50,000 records per split.
+
+## Before and After
+
+**Before conversion: Original Nemotron format**
+
+This simplified training record from the [conversion walkthrough](scripts/explanation-of-prepare-nemotron-to-opf-script.md#before-and-after) shows the parsed `spans` list. Each span uses `label` to name the category.
+
+```json
+{
+	"text": "Saba's blood type is B positive.",
+	"spans": [
+		{"label": "first_name", "start": 0, "end": 4},
+		{"label": "blood_type", "start": 21, "end": 31}
+	]
+}
+```
+
+**After conversion: OPF format produced by the script**
+
+The list is now called `label`, and each span uses `category`. The text and character offsets stay the same.
+
+```json
+{
+	"text": "Saba's blood type is B positive.",
+	"label": [
+		{"category": "first_name", "start": 0, "end": 4},
+		{"category": "blood_type", "start": 21, "end": 31}
+	]
+}
+```
+
+The end offset is not included. In both records, `text[0:4]` selects `Saba` and `text[21:31]` selects `B positive` without the period.
 
 ## References
 
