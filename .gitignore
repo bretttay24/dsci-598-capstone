@@ -16,3 +16,4 @@ scripts/hf_smoke_test.py
 models/references/
 .cache  
 models/opf_pii_phi_v1/  
+.github/
