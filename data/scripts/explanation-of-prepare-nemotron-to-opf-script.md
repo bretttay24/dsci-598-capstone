@@ -36,17 +36,19 @@ The script separates reading, conversion, and writing into small functions. [3]
 
 ## What Is a Span?
 
-A span identifies a piece of the document by its character positions. Its category says what that piece represents.
+A span marks a piece of text by its character positions. Here is the full sentence from [line 74,950 of the converted training file](../nvidia-nemotron-pii/fine-tuning-files/train.jsonl#L74950).
 
-Consider this invented example.
+> Saba's blood type is B positive.
 
-```text
-Text:     John called.
-Position: 012345678901
-          [--]         first_name = "John"
+This sentence has two annotated spans. Positions count from zero. `start` is the first character to include. `end` is where to stop.
+
+```python
+text = "Saba's blood type is B positive."
+text[0:4]    # "Saba" (first_name)
+text[21:31]  # "B positive" (blood_type)
 ```
 
-The annotation has `start = 0` and `end = 4`. Positions start at zero. The start is included, but the end is excluded. In Python, `text[0:4]` returns `"John"`. These offsets refer to characters in the original text, not words, bytes, or model tokens.
+The name stops before the apostrophe at position `4`. The blood type starts at `B` and includes the space between the two words. It stops before the period at position `31`. The converter keeps these positions and category names. Within each span, it changes the field name from `label` to `category`. [3]
 
 ## What the Script Extracts
 
@@ -62,9 +64,10 @@ Nemotron uses `spans` for the list of annotations and `label` for each annotatio
 
 ```json
 {
-  "text": "John called.",
+  "text": "Saba's blood type is B positive.",
   "spans": [
-    {"label": "first_name", "start": 0, "end": 4}
+    {"label": "first_name", "start": 0, "end": 4},
+    {"label": "blood_type", "start": 21, "end": 31}
   ]
 }
 ```
@@ -73,9 +76,10 @@ The OPF JSONL format used here expects `label` for the annotation list and `cate
 
 ```json
 {
-  "text": "John called.",
+  "text": "Saba's blood type is B positive.",
   "label": [
-    {"category": "first_name", "start": 0, "end": 4}
+    {"category": "first_name", "start": 0, "end": 4},
+    {"category": "blood_type", "start": 21, "end": 31}
   ]
 }
 ```
@@ -85,18 +89,18 @@ The two field-name changes are shown below.
 | Nemotron field | OPF JSONL field | Meaning |
 | --- | --- | --- |
 | Record-level `spans` | Record-level `label` | The list of entity annotations. |
-| Each span's `label` | Each span's `category` | The unchanged entity name, such as `first_name`. |
+| Each span's `label` | Each span's `category` | The unchanged entity name, such as `first_name` or `blood_type`. |
 
-The document text, entity names, and `start` and `end` positions stay the same. In both examples, `first_name` marks `John` at positions `[0, 4)`.
+Both formats mark `Saba` as `first_name` at `[0, 4)` and `B positive` as `blood_type` at `[21, 31)`. Neither the document text nor the positions change.
 
-Some source annotations also include their own `text` field, such as `"John"`. The script checks that value against the document slice, ignoring capitalization differences, but leaves it out of the output. OPF can find the annotated text using the document and offsets.
+Some source annotations also include their own `text` field, such as `"B positive"`. The script checks that value against the document slice, ignoring capitalization differences, but leaves it out of the output. OPF can find the annotated text using the document and offsets.
 
 ## How JSONL Stores the Records
 
 JavaScript Object Notation Lines (JSONL) stores one complete JSON object on each physical line. The formatted example above is easier to read, but the actual output record occupies one line.
 
 ```jsonl
-{"text": "John called.", "label": [{"category": "first_name", "start": 0, "end": 4}]}
+{"text": "Saba's blood type is B positive.", "label": [{"category": "first_name", "start": 0, "end": 4}, {"category": "blood_type", "start": 21, "end": 31}]}
 {"text": "No identifiers here.", "label": []}
 ```
 

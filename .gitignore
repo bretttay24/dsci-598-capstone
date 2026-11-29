@@ -13,4 +13,6 @@ notes/
 *.gguf
 /models/**/*.bin
 scripts/hf_smoke_test.py
-models/references/privacy-filter-main
+models/references/
+.cache  
+models/opf_pii_phi_v1  
