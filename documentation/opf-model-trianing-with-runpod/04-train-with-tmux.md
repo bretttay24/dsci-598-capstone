@@ -27,8 +27,12 @@ The files are erased when the pod stops because my pod has no volume, and the co
 | Go back into the session later | `tmux attach -t train` |
 | List the sessions that are running | `tmux ls` |
 | Scroll up through the output | Press Ctrl+B, then `[`, use the arrow keys, and press `q` when done |
+| Close the training session after training finishes | Type `exit` at the shell prompt inside the session |
 
 Leaving a session running in the background is called detaching. Going back in is called attaching. Detaching is optional. If training is running inside tmux, it keeps going whether you detach first or simply close VS Code.
+
+> [!NOTE]
+> To scroll with the mouse wheel, run `tmux set -g mouse on` at a pod shell prompt after starting tmux. If training is already running, use a second terminal on the pod to run this command.
 
 ## 1. Start a tmux Session
 
@@ -43,13 +47,13 @@ The terminal looks almost the same, but a green bar appears at the bottom. The g
 
 ## 2. Start the Full Training Run
 
-Inside the tmux session, run the full training command.
+I started this run inside the tmux session on my pod.
 
 ```bash
 cd /workspace
 opf train /workspace/data/fine-tuning-files/train.jsonl \
-  --validation-dataset /workspace/data/fine-tuning-files/test.jsonl \
-  --max-validation-examples 10000 \
+  --validation-split 0.10 \
+  --shuffle-seed 0 \
   --label-space-json /workspace/data/fine-tuning-files/label_space.json \
   --epochs 5 \
   --learning-rate 1e-4 \
@@ -58,25 +62,19 @@ opf train /workspace/data/fine-tuning-files/train.jsonl \
   --output-dir /workspace/ckpt 2>&1 | tee /workspace/train.log
 ```
 
-<img src="images/tmux_training_terminal_command.png" alt="VS Code terminal inside a tmux session with the full opf train command entered" width="800">
+Validation examples let me check the model after each epoch without training on those examples. When I leave out `--validation-dataset`, OPF shuffles the training records and sets aside 10% for validation by default. I wrote `--validation-split 0.10` to make that choice explicit. A different fraction changes how much OPF sets aside. With `--shuffle-seed 0`, I get the same split each time I use the same input in the same order.
 
 ### What Changed From the Smoke Test
 
-- **No `--max-train-examples`.** The run uses all 100,000 training examples.
-- **`--max-validation-examples 10000`.** After each epoch, the model is scored on 10,000 test examples. Scoring does not train the model, so it is much faster than training.
+- **No `--max-train-examples`.** OPF loads all 100,000 records from the training file. It trains on 90,000 and scores the other 10,000 after each epoch. This run does not read the test file. I keep it for the final evaluation.
 - **`--epochs 5`.** The model makes 5 full passes through the training data.
 - **`--learning-rate 1e-4` and `--weight-decay 0.0`.** These settings, along with the 5 epochs, follow the recipe that OpenMed published for a full fine-tune of OPF on the same Nemotron-PII data [1].
 - **`--output-param-dtype bf16`.** The trained weights are saved in 16-bit brain floating point (bf16), a number format that takes half the space of the usual 32-bit format. The OpenMed recipe also trained in bf16 [1].
-- **`2>&1 | tee /workspace/train.log`.** `2>&1` sends error messages to the same place as normal output. `tee` shows the output on screen and also saves it to `train.log`, so the scores can be plotted later.
-
-> [!IMPORTANT]
-> Known limitation. I used test.jsonl as the validation dataset, so the same 10,000 test examples were scored after every epoch. The model never trained on them, but their scores were used to pick the best epoch. That means results on the full test set would be slightly optimistic. A cleaner setup holds out validation data from train.jsonl with --validation-split and leaves the test file untouched. The [evaluation guide](../opf-model-evaluation-with-runpod/README.md) explains how I account for this when scoring the model.
+- **`2>&1 | tee /workspace/train.log`.** `2>&1` sends error messages to the same place as normal output. `tee` shows the output on screen and also saves it to `train.log`.
 
 ### Why 5 Epochs and Not 2
 
 The model is only scored on the validation data at the end of each epoch. Two epochs would give only two points on each curve, which is not enough to see overfitting. Overfitting means the model starts memorizing the training data. It shows up when the validation loss stops falling and starts to rise while the training loss keeps falling. Five epochs give five points, which is enough to see that pattern.
-
-The smoke test printed a `best_epoch` line, so OPF tracks which epoch had the lowest validation loss. I still need to confirm in `finetune_summary.json` which epoch's weights end up saved.
 
 ## 3. Leave It Running
 
@@ -106,38 +104,16 @@ The Runpod **Pods** page also shows live use. During my run the GPU was at 91% u
 
 <img src="images/runpod_running.png" alt="Runpod Pods page showing the opf_training pod with 91 percent GPU utilization, 30 percent GPU memory, and a cost of 2.20 dollars per hour" width="800">
 
-## 5. Results
-
-> [!NOTE]
-> Placeholder. The full run has not finished yet. I will fill in this section when it does.
-
-| Epoch | Training loss | Validation loss | Validation token accuracy |
-| --- | --- | --- | --- |
-| 1 | Pending | Pending | Pending |
-| 2 | Pending | Pending | Pending |
-| 3 | Pending | Pending | Pending |
-| 4 | Pending | Pending | Pending |
-| 5 | Pending | Pending | Pending |
-
-- Total training time is pending.
-- Total cost is pending.
-- Best epoch is pending.
-
-I plan to plot training loss and validation loss for each epoch from `train.log` to check for overfitting.
-
-## 6. Copy the Results to My Computer
-
-> [!NOTE]
-> Placeholder. These are the planned steps. I have not run them yet.
+## 5. Copy the Checkpoint and Log to My Computer
 
 The pod has no volume, so everything must be copied off before the pod is stopped. These are the files to keep.
 
 | Path on the pod | What it holds |
 | --- | --- |
 | `/workspace/ckpt/` | The trained model, including `config.json`, `model.safetensors`, `finetune_summary.json`, and `USAGE.txt` |
-| `/workspace/train.log` | Everything the training run printed, used for plotting |
+| `/workspace/train.log` | Everything the training run printed |
 
-There are two planned ways to copy them.
+After training finishes, choose either way to copy the files.
 
 - **VS Code.** Right-click a file or folder in the Explorer panel and choose **Download**. This saves to a Windows folder. Then move the files into the Windows Subsystem for Linux (WSL) project through File Explorer at `\\wsl.localhost\Ubuntu\home\...`.
 - **Secure Copy Protocol (SCP) from the WSL terminal.** SCP copies files over SSH. The exposed Transmission Control Protocol (TCP) connection supports it [2]. Replace `PORT` and `POD_IP` with the values from the pod's **Connect** tab.
@@ -150,13 +126,20 @@ scp -P PORT root@POD_IP:/workspace/train.log ./
 The SCP commands use the WSL key, which is also saved in my Runpod account.
 
 > [!WARNING]
-> Check that the files arrived and that `model.safetensors` has a reasonable size before you stop the pod. After the pod stops, the files are gone.
+> Large files such as `model.safetensors` can take several minutes to download. A file can appear on your computer while it is still downloading. Keep the pod running until every transfer finishes. Before terminating the pod, check that each local file has the same size in bytes as the copy on the pod.
 
-## 7. Stop the Pod
+## 6. Stop the Pod or Evaluate the Model
 
-Only after the files are safely on your computer, go to the Runpod **Pods** page and terminate the pod. With no volume there is nothing left on the pod to keep, and a terminated pod stops all billing.
+**If you are done with the pod**, verify that the checkpoint and log are on your local computer. Then go to the Runpod **Pods** page and terminate the pod to stop billing. Closing tmux does not stop the pod.
 
-If you plan to evaluate the model on the same pod, do that before you stop it. The [evaluation guide](../opf-model-evaluation-with-runpod/README.md) covers that step.
+**If you want to evaluate on the same pod**, leave the pod running. If you detached from `train`, reconnect with `tmux attach -t train`. Once training finishes and the shell prompt returns, type `exit` inside `train`. Then start a new session from the pod shell.
+
+```bash
+tmux new -s evaluate
+```
+
+1. Check that the test file is on the pod at `/workspace/data/fine-tuning-files/test.jsonl`. If it is missing, upload it there before continuing.
+2. In your `evaluate` session, follow the [evaluation guide](../opf-model-evaluation-with-runpod/01-evaluate-my-model.md#2-run-the-evaluation) to see how I evaluated my trained model on Runpod.
 
 [Back to the guide overview](README.md)
 

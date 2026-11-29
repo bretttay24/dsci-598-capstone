@@ -1,0 +1,679 @@
+Default OPF checkpoint not found at /root/.opf/privacy_filter. Downloading from HuggingFace repo 'openai/privacy-filter' to /root/.opf/privacy_filter.
+Downloading bytes:           |  0.00B            
+Reconstructing (incomplete total...): |          |  0.00B /  0.00B            [A
+
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s][A[AWarning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+Reconstructing (incomplete total...):   0%|          |  0.00B / 4.11kB            [A
+Reconstructing (incomplete total...): 100%|██████████| 4.11kB / 4.11kB            [ADownloading bytes: ██████████| 4.11kB            
+
+Fetching 4 files:  25%|██▌       | 1/4 [00:00<00:00,  6.92it/s][A[A
+Reconstructing (incomplete total...):   0%|          | 4.11kB / 2.80GB            [A
+Reconstructing (incomplete total...):   0%|          | 4.11kB / 2.80GB            [A
+Reconstructing (incomplete total...):   0%|          | 4.82kB / 2.80GB            [A
+
+Fetching 4 files:  75%|███████▌  | 3/4 [00:00<00:00, 11.75it/s][A[ADownloading bytes:           |  495kB            
+Reconstructing (incomplete total...):   0%|          | 87.2kB / 2.80GB            [ADownloading bytes:           | 6.28MB,  538kB/s  Downloading bytes: ▏         | 44.5MB, 8.25MB/s  Downloading bytes: ▍         |  128MB, 68.5MB/s  Downloading bytes: ▊         |  210MB,  211MB/s  Downloading bytes: ▉         |  268MB,  281MB/s  Downloading bytes: █▏        |  321MB,  339MB/s  Downloading bytes: █▎        |  382MB,  381MB/s  Downloading bytes: █▋        |  468MB,  436MB/s  Downloading bytes: ██        |  581MB,  543MB/s  
+Reconstructing (incomplete total...):   3%|▎         | 76.5MB / 2.80GB, 84.5kB/s  [ADownloading bytes: ██▎       |  654MB,  552MB/s  Downloading bytes: ██▌       |  723MB,  592MB/s  Downloading bytes: ██▉       |  825MB,  617MB/s  
+Reconstructing (incomplete total...):   5%|▌         |  153MB / 2.80GB, 42.1MB/s  [ADownloading bytes: ███▍      |  948MB,  571MB/s  Downloading bytes: ███▋      | 1.04GB,  588MB/s  Downloading bytes: ████▏     | 1.17GB,  649MB/s  Downloading bytes: ████▍     | 1.23GB,  645MB/s  Downloading bytes: ████▊     | 1.35GB,  654MB/s  
+Reconstructing (incomplete total...):  14%|█▎        |  383MB / 2.80GB, 77.7MB/s  [ADownloading bytes: █████▎    | 1.49GB,  629MB/s  
+Reconstructing (incomplete total...):  25%|██▍       |  689MB / 2.80GB,  155MB/s  [ADownloading bytes: █████▌    | 1.56GB,  649MB/s  Downloading bytes: █████▊    | 1.63GB,  659MB/s  Downloading bytes: ██████    | 1.70GB,  662MB/s  
+Reconstructing (incomplete total...):  38%|███▊      | 1.07GB / 2.80GB,  342MB/s  [ADownloading bytes: ██████▍   | 1.82GB,  676MB/s  Downloading bytes: ██████▊   | 1.90GB,  608MB/s  Downloading bytes: ███████   | 1.97GB,  636MB/s  Downloading bytes: ███████▎  | 2.05GB,  658MB/s  Downloading bytes: ███████▋  | 2.16GB,  687MB/s  Downloading bytes: ████████▏ | 2.28GB,  626MB/s  Downloading bytes: ████████▌ | 2.39GB,  612MB/s  Downloading bytes: ████████▊ | 2.45GB,  586MB/s  
+Reconstructing (incomplete total...): 100%|█████████▉| 2.80GB / 2.80GB,  499MB/s  [AFetching 4 files: 100%|██████████| 4/4 [00:06<00:00,  1.51s/it]
+Downloading bytes: ██████████| 2.46GB,  428MB/s  Download complete: ██████████| 2.46GB,  428MB/s  
+Reconstruction complete: 100%|██████████| 2.80GB / 2.80GB,  777MB/s               [A
+Download complete: /root/.opf/privacy_filter
+------
+Download complete: ██████████| 2.46GB,  428MB/s  
+Reconstruction complete: 100%|██████████| 2.80GB / 2.80GB,  777MB/s  [ADownload complete: ██████████| 2.46GB,  428MB/s  
+Reconstruction complete: 100%|██████████| 2.80GB / 2.80GB,  777MB/s  
+info: rebuilt output head for target label space (221 labels; copied_rows=221; exact=5; fallback=216)
+training plan: epochs=5 train_examples=90000 train_windows=90000 validation_examples=10000 validation_windows=10000 progress_interval_s=15.0
+train progress: epoch=1/5 batch=129/22500 windows=516/90000 examples_seen=516/90000 tokens=116101 train_loss=0.659431 train_token_accuracy=0.8794 eta_epoch=43:32 eta_total=03:38:40
+train progress: epoch=1/5 batch=305/22500 windows=1220/90000 examples_seen=1220/90000 tokens=269783 train_loss=0.447593 train_token_accuracy=0.9136 eta_epoch=36:28 eta_total=03:04:20
+train progress: epoch=1/5 batch=474/22500 windows=1896/90000 examples_seen=1896/90000 tokens=423108 train_loss=0.352734 train_token_accuracy=0.9290 eta_epoch=34:55 eta_total=02:57:34
+train progress: epoch=1/5 batch=656/22500 windows=2624/90000 examples_seen=2624/90000 tokens=580105 train_loss=0.295714 train_token_accuracy=0.9397 eta_epoch=33:23 eta_total=02:50:56
+train progress: epoch=1/5 batch=833/22500 windows=3332/90000 examples_seen=3332/90000 tokens=734145 train_loss=0.263414 train_token_accuracy=0.9453 eta_epoch=32:36 eta_total=02:48:02
+train progress: epoch=1/5 batch=1008/22500 windows=4032/90000 examples_seen=4032/90000 tokens=885587 train_loss=0.235418 train_token_accuracy=0.9504 eta_epoch=32:05 eta_total=02:46:27
+train progress: epoch=1/5 batch=1187/22500 windows=4748/90000 examples_seen=4748/90000 tokens=1043740 train_loss=0.214009 train_token_accuracy=0.9544 eta_epoch=31:32 eta_total=02:44:42
+train progress: epoch=1/5 batch=1361/22500 windows=5444/90000 examples_seen=5444/90000 tokens=1194361 train_loss=0.199176 train_token_accuracy=0.9574 eta_epoch=31:10 eta_total=02:43:54
+train progress: epoch=1/5 batch=1533/22500 windows=6132/90000 examples_seen=6132/90000 tokens=1356262 train_loss=0.185889 train_token_accuracy=0.9600 eta_epoch=30:53 eta_total=02:43:25
+train progress: epoch=1/5 batch=1704/22500 windows=6816/90000 examples_seen=6816/90000 tokens=1512461 train_loss=0.175375 train_token_accuracy=0.9622 eta_epoch=30:38 eta_total=02:43:10
+train progress: epoch=1/5 batch=1884/22500 windows=7536/90000 examples_seen=7536/90000 tokens=1666576 train_loss=0.167772 train_token_accuracy=0.9637 eta_epoch=30:12 eta_total=02:42:05
+train progress: epoch=1/5 batch=2062/22500 windows=8248/90000 examples_seen=8248/90000 tokens=1822976 train_loss=0.159297 train_token_accuracy=0.9653 eta_epoch=29:51 eta_total=02:41:16
+train progress: epoch=1/5 batch=2238/22500 windows=8952/90000 examples_seen=8952/90000 tokens=1978457 train_loss=0.152569 train_token_accuracy=0.9666 eta_epoch=29:32 eta_total=02:40:41
+train progress: epoch=1/5 batch=2409/22500 windows=9636/90000 examples_seen=9636/90000 tokens=2134340 train_loss=0.147897 train_token_accuracy=0.9676 eta_epoch=29:17 eta_total=02:40:29
+train progress: epoch=1/5 batch=2587/22500 windows=10348/90000 examples_seen=10348/90000 tokens=2288406 train_loss=0.143171 train_token_accuracy=0.9685 eta_epoch=28:58 eta_total=02:39:52
+train progress: epoch=1/5 batch=2758/22500 windows=11032/90000 examples_seen=11032/90000 tokens=2442161 train_loss=0.138574 train_token_accuracy=0.9695 eta_epoch=28:43 eta_total=02:39:40
+train progress: epoch=1/5 batch=2928/22500 windows=11712/90000 examples_seen=11712/90000 tokens=2596518 train_loss=0.134507 train_token_accuracy=0.9703 eta_epoch=28:30 eta_total=02:39:34
+train progress: epoch=1/5 batch=3104/22500 windows=12416/90000 examples_seen=12416/90000 tokens=2751193 train_loss=0.130579 train_token_accuracy=0.9711 eta_epoch=28:13 eta_total=02:39:09
+train progress: epoch=1/5 batch=3277/22500 windows=13108/90000 examples_seen=13108/90000 tokens=2905632 train_loss=0.126793 train_token_accuracy=0.9719 eta_epoch=27:58 eta_total=02:38:52
+train progress: epoch=1/5 batch=3458/22500 windows=13832/90000 examples_seen=13832/90000 tokens=3056014 train_loss=0.124118 train_token_accuracy=0.9725 eta_epoch=27:38 eta_total=02:38:13
+train progress: epoch=1/5 batch=3635/22500 windows=14540/90000 examples_seen=14540/90000 tokens=3208205 train_loss=0.121698 train_token_accuracy=0.9730 eta_epoch=27:21 eta_total=02:37:47
+train progress: epoch=1/5 batch=3819/22500 windows=15276/90000 examples_seen=15276/90000 tokens=3364148 train_loss=0.118732 train_token_accuracy=0.9736 eta_epoch=27:00 eta_total=02:37:06
+train progress: epoch=1/5 batch=3997/22500 windows=15988/90000 examples_seen=15988/90000 tokens=3517927 train_loss=0.116248 train_token_accuracy=0.9741 eta_epoch=26:43 eta_total=02:36:40
+train progress: epoch=1/5 batch=4165/22500 windows=16660/90000 examples_seen=16660/90000 tokens=3675016 train_loss=0.114083 train_token_accuracy=0.9745 eta_epoch=26:30 eta_total=02:36:38
+train progress: epoch=1/5 batch=4343/22500 windows=17372/90000 examples_seen=17372/90000 tokens=3829358 train_loss=0.111876 train_token_accuracy=0.9750 eta_epoch=26:13 eta_total=02:36:13
+train progress: epoch=1/5 batch=4516/22500 windows=18064/90000 examples_seen=18064/90000 tokens=3982408 train_loss=0.110012 train_token_accuracy=0.9753 eta_epoch=25:59 eta_total=02:35:59
+train progress: epoch=1/5 batch=4689/22500 windows=18756/90000 examples_seen=18756/90000 tokens=4141024 train_loss=0.108038 train_token_accuracy=0.9757 eta_epoch=25:44 eta_total=02:35:46
+train progress: epoch=1/5 batch=4868/22500 windows=19472/90000 examples_seen=19472/90000 tokens=4289912 train_loss=0.106144 train_token_accuracy=0.9761 eta_epoch=25:27 eta_total=02:35:21
+train progress: epoch=1/5 batch=5044/22500 windows=20176/90000 examples_seen=20176/90000 tokens=4443604 train_loss=0.104573 train_token_accuracy=0.9764 eta_epoch=25:11 eta_total=02:35:00
+train progress: epoch=1/5 batch=5220/22500 windows=20880/90000 examples_seen=20880/90000 tokens=4598984 train_loss=0.103132 train_token_accuracy=0.9767 eta_epoch=24:55 eta_total=02:34:41
+train progress: epoch=1/5 batch=5400/22500 windows=21600/90000 examples_seen=21600/90000 tokens=4753545 train_loss=0.101890 train_token_accuracy=0.9770 eta_epoch=24:38 eta_total=02:34:16
+train progress: epoch=1/5 batch=5580/22500 windows=22320/90000 examples_seen=22320/90000 tokens=4908175 train_loss=0.100356 train_token_accuracy=0.9773 eta_epoch=24:21 eta_total=02:33:50
+train progress: epoch=1/5 batch=5753/22500 windows=23012/90000 examples_seen=23012/90000 tokens=5060748 train_loss=0.098908 train_token_accuracy=0.9776 eta_epoch=24:06 eta_total=02:33:38
+train progress: epoch=1/5 batch=5920/22500 windows=23680/90000 examples_seen=23680/90000 tokens=5215455 train_loss=0.099059 train_token_accuracy=0.9777 eta_epoch=23:53 eta_total=02:33:34
+train progress: epoch=1/5 batch=6099/22500 windows=24396/90000 examples_seen=24396/90000 tokens=5369389 train_loss=0.097833 train_token_accuracy=0.9780 eta_epoch=23:37 eta_total=02:33:11
+train progress: epoch=1/5 batch=6274/22500 windows=25096/90000 examples_seen=25096/90000 tokens=5523323 train_loss=0.096493 train_token_accuracy=0.9783 eta_epoch=23:22 eta_total=02:32:55
+train progress: epoch=1/5 batch=6453/22500 windows=25812/90000 examples_seen=25812/90000 tokens=5680171 train_loss=0.094943 train_token_accuracy=0.9786 eta_epoch=23:05 eta_total=02:32:33
+train progress: epoch=1/5 batch=6622/22500 windows=26488/90000 examples_seen=26488/90000 tokens=5828499 train_loss=0.093919 train_token_accuracy=0.9788 eta_epoch=22:52 eta_total=02:32:25
+train progress: epoch=1/5 batch=6793/22500 windows=27172/90000 examples_seen=27172/90000 tokens=5981737 train_loss=0.093400 train_token_accuracy=0.9790 eta_epoch=22:37 eta_total=02:32:15
+train progress: epoch=1/5 batch=6968/22500 windows=27872/90000 examples_seen=27872/90000 tokens=6135776 train_loss=0.092364 train_token_accuracy=0.9792 eta_epoch=22:22 eta_total=02:31:59
+train progress: epoch=1/5 batch=7143/22500 windows=28572/90000 examples_seen=28572/90000 tokens=6286666 train_loss=0.091383 train_token_accuracy=0.9794 eta_epoch=22:07 eta_total=02:31:42
+train progress: epoch=1/5 batch=7313/22500 windows=29252/90000 examples_seen=29252/90000 tokens=6436900 train_loss=0.090515 train_token_accuracy=0.9796 eta_epoch=21:53 eta_total=02:31:32
+train progress: epoch=1/5 batch=7484/22500 windows=29936/90000 examples_seen=29936/90000 tokens=6594014 train_loss=0.089567 train_token_accuracy=0.9798 eta_epoch=21:38 eta_total=02:31:21
+train progress: epoch=1/5 batch=7666/22500 windows=30664/90000 examples_seen=30664/90000 tokens=6747619 train_loss=0.088785 train_token_accuracy=0.9799 eta_epoch=21:21 eta_total=02:30:56
+train progress: epoch=1/5 batch=7846/22500 windows=31384/90000 examples_seen=31384/90000 tokens=6900631 train_loss=0.088171 train_token_accuracy=0.9801 eta_epoch=21:05 eta_total=02:30:33
+train progress: epoch=1/5 batch=8024/22500 windows=32096/90000 examples_seen=32096/90000 tokens=7055915 train_loss=0.087401 train_token_accuracy=0.9802 eta_epoch=20:49 eta_total=02:30:14
+train progress: epoch=1/5 batch=8204/22500 windows=32816/90000 examples_seen=32816/90000 tokens=7210730 train_loss=0.086718 train_token_accuracy=0.9803 eta_epoch=20:33 eta_total=02:29:52
+train progress: epoch=1/5 batch=8380/22500 windows=33520/90000 examples_seen=33520/90000 tokens=7363925 train_loss=0.085737 train_token_accuracy=0.9805 eta_epoch=20:17 eta_total=02:29:36
+train progress: epoch=1/5 batch=8567/22500 windows=34268/90000 examples_seen=34268/90000 tokens=7520776 train_loss=0.084973 train_token_accuracy=0.9807 eta_epoch=19:59 eta_total=02:29:06
+train progress: epoch=1/5 batch=8750/22500 windows=35000/90000 examples_seen=35000/90000 tokens=7681174 train_loss=0.084409 train_token_accuracy=0.9808 eta_epoch=19:42 eta_total=02:28:42
+train progress: epoch=1/5 batch=8931/22500 windows=35724/90000 examples_seen=35724/90000 tokens=7837556 train_loss=0.083659 train_token_accuracy=0.9810 eta_epoch=19:26 eta_total=02:28:20
+train progress: epoch=1/5 batch=9105/22500 windows=36420/90000 examples_seen=36420/90000 tokens=7991944 train_loss=0.083402 train_token_accuracy=0.9810 eta_epoch=19:11 eta_total=02:28:06
+train progress: epoch=1/5 batch=9284/22500 windows=37136/90000 examples_seen=37136/90000 tokens=8149791 train_loss=0.082593 train_token_accuracy=0.9812 eta_epoch=18:55 eta_total=02:27:47
+train progress: epoch=1/5 batch=9458/22500 windows=37832/90000 examples_seen=37832/90000 tokens=8300872 train_loss=0.081906 train_token_accuracy=0.9813 eta_epoch=18:41 eta_total=02:27:33
+train progress: epoch=1/5 batch=9638/22500 windows=38552/90000 examples_seen=38552/90000 tokens=8452269 train_loss=0.081304 train_token_accuracy=0.9815 eta_epoch=18:25 eta_total=02:27:14
+train progress: epoch=1/5 batch=9819/22500 windows=39276/90000 examples_seen=39276/90000 tokens=8604226 train_loss=0.080916 train_token_accuracy=0.9816 eta_epoch=18:08 eta_total=02:26:53
+train progress: epoch=1/5 batch=10002/22500 windows=40008/90000 examples_seen=40008/90000 tokens=8758496 train_loss=0.080397 train_token_accuracy=0.9817 eta_epoch=17:52 eta_total=02:26:30
+train progress: epoch=1/5 batch=10180/22500 windows=40720/90000 examples_seen=40720/90000 tokens=8913521 train_loss=0.079812 train_token_accuracy=0.9818 eta_epoch=17:36 eta_total=02:26:13
+train progress: epoch=1/5 batch=10360/22500 windows=41440/90000 examples_seen=41440/90000 tokens=9070449 train_loss=0.079386 train_token_accuracy=0.9819 eta_epoch=17:20 eta_total=02:25:53
+train progress: epoch=1/5 batch=10538/22500 windows=42152/90000 examples_seen=42152/90000 tokens=9224618 train_loss=0.078916 train_token_accuracy=0.9820 eta_epoch=17:05 eta_total=02:25:35
+train progress: epoch=1/5 batch=10717/22500 windows=42868/90000 examples_seen=42868/90000 tokens=9379408 train_loss=0.078372 train_token_accuracy=0.9821 eta_epoch=16:49 eta_total=02:25:17
+train progress: epoch=1/5 batch=10893/22500 windows=43572/90000 examples_seen=43572/90000 tokens=9535157 train_loss=0.077849 train_token_accuracy=0.9822 eta_epoch=16:34 eta_total=02:25:02
+train progress: epoch=1/5 batch=11065/22500 windows=44260/90000 examples_seen=44260/90000 tokens=9687749 train_loss=0.077323 train_token_accuracy=0.9823 eta_epoch=16:20 eta_total=02:24:50
+train progress: epoch=1/5 batch=11241/22500 windows=44964/90000 examples_seen=44964/90000 tokens=9843552 train_loss=0.076990 train_token_accuracy=0.9824 eta_epoch=16:05 eta_total=02:24:35
+train progress: epoch=1/5 batch=11426/22500 windows=45704/90000 examples_seen=45704/90000 tokens=10005662 train_loss=0.076572 train_token_accuracy=0.9825 eta_epoch=15:48 eta_total=02:24:12
+train progress: epoch=1/5 batch=11609/22500 windows=46436/90000 examples_seen=46436/90000 tokens=10164455 train_loss=0.076377 train_token_accuracy=0.9825 eta_epoch=15:32 eta_total=02:23:51
+train progress: epoch=1/5 batch=11794/22500 windows=47176/90000 examples_seen=47176/90000 tokens=10323869 train_loss=0.075883 train_token_accuracy=0.9826 eta_epoch=15:15 eta_total=02:23:29
+train progress: epoch=1/5 batch=11977/22500 windows=47908/90000 examples_seen=47908/90000 tokens=10484504 train_loss=0.075468 train_token_accuracy=0.9827 eta_epoch=14:59 eta_total=02:23:08
+train progress: epoch=1/5 batch=12155/22500 windows=48620/90000 examples_seen=48620/90000 tokens=10635676 train_loss=0.075076 train_token_accuracy=0.9828 eta_epoch=14:44 eta_total=02:22:51
+train progress: epoch=1/5 batch=12338/22500 windows=49352/90000 examples_seen=49352/90000 tokens=10787642 train_loss=0.074549 train_token_accuracy=0.9829 eta_epoch=14:27 eta_total=02:22:31
+train progress: epoch=1/5 batch=12516/22500 windows=50064/90000 examples_seen=50064/90000 tokens=10942846 train_loss=0.074142 train_token_accuracy=0.9830 eta_epoch=14:12 eta_total=02:22:14
+train progress: epoch=1/5 batch=12698/22500 windows=50792/90000 examples_seen=50792/90000 tokens=11094450 train_loss=0.073777 train_token_accuracy=0.9831 eta_epoch=13:56 eta_total=02:21:55
+train progress: epoch=1/5 batch=12875/22500 windows=51500/90000 examples_seen=51500/90000 tokens=11249331 train_loss=0.073579 train_token_accuracy=0.9831 eta_epoch=13:41 eta_total=02:21:39
+train progress: epoch=1/5 batch=13046/22500 windows=52184/90000 examples_seen=52184/90000 tokens=11405250 train_loss=0.073198 train_token_accuracy=0.9832 eta_epoch=13:27 eta_total=02:21:28
+train progress: epoch=1/5 batch=13228/22500 windows=52912/90000 examples_seen=52912/90000 tokens=11555206 train_loss=0.072867 train_token_accuracy=0.9832 eta_epoch=13:11 eta_total=02:21:08
+train progress: epoch=1/5 batch=13397/22500 windows=53588/90000 examples_seen=53588/90000 tokens=11709467 train_loss=0.072497 train_token_accuracy=0.9833 eta_epoch=12:57 eta_total=02:20:59
+train progress: epoch=1/5 batch=13575/22500 windows=54300/90000 examples_seen=54300/90000 tokens=11863191 train_loss=0.072095 train_token_accuracy=0.9834 eta_epoch=12:42 eta_total=02:20:42
+train progress: epoch=1/5 batch=13752/22500 windows=55008/90000 examples_seen=55008/90000 tokens=12017437 train_loss=0.071778 train_token_accuracy=0.9835 eta_epoch=12:26 eta_total=02:20:26
+train progress: epoch=1/5 batch=13928/22500 windows=55712/90000 examples_seen=55712/90000 tokens=12170950 train_loss=0.071440 train_token_accuracy=0.9835 eta_epoch=12:11 eta_total=02:20:11
+train progress: epoch=1/5 batch=14103/22500 windows=56412/90000 examples_seen=56412/90000 tokens=12322639 train_loss=0.071096 train_token_accuracy=0.9836 eta_epoch=11:57 eta_total=02:19:57
+train progress: epoch=1/5 batch=14283/22500 windows=57132/90000 examples_seen=57132/90000 tokens=12477864 train_loss=0.070795 train_token_accuracy=0.9837 eta_epoch=11:41 eta_total=02:19:39
+train progress: epoch=1/5 batch=14460/22500 windows=57840/90000 examples_seen=57840/90000 tokens=12627832 train_loss=0.070524 train_token_accuracy=0.9837 eta_epoch=11:26 eta_total=02:19:24
+train progress: epoch=1/5 batch=14637/22500 windows=58548/90000 examples_seen=58548/90000 tokens=12783699 train_loss=0.070065 train_token_accuracy=0.9838 eta_epoch=11:11 eta_total=02:19:08
+train progress: epoch=1/5 batch=14820/22500 windows=59280/90000 examples_seen=59280/90000 tokens=12936231 train_loss=0.069750 train_token_accuracy=0.9839 eta_epoch=10:55 eta_total=02:18:49
+train progress: epoch=1/5 batch=14995/22500 windows=59980/90000 examples_seen=59980/90000 tokens=13082905 train_loss=0.069581 train_token_accuracy=0.9839 eta_epoch=10:40 eta_total=02:18:34
+train progress: epoch=1/5 batch=15164/22500 windows=60656/90000 examples_seen=60656/90000 tokens=13233331 train_loss=0.069305 train_token_accuracy=0.9840 eta_epoch=10:26 eta_total=02:18:24
+train progress: epoch=1/5 batch=15340/22500 windows=61360/90000 examples_seen=61360/90000 tokens=13386223 train_loss=0.069115 train_token_accuracy=0.9840 eta_epoch=10:11 eta_total=02:18:09
+train progress: epoch=1/5 batch=15518/22500 windows=62072/90000 examples_seen=62072/90000 tokens=13538884 train_loss=0.068824 train_token_accuracy=0.9841 eta_epoch=09:56 eta_total=02:17:53
+train progress: epoch=1/5 batch=15696/22500 windows=62784/90000 examples_seen=62784/90000 tokens=13694353 train_loss=0.068528 train_token_accuracy=0.9841 eta_epoch=09:40 eta_total=02:17:37
+train progress: epoch=1/5 batch=15876/22500 windows=63504/90000 examples_seen=63504/90000 tokens=13844280 train_loss=0.068306 train_token_accuracy=0.9842 eta_epoch=09:25 eta_total=02:17:20
+train progress: epoch=1/5 batch=16051/22500 windows=64204/90000 examples_seen=64204/90000 tokens=13997513 train_loss=0.068045 train_token_accuracy=0.9842 eta_epoch=09:10 eta_total=02:17:06
+train progress: epoch=1/5 batch=16228/22500 windows=64912/90000 examples_seen=64912/90000 tokens=14149835 train_loss=0.067713 train_token_accuracy=0.9843 eta_epoch=08:55 eta_total=02:16:51
+train progress: epoch=1/5 batch=16406/22500 windows=65624/90000 examples_seen=65624/90000 tokens=14309723 train_loss=0.067497 train_token_accuracy=0.9844 eta_epoch=08:40 eta_total=02:16:35
+train progress: epoch=1/5 batch=16577/22500 windows=66308/90000 examples_seen=66308/90000 tokens=14462367 train_loss=0.067300 train_token_accuracy=0.9844 eta_epoch=08:25 eta_total=02:16:23
+train progress: epoch=1/5 batch=16748/22500 windows=66992/90000 examples_seen=66992/90000 tokens=14614854 train_loss=0.067150 train_token_accuracy=0.9844 eta_epoch=08:11 eta_total=02:16:11
+train progress: epoch=1/5 batch=16924/22500 windows=67696/90000 examples_seen=67696/90000 tokens=14767370 train_loss=0.066913 train_token_accuracy=0.9845 eta_epoch=07:56 eta_total=02:15:57
+train progress: epoch=1/5 batch=17101/22500 windows=68404/90000 examples_seen=68404/90000 tokens=14921471 train_loss=0.066655 train_token_accuracy=0.9845 eta_epoch=07:41 eta_total=02:15:41
+train progress: epoch=1/5 batch=17276/22500 windows=69104/90000 examples_seen=69104/90000 tokens=15075122 train_loss=0.066454 train_token_accuracy=0.9846 eta_epoch=07:26 eta_total=02:15:27
+train progress: epoch=1/5 batch=17447/22500 windows=69788/90000 examples_seen=69788/90000 tokens=15230426 train_loss=0.066185 train_token_accuracy=0.9846 eta_epoch=07:11 eta_total=02:15:15
+train progress: epoch=1/5 batch=17623/22500 windows=70492/90000 examples_seen=70492/90000 tokens=15383748 train_loss=0.065923 train_token_accuracy=0.9846 eta_epoch=06:56 eta_total=02:15:00
+train progress: epoch=1/5 batch=17801/22500 windows=71204/90000 examples_seen=71204/90000 tokens=15534626 train_loss=0.065736 train_token_accuracy=0.9847 eta_epoch=06:41 eta_total=02:14:44
+train progress: epoch=1/5 batch=17972/22500 windows=71888/90000 examples_seen=71888/90000 tokens=15687671 train_loss=0.065524 train_token_accuracy=0.9847 eta_epoch=06:27 eta_total=02:14:31
+train progress: epoch=1/5 batch=18147/22500 windows=72588/90000 examples_seen=72588/90000 tokens=15843869 train_loss=0.065324 train_token_accuracy=0.9848 eta_epoch=06:12 eta_total=02:14:17
+train progress: epoch=1/5 batch=18325/22500 windows=73300/90000 examples_seen=73300/90000 tokens=15998573 train_loss=0.065099 train_token_accuracy=0.9848 eta_epoch=05:56 eta_total=02:14:01
+train progress: epoch=1/5 batch=18504/22500 windows=74016/90000 examples_seen=74016/90000 tokens=16149128 train_loss=0.064959 train_token_accuracy=0.9849 eta_epoch=05:41 eta_total=02:13:45
+train progress: epoch=1/5 batch=18679/22500 windows=74716/90000 examples_seen=74716/90000 tokens=16304890 train_loss=0.064739 train_token_accuracy=0.9849 eta_epoch=05:26 eta_total=02:13:30
+train progress: epoch=1/5 batch=18856/22500 windows=75424/90000 examples_seen=75424/90000 tokens=16460704 train_loss=0.064515 train_token_accuracy=0.9850 eta_epoch=05:11 eta_total=02:13:15
+train progress: epoch=1/5 batch=19035/22500 windows=76140/90000 examples_seen=76140/90000 tokens=16615789 train_loss=0.064383 train_token_accuracy=0.9850 eta_epoch=04:56 eta_total=02:12:59
+train progress: epoch=1/5 batch=19206/22500 windows=76824/90000 examples_seen=76824/90000 tokens=16768107 train_loss=0.064132 train_token_accuracy=0.9850 eta_epoch=04:41 eta_total=02:12:46
+train progress: epoch=1/5 batch=19386/22500 windows=77544/90000 examples_seen=77544/90000 tokens=16926817 train_loss=0.063952 train_token_accuracy=0.9851 eta_epoch=04:26 eta_total=02:12:29
+train progress: epoch=1/5 batch=19558/22500 windows=78232/90000 examples_seen=78232/90000 tokens=17079973 train_loss=0.063773 train_token_accuracy=0.9851 eta_epoch=04:11 eta_total=02:12:16
+train progress: epoch=1/5 batch=19743/22500 windows=78972/90000 examples_seen=78972/90000 tokens=17234317 train_loss=0.063591 train_token_accuracy=0.9851 eta_epoch=03:55 eta_total=02:11:57
+train progress: epoch=1/5 batch=19918/22500 windows=79672/90000 examples_seen=79672/90000 tokens=17386405 train_loss=0.063419 train_token_accuracy=0.9852 eta_epoch=03:40 eta_total=02:11:42
+train progress: epoch=1/5 batch=20096/22500 windows=80384/90000 examples_seen=80384/90000 tokens=17541264 train_loss=0.063291 train_token_accuracy=0.9852 eta_epoch=03:25 eta_total=02:11:26
+train progress: epoch=1/5 batch=20276/22500 windows=81104/90000 examples_seen=81104/90000 tokens=17693730 train_loss=0.063145 train_token_accuracy=0.9852 eta_epoch=03:10 eta_total=02:11:10
+train progress: epoch=1/5 batch=20451/22500 windows=81804/90000 examples_seen=81804/90000 tokens=17846430 train_loss=0.062972 train_token_accuracy=0.9853 eta_epoch=02:55 eta_total=02:10:55
+train progress: epoch=1/5 batch=20621/22500 windows=82484/90000 examples_seen=82484/90000 tokens=18000192 train_loss=0.062821 train_token_accuracy=0.9853 eta_epoch=02:40 eta_total=02:10:43
+train progress: epoch=1/5 batch=20798/22500 windows=83192/90000 examples_seen=83192/90000 tokens=18155371 train_loss=0.062614 train_token_accuracy=0.9853 eta_epoch=02:25 eta_total=02:10:28
+train progress: epoch=1/5 batch=20974/22500 windows=83896/90000 examples_seen=83896/90000 tokens=18309677 train_loss=0.062452 train_token_accuracy=0.9854 eta_epoch=02:10 eta_total=02:10:13
+train progress: epoch=1/5 batch=21152/22500 windows=84608/90000 examples_seen=84608/90000 tokens=18463525 train_loss=0.062262 train_token_accuracy=0.9854 eta_epoch=01:55 eta_total=02:09:57
+train progress: epoch=1/5 batch=21331/22500 windows=85324/90000 examples_seen=85324/90000 tokens=18615676 train_loss=0.062132 train_token_accuracy=0.9854 eta_epoch=01:40 eta_total=02:09:41
+train progress: epoch=1/5 batch=21508/22500 windows=86032/90000 examples_seen=86032/90000 tokens=18768711 train_loss=0.061956 train_token_accuracy=0.9855 eta_epoch=01:25 eta_total=02:09:25
+train progress: epoch=1/5 batch=21678/22500 windows=86712/90000 examples_seen=86712/90000 tokens=18922790 train_loss=0.061800 train_token_accuracy=0.9855 eta_epoch=01:10 eta_total=02:09:13
+train progress: epoch=1/5 batch=21859/22500 windows=87436/90000 examples_seen=87436/90000 tokens=19079827 train_loss=0.061701 train_token_accuracy=0.9855 eta_epoch=00:55 eta_total=02:08:56
+train progress: epoch=1/5 batch=22033/22500 windows=88132/90000 examples_seen=88132/90000 tokens=19231678 train_loss=0.061561 train_token_accuracy=0.9856 eta_epoch=00:40 eta_total=02:08:42
+train progress: epoch=1/5 batch=22213/22500 windows=88852/90000 examples_seen=88852/90000 tokens=19383372 train_loss=0.061343 train_token_accuracy=0.9856 eta_epoch=00:24 eta_total=02:08:25
+train progress: epoch=1/5 batch=22385/22500 windows=89540/90000 examples_seen=89540/90000 tokens=19535912 train_loss=0.061183 train_token_accuracy=0.9856 eta_epoch=00:10 eta_total=02:08:12
+train progress: epoch=1/5 batch=22500/22500 windows=90000/90000 examples_seen=90000/90000 tokens=19632019 train_loss=0.061073 train_token_accuracy=0.9857 eta_epoch=00:00 eta_total=02:08:00
+epoch 1/5: train_loss=0.061073 val_loss=0.042541 val_token_accuracy=0.9897 optimizer_steps=22500
+train progress: epoch=2/5 batch=174/22500 windows=696/90000 examples_seen=696/90000 tokens=151472 train_loss=0.030943 train_token_accuracy=0.9916 eta_epoch=32:11 eta_total=02:09:29
+train progress: epoch=2/5 batch=349/22500 windows=1396/90000 examples_seen=1396/90000 tokens=305763 train_loss=0.033010 train_token_accuracy=0.9913 eta_epoch=31:50 eta_total=02:08:48
+train progress: epoch=2/5 batch=524/22500 windows=2096/90000 examples_seen=2096/90000 tokens=460672 train_loss=0.035341 train_token_accuracy=0.9911 eta_epoch=31:34 eta_total=02:08:32
+train progress: epoch=2/5 batch=705/22500 windows=2820/90000 examples_seen=2820/90000 tokens=616398 train_loss=0.036430 train_token_accuracy=0.9909 eta_epoch=31:02 eta_total=02:07:09
+train progress: epoch=2/5 batch=879/22500 windows=3516/90000 examples_seen=3516/90000 tokens=768865 train_loss=0.036511 train_token_accuracy=0.9908 eta_epoch=30:51 eta_total=02:07:09
+train progress: epoch=2/5 batch=1053/22500 windows=4212/90000 examples_seen=4212/90000 tokens=923461 train_loss=0.036886 train_token_accuracy=0.9906 eta_epoch=30:39 eta_total=02:07:06
+train progress: epoch=2/5 batch=1225/22500 windows=4900/90000 examples_seen=4900/90000 tokens=1080893 train_loss=0.037454 train_token_accuracy=0.9906 eta_epoch=30:29 eta_total=02:07:12
+train progress: epoch=2/5 batch=1398/22500 windows=5592/90000 examples_seen=5592/90000 tokens=1233174 train_loss=0.037438 train_token_accuracy=0.9905 eta_epoch=30:17 eta_total=02:07:11
+train progress: epoch=2/5 batch=1567/22500 windows=6268/90000 examples_seen=6268/90000 tokens=1383311 train_loss=0.037198 train_token_accuracy=0.9905 eta_epoch=30:10 eta_total=02:07:25
+train progress: epoch=2/5 batch=1739/22500 windows=6956/90000 examples_seen=6956/90000 tokens=1535030 train_loss=0.038699 train_token_accuracy=0.9902 eta_epoch=29:57 eta_total=02:07:17
+train progress: epoch=2/5 batch=1922/22500 windows=7688/90000 examples_seen=7688/90000 tokens=1690392 train_loss=0.038682 train_token_accuracy=0.9902 eta_epoch=29:32 eta_total=02:06:26
+train progress: epoch=2/5 batch=2094/22500 windows=8376/90000 examples_seen=8376/90000 tokens=1842942 train_loss=0.039496 train_token_accuracy=0.9900 eta_epoch=29:20 eta_total=02:06:20
+train progress: epoch=2/5 batch=2270/22500 windows=9080/90000 examples_seen=9080/90000 tokens=2001001 train_loss=0.039463 train_token_accuracy=0.9901 eta_epoch=29:04 eta_total=02:06:01
+train progress: epoch=2/5 batch=2443/22500 windows=9772/90000 examples_seen=9772/90000 tokens=2150590 train_loss=0.039722 train_token_accuracy=0.9901 eta_epoch=28:50 eta_total=02:05:50
+train progress: epoch=2/5 batch=2620/22500 windows=10480/90000 examples_seen=10480/90000 tokens=2306700 train_loss=0.039720 train_token_accuracy=0.9901 eta_epoch=28:32 eta_total=02:05:27
+train progress: epoch=2/5 batch=2802/22500 windows=11208/90000 examples_seen=11208/90000 tokens=2459596 train_loss=0.039569 train_token_accuracy=0.9901 eta_epoch=28:12 eta_total=02:04:51
+train progress: epoch=2/5 batch=2981/22500 windows=11924/90000 examples_seen=11924/90000 tokens=2609285 train_loss=0.039454 train_token_accuracy=0.9902 eta_epoch=27:55 eta_total=02:04:27
+train progress: epoch=2/5 batch=3156/22500 windows=12624/90000 examples_seen=12624/90000 tokens=2764824 train_loss=0.039499 train_token_accuracy=0.9901 eta_epoch=27:40 eta_total=02:04:12
+train progress: epoch=2/5 batch=3329/22500 windows=13316/90000 examples_seen=13316/90000 tokens=2919291 train_loss=0.040062 train_token_accuracy=0.9900 eta_epoch=27:26 eta_total=02:04:03
+train progress: epoch=2/5 batch=3510/22500 windows=14040/90000 examples_seen=14040/90000 tokens=3072706 train_loss=0.039768 train_token_accuracy=0.9901 eta_epoch=27:08 eta_total=02:03:36
+train progress: epoch=2/5 batch=3685/22500 windows=14740/90000 examples_seen=14740/90000 tokens=3223990 train_loss=0.039650 train_token_accuracy=0.9901 eta_epoch=26:53 eta_total=02:03:22
+train progress: epoch=2/5 batch=3865/22500 windows=15460/90000 examples_seen=15460/90000 tokens=3377323 train_loss=0.039380 train_token_accuracy=0.9902 eta_epoch=26:36 eta_total=02:02:59
+train progress: epoch=2/5 batch=4048/22500 windows=16192/90000 examples_seen=16192/90000 tokens=3529987 train_loss=0.039454 train_token_accuracy=0.9902 eta_epoch=26:18 eta_total=02:02:30
+train progress: epoch=2/5 batch=4228/22500 windows=16912/90000 examples_seen=16912/90000 tokens=3683800 train_loss=0.039271 train_token_accuracy=0.9902 eta_epoch=26:01 eta_total=02:02:08
+train progress: epoch=2/5 batch=4407/22500 windows=17628/90000 examples_seen=17628/90000 tokens=3838226 train_loss=0.038973 train_token_accuracy=0.9903 eta_epoch=25:45 eta_total=02:01:48
+train progress: epoch=2/5 batch=4583/22500 windows=18332/90000 examples_seen=18332/90000 tokens=3992847 train_loss=0.039011 train_token_accuracy=0.9902 eta_epoch=25:30 eta_total=02:01:34
+train progress: epoch=2/5 batch=4760/22500 windows=19040/90000 examples_seen=19040/90000 tokens=4147027 train_loss=0.038682 train_token_accuracy=0.9903 eta_epoch=25:15 eta_total=02:01:18
+train progress: epoch=2/5 batch=4935/22500 windows=19740/90000 examples_seen=19740/90000 tokens=4300499 train_loss=0.038720 train_token_accuracy=0.9903 eta_epoch=25:00 eta_total=02:01:04
+train progress: epoch=2/5 batch=5113/22500 windows=20452/90000 examples_seen=20452/90000 tokens=4453618 train_loss=0.038880 train_token_accuracy=0.9902 eta_epoch=24:44 eta_total=02:00:47
+train progress: epoch=2/5 batch=5293/22500 windows=21172/90000 examples_seen=21172/90000 tokens=4609491 train_loss=0.038918 train_token_accuracy=0.9903 eta_epoch=24:28 eta_total=02:00:27
+train progress: epoch=2/5 batch=5465/22500 windows=21860/90000 examples_seen=21860/90000 tokens=4763162 train_loss=0.039008 train_token_accuracy=0.9902 eta_epoch=24:14 eta_total=02:00:18
+train progress: epoch=2/5 batch=5646/22500 windows=22584/90000 examples_seen=22584/90000 tokens=4917373 train_loss=0.038772 train_token_accuracy=0.9903 eta_epoch=23:58 eta_total=01:59:56
+train progress: epoch=2/5 batch=5823/22500 windows=23292/90000 examples_seen=23292/90000 tokens=5072501 train_loss=0.038708 train_token_accuracy=0.9903 eta_epoch=23:42 eta_total=01:59:40
+train progress: epoch=2/5 batch=5998/22500 windows=23992/90000 examples_seen=23992/90000 tokens=5228806 train_loss=0.038778 train_token_accuracy=0.9903 eta_epoch=23:28 eta_total=01:59:27
+train progress: epoch=2/5 batch=6173/22500 windows=24692/90000 examples_seen=24692/90000 tokens=5386680 train_loss=0.038704 train_token_accuracy=0.9903 eta_epoch=23:13 eta_total=01:59:14
+train progress: epoch=2/5 batch=6352/22500 windows=25408/90000 examples_seen=25408/90000 tokens=5542785 train_loss=0.038743 train_token_accuracy=0.9902 eta_epoch=22:58 eta_total=01:58:56
+train progress: epoch=2/5 batch=6527/22500 windows=26108/90000 examples_seen=26108/90000 tokens=5690872 train_loss=0.038704 train_token_accuracy=0.9903 eta_epoch=22:43 eta_total=01:58:42
+train progress: epoch=2/5 batch=6702/22500 windows=26808/90000 examples_seen=26808/90000 tokens=5850660 train_loss=0.038746 train_token_accuracy=0.9902 eta_epoch=22:28 eta_total=01:58:29
+train progress: epoch=2/5 batch=6880/22500 windows=27520/90000 examples_seen=27520/90000 tokens=6003225 train_loss=0.038621 train_token_accuracy=0.9903 eta_epoch=22:13 eta_total=01:58:12
+train progress: epoch=2/5 batch=7063/22500 windows=28252/90000 examples_seen=28252/90000 tokens=6159414 train_loss=0.038638 train_token_accuracy=0.9903 eta_epoch=21:56 eta_total=01:57:49
+train progress: epoch=2/5 batch=7235/22500 windows=28940/90000 examples_seen=28940/90000 tokens=6316968 train_loss=0.038432 train_token_accuracy=0.9903 eta_epoch=21:42 eta_total=01:57:40
+train progress: epoch=2/5 batch=7411/22500 windows=29644/90000 examples_seen=29644/90000 tokens=6466726 train_loss=0.038624 train_token_accuracy=0.9903 eta_epoch=21:27 eta_total=01:57:25
+train progress: epoch=2/5 batch=7587/22500 windows=30348/90000 examples_seen=30348/90000 tokens=6619517 train_loss=0.038657 train_token_accuracy=0.9903 eta_epoch=21:12 eta_total=01:57:10
+train progress: epoch=2/5 batch=7760/22500 windows=31040/90000 examples_seen=31040/90000 tokens=6774664 train_loss=0.038540 train_token_accuracy=0.9903 eta_epoch=20:58 eta_total=01:56:59
+train progress: epoch=2/5 batch=7930/22500 windows=31720/90000 examples_seen=31720/90000 tokens=6929099 train_loss=0.038455 train_token_accuracy=0.9903 eta_epoch=20:45 eta_total=01:56:50
+train progress: epoch=2/5 batch=8107/22500 windows=32428/90000 examples_seen=32428/90000 tokens=7083041 train_loss=0.038318 train_token_accuracy=0.9904 eta_epoch=20:29 eta_total=01:56:35
+train progress: epoch=2/5 batch=8282/22500 windows=33128/90000 examples_seen=33128/90000 tokens=7240980 train_loss=0.038383 train_token_accuracy=0.9904 eta_epoch=20:15 eta_total=01:56:21
+train progress: epoch=2/5 batch=8462/22500 windows=33848/90000 examples_seen=33848/90000 tokens=7395309 train_loss=0.038334 train_token_accuracy=0.9904 eta_epoch=19:59 eta_total=01:56:02
+train progress: epoch=2/5 batch=8639/22500 windows=34556/90000 examples_seen=34556/90000 tokens=7549600 train_loss=0.038172 train_token_accuracy=0.9904 eta_epoch=19:43 eta_total=01:55:47
+train progress: epoch=2/5 batch=8816/22500 windows=35264/90000 examples_seen=35264/90000 tokens=7702295 train_loss=0.038126 train_token_accuracy=0.9905 eta_epoch=19:28 eta_total=01:55:31
+train progress: epoch=2/5 batch=8992/22500 windows=35968/90000 examples_seen=35968/90000 tokens=7856127 train_loss=0.038102 train_token_accuracy=0.9905 eta_epoch=19:13 eta_total=01:55:16
+train progress: epoch=2/5 batch=9171/22500 windows=36684/90000 examples_seen=36684/90000 tokens=8007523 train_loss=0.037987 train_token_accuracy=0.9905 eta_epoch=18:58 eta_total=01:54:58
+train progress: epoch=2/5 batch=9344/22500 windows=37376/90000 examples_seen=37376/90000 tokens=8160888 train_loss=0.037992 train_token_accuracy=0.9905 eta_epoch=18:43 eta_total=01:54:46
+train progress: epoch=2/5 batch=9517/22500 windows=38068/90000 examples_seen=38068/90000 tokens=8316057 train_loss=0.037978 train_token_accuracy=0.9905 eta_epoch=18:29 eta_total=01:54:33
+train progress: epoch=2/5 batch=9693/22500 windows=38772/90000 examples_seen=38772/90000 tokens=8467822 train_loss=0.037927 train_token_accuracy=0.9905 eta_epoch=18:14 eta_total=01:54:18
+train progress: epoch=2/5 batch=9871/22500 windows=39484/90000 examples_seen=39484/90000 tokens=8622231 train_loss=0.037816 train_token_accuracy=0.9905 eta_epoch=17:58 eta_total=01:54:01
+train progress: epoch=2/5 batch=10047/22500 windows=40188/90000 examples_seen=40188/90000 tokens=8775754 train_loss=0.037839 train_token_accuracy=0.9905 eta_epoch=17:43 eta_total=01:53:46
+train progress: epoch=2/5 batch=10222/22500 windows=40888/90000 examples_seen=40888/90000 tokens=8931673 train_loss=0.037785 train_token_accuracy=0.9905 eta_epoch=17:29 eta_total=01:53:33
+train progress: epoch=2/5 batch=10399/22500 windows=41596/90000 examples_seen=41596/90000 tokens=9089786 train_loss=0.037838 train_token_accuracy=0.9905 eta_epoch=17:13 eta_total=01:53:17
+train progress: epoch=2/5 batch=10578/22500 windows=42312/90000 examples_seen=42312/90000 tokens=9243698 train_loss=0.037787 train_token_accuracy=0.9905 eta_epoch=16:58 eta_total=01:53:01
+train progress: epoch=2/5 batch=10757/22500 windows=43028/90000 examples_seen=43028/90000 tokens=9403060 train_loss=0.037943 train_token_accuracy=0.9905 eta_epoch=16:42 eta_total=01:52:44
+train progress: epoch=2/5 batch=10935/22500 windows=43740/90000 examples_seen=43740/90000 tokens=9559267 train_loss=0.037864 train_token_accuracy=0.9905 eta_epoch=16:27 eta_total=01:52:27
+train progress: epoch=2/5 batch=11109/22500 windows=44436/90000 examples_seen=44436/90000 tokens=9713323 train_loss=0.037849 train_token_accuracy=0.9905 eta_epoch=16:12 eta_total=01:52:14
+train progress: epoch=2/5 batch=11282/22500 windows=45128/90000 examples_seen=45128/90000 tokens=9866711 train_loss=0.037895 train_token_accuracy=0.9905 eta_epoch=15:58 eta_total=01:52:01
+train progress: epoch=2/5 batch=11466/22500 windows=45864/90000 examples_seen=45864/90000 tokens=10022698 train_loss=0.037891 train_token_accuracy=0.9905 eta_epoch=15:41 eta_total=01:51:41
+train progress: epoch=2/5 batch=11644/22500 windows=46576/90000 examples_seen=46576/90000 tokens=10176738 train_loss=0.037825 train_token_accuracy=0.9905 eta_epoch=15:26 eta_total=01:51:24
+train progress: epoch=2/5 batch=11825/22500 windows=47300/90000 examples_seen=47300/90000 tokens=10328941 train_loss=0.037741 train_token_accuracy=0.9905 eta_epoch=15:10 eta_total=01:51:06
+train progress: epoch=2/5 batch=11998/22500 windows=47992/90000 examples_seen=47992/90000 tokens=10482307 train_loss=0.037618 train_token_accuracy=0.9906 eta_epoch=14:56 eta_total=01:50:54
+train progress: epoch=2/5 batch=12181/22500 windows=48724/90000 examples_seen=48724/90000 tokens=10639227 train_loss=0.037564 train_token_accuracy=0.9906 eta_epoch=14:40 eta_total=01:50:34
+train progress: epoch=2/5 batch=12357/22500 windows=49428/90000 examples_seen=49428/90000 tokens=10792392 train_loss=0.037564 train_token_accuracy=0.9906 eta_epoch=14:25 eta_total=01:50:20
+train progress: epoch=2/5 batch=12531/22500 windows=50124/90000 examples_seen=50124/90000 tokens=10945094 train_loss=0.037652 train_token_accuracy=0.9905 eta_epoch=14:10 eta_total=01:50:06
+train progress: epoch=2/5 batch=12711/22500 windows=50844/90000 examples_seen=50844/90000 tokens=11096260 train_loss=0.037523 train_token_accuracy=0.9906 eta_epoch=13:55 eta_total=01:49:49
+train progress: epoch=2/5 batch=12884/22500 windows=51536/90000 examples_seen=51536/90000 tokens=11251794 train_loss=0.037431 train_token_accuracy=0.9906 eta_epoch=13:40 eta_total=01:49:36
+train progress: epoch=2/5 batch=13062/22500 windows=52248/90000 examples_seen=52248/90000 tokens=11410583 train_loss=0.037417 train_token_accuracy=0.9906 eta_epoch=13:25 eta_total=01:49:20
+train progress: epoch=2/5 batch=13241/22500 windows=52964/90000 examples_seen=52964/90000 tokens=11562487 train_loss=0.037371 train_token_accuracy=0.9906 eta_epoch=13:09 eta_total=01:49:04
+train progress: epoch=2/5 batch=13420/22500 windows=53680/90000 examples_seen=53680/90000 tokens=11714357 train_loss=0.037460 train_token_accuracy=0.9906 eta_epoch=12:54 eta_total=01:48:47
+train progress: epoch=2/5 batch=13596/22500 windows=54384/90000 examples_seen=54384/90000 tokens=11871543 train_loss=0.037490 train_token_accuracy=0.9906 eta_epoch=12:39 eta_total=01:48:33
+train progress: epoch=2/5 batch=13767/22500 windows=55068/90000 examples_seen=55068/90000 tokens=12024506 train_loss=0.037361 train_token_accuracy=0.9906 eta_epoch=12:25 eta_total=01:48:21
+train progress: epoch=2/5 batch=13948/22500 windows=55792/90000 examples_seen=55792/90000 tokens=12180014 train_loss=0.037427 train_token_accuracy=0.9906 eta_epoch=12:09 eta_total=01:48:03
+train progress: epoch=2/5 batch=14118/22500 windows=56472/90000 examples_seen=56472/90000 tokens=12335487 train_loss=0.037446 train_token_accuracy=0.9906 eta_epoch=11:55 eta_total=01:47:51
+train progress: epoch=2/5 batch=14299/22500 windows=57196/90000 examples_seen=57196/90000 tokens=12489343 train_loss=0.037391 train_token_accuracy=0.9906 eta_epoch=11:39 eta_total=01:47:33
+train progress: epoch=2/5 batch=14479/22500 windows=57916/90000 examples_seen=57916/90000 tokens=12639722 train_loss=0.037501 train_token_accuracy=0.9906 eta_epoch=11:24 eta_total=01:47:16
+train progress: epoch=2/5 batch=14654/22500 windows=58616/90000 examples_seen=58616/90000 tokens=12792487 train_loss=0.037446 train_token_accuracy=0.9906 eta_epoch=11:09 eta_total=01:47:02
+train progress: epoch=2/5 batch=14828/22500 windows=59312/90000 examples_seen=59312/90000 tokens=12945128 train_loss=0.037317 train_token_accuracy=0.9906 eta_epoch=10:54 eta_total=01:46:48
+train progress: epoch=2/5 batch=15007/22500 windows=60028/90000 examples_seen=60028/90000 tokens=13097887 train_loss=0.037344 train_token_accuracy=0.9906 eta_epoch=10:39 eta_total=01:46:32
+train progress: epoch=2/5 batch=15181/22500 windows=60724/90000 examples_seen=60724/90000 tokens=13256599 train_loss=0.037317 train_token_accuracy=0.9906 eta_epoch=10:24 eta_total=01:46:18
+train progress: epoch=2/5 batch=15360/22500 windows=61440/90000 examples_seen=61440/90000 tokens=13411314 train_loss=0.037356 train_token_accuracy=0.9906 eta_epoch=10:09 eta_total=01:46:02
+train progress: epoch=2/5 batch=15534/22500 windows=62136/90000 examples_seen=62136/90000 tokens=13566829 train_loss=0.037331 train_token_accuracy=0.9906 eta_epoch=09:54 eta_total=01:45:48
+train progress: epoch=2/5 batch=15713/22500 windows=62852/90000 examples_seen=62852/90000 tokens=13721351 train_loss=0.037311 train_token_accuracy=0.9906 eta_epoch=09:38 eta_total=01:45:32
+train progress: epoch=2/5 batch=15889/22500 windows=63556/90000 examples_seen=63556/90000 tokens=13873703 train_loss=0.037257 train_token_accuracy=0.9906 eta_epoch=09:23 eta_total=01:45:17
+train progress: epoch=2/5 batch=16060/22500 windows=64240/90000 examples_seen=64240/90000 tokens=14021287 train_loss=0.037276 train_token_accuracy=0.9906 eta_epoch=09:09 eta_total=01:45:04
+train progress: epoch=2/5 batch=16243/22500 windows=64972/90000 examples_seen=64972/90000 tokens=14173288 train_loss=0.037306 train_token_accuracy=0.9906 eta_epoch=08:53 eta_total=01:44:46
+train progress: epoch=2/5 batch=16424/22500 windows=65696/90000 examples_seen=65696/90000 tokens=14330658 train_loss=0.037321 train_token_accuracy=0.9906 eta_epoch=08:38 eta_total=01:44:29
+train progress: epoch=2/5 batch=16593/22500 windows=66372/90000 examples_seen=66372/90000 tokens=14487909 train_loss=0.037253 train_token_accuracy=0.9906 eta_epoch=08:24 eta_total=01:44:17
+train progress: epoch=2/5 batch=16766/22500 windows=67064/90000 examples_seen=67064/90000 tokens=14640972 train_loss=0.037272 train_token_accuracy=0.9906 eta_epoch=08:09 eta_total=01:44:04
+train progress: epoch=2/5 batch=16941/22500 windows=67764/90000 examples_seen=67764/90000 tokens=14795511 train_loss=0.037276 train_token_accuracy=0.9906 eta_epoch=07:54 eta_total=01:43:49
+train progress: epoch=2/5 batch=17118/22500 windows=68472/90000 examples_seen=68472/90000 tokens=14949894 train_loss=0.037219 train_token_accuracy=0.9906 eta_epoch=07:39 eta_total=01:43:34
+train progress: epoch=2/5 batch=17291/22500 windows=69164/90000 examples_seen=69164/90000 tokens=15106521 train_loss=0.037149 train_token_accuracy=0.9906 eta_epoch=07:24 eta_total=01:43:21
+train progress: epoch=2/5 batch=17468/22500 windows=69872/90000 examples_seen=69872/90000 tokens=15261583 train_loss=0.037079 train_token_accuracy=0.9906 eta_epoch=07:09 eta_total=01:43:05
+train progress: epoch=2/5 batch=17644/22500 windows=70576/90000 examples_seen=70576/90000 tokens=15414532 train_loss=0.037018 train_token_accuracy=0.9906 eta_epoch=06:54 eta_total=01:42:51
+train progress: epoch=2/5 batch=17815/22500 windows=71260/90000 examples_seen=71260/90000 tokens=15566739 train_loss=0.037072 train_token_accuracy=0.9906 eta_epoch=06:40 eta_total=01:42:38
+train progress: epoch=2/5 batch=17994/22500 windows=71976/90000 examples_seen=71976/90000 tokens=15718256 train_loss=0.036988 train_token_accuracy=0.9906 eta_epoch=06:24 eta_total=01:42:22
+train progress: epoch=2/5 batch=18172/22500 windows=72688/90000 examples_seen=72688/90000 tokens=15873885 train_loss=0.037014 train_token_accuracy=0.9906 eta_epoch=06:09 eta_total=01:42:06
+train progress: epoch=2/5 batch=18352/22500 windows=73408/90000 examples_seen=73408/90000 tokens=16029050 train_loss=0.037051 train_token_accuracy=0.9906 eta_epoch=05:54 eta_total=01:41:49
+train progress: epoch=2/5 batch=18530/22500 windows=74120/90000 examples_seen=74120/90000 tokens=16182757 train_loss=0.037003 train_token_accuracy=0.9906 eta_epoch=05:38 eta_total=01:41:34
+train progress: epoch=2/5 batch=18708/22500 windows=74832/90000 examples_seen=74832/90000 tokens=16333702 train_loss=0.037037 train_token_accuracy=0.9906 eta_epoch=05:23 eta_total=01:41:18
+train progress: epoch=2/5 batch=18882/22500 windows=75528/90000 examples_seen=75528/90000 tokens=16489798 train_loss=0.037017 train_token_accuracy=0.9906 eta_epoch=05:08 eta_total=01:41:04
+train progress: epoch=2/5 batch=19060/22500 windows=76240/90000 examples_seen=76240/90000 tokens=16641260 train_loss=0.036985 train_token_accuracy=0.9907 eta_epoch=04:53 eta_total=01:40:48
+train progress: epoch=2/5 batch=19237/22500 windows=76948/90000 examples_seen=76948/90000 tokens=16795724 train_loss=0.036973 train_token_accuracy=0.9907 eta_epoch=04:38 eta_total=01:40:33
+train progress: epoch=2/5 batch=19415/22500 windows=77660/90000 examples_seen=77660/90000 tokens=16946932 train_loss=0.036952 train_token_accuracy=0.9907 eta_epoch=04:23 eta_total=01:40:17
+train progress: epoch=2/5 batch=19588/22500 windows=78352/90000 examples_seen=78352/90000 tokens=17105373 train_loss=0.036996 train_token_accuracy=0.9906 eta_epoch=04:08 eta_total=01:40:04
+train progress: epoch=2/5 batch=19769/22500 windows=79076/90000 examples_seen=79076/90000 tokens=17254709 train_loss=0.036950 train_token_accuracy=0.9907 eta_epoch=03:53 eta_total=01:39:47
+train progress: epoch=2/5 batch=19945/22500 windows=79780/90000 examples_seen=79780/90000 tokens=17412390 train_loss=0.036929 train_token_accuracy=0.9907 eta_epoch=03:38 eta_total=01:39:32
+train progress: epoch=2/5 batch=20118/22500 windows=80472/90000 examples_seen=80472/90000 tokens=17561588 train_loss=0.036880 train_token_accuracy=0.9907 eta_epoch=03:23 eta_total=01:39:18
+train progress: epoch=2/5 batch=20290/22500 windows=81160/90000 examples_seen=81160/90000 tokens=17715842 train_loss=0.036942 train_token_accuracy=0.9907 eta_epoch=03:08 eta_total=01:39:05
+train progress: epoch=2/5 batch=20461/22500 windows=81844/90000 examples_seen=81844/90000 tokens=17865526 train_loss=0.036892 train_token_accuracy=0.9907 eta_epoch=02:54 eta_total=01:38:52
+train progress: epoch=2/5 batch=20646/22500 windows=82584/90000 examples_seen=82584/90000 tokens=18020146 train_loss=0.036864 train_token_accuracy=0.9907 eta_epoch=02:38 eta_total=01:38:34
+train progress: epoch=2/5 batch=20827/22500 windows=83308/90000 examples_seen=83308/90000 tokens=18175132 train_loss=0.036852 train_token_accuracy=0.9907 eta_epoch=02:23 eta_total=01:38:17
+train progress: epoch=2/5 batch=21003/22500 windows=84012/90000 examples_seen=84012/90000 tokens=18327590 train_loss=0.036790 train_token_accuracy=0.9907 eta_epoch=02:08 eta_total=01:38:02
+train progress: epoch=2/5 batch=21185/22500 windows=84740/90000 examples_seen=84740/90000 tokens=18484903 train_loss=0.036766 train_token_accuracy=0.9907 eta_epoch=01:52 eta_total=01:37:45
+train progress: epoch=2/5 batch=21358/22500 windows=85432/90000 examples_seen=85432/90000 tokens=18635793 train_loss=0.036718 train_token_accuracy=0.9907 eta_epoch=01:37 eta_total=01:37:31
+train progress: epoch=2/5 batch=21529/22500 windows=86116/90000 examples_seen=86116/90000 tokens=18791167 train_loss=0.036728 train_token_accuracy=0.9907 eta_epoch=01:23 eta_total=01:37:18
+train progress: epoch=2/5 batch=21708/22500 windows=86832/90000 examples_seen=86832/90000 tokens=18942377 train_loss=0.036766 train_token_accuracy=0.9907 eta_epoch=01:08 eta_total=01:37:02
+train progress: epoch=2/5 batch=21885/22500 windows=87540/90000 examples_seen=87540/90000 tokens=19098193 train_loss=0.036712 train_token_accuracy=0.9907 eta_epoch=00:52 eta_total=01:36:47
+train progress: epoch=2/5 batch=22067/22500 windows=88268/90000 examples_seen=88268/90000 tokens=19255547 train_loss=0.036703 train_token_accuracy=0.9907 eta_epoch=00:37 eta_total=01:36:30
+train progress: epoch=2/5 batch=22243/22500 windows=88972/90000 examples_seen=88972/90000 tokens=19405520 train_loss=0.036703 train_token_accuracy=0.9907 eta_epoch=00:22 eta_total=01:36:15
+train progress: epoch=2/5 batch=22411/22500 windows=89644/90000 examples_seen=89644/90000 tokens=19556559 train_loss=0.036722 train_token_accuracy=0.9907 eta_epoch=00:08 eta_total=01:36:03
+train progress: epoch=2/5 batch=22500/22500 windows=90000/90000 examples_seen=90000/90000 tokens=19632019 train_loss=0.036769 train_token_accuracy=0.9907 eta_epoch=00:00 eta_total=01:35:55
+epoch 2/5: train_loss=0.036769 val_loss=0.036227 val_token_accuracy=0.9906 optimizer_steps=22500
+train progress: epoch=3/5 batch=176/22500 windows=704/90000 examples_seen=704/90000 tokens=152914 train_loss=0.024764 train_token_accuracy=0.9932 eta_epoch=31:46 eta_total=01:35:49
+train progress: epoch=3/5 batch=343/22500 windows=1372/90000 examples_seen=1372/90000 tokens=301621 train_loss=0.031374 train_token_accuracy=0.9922 eta_epoch=32:24 eta_total=01:38:13
+train progress: epoch=3/5 batch=522/22500 windows=2088/90000 examples_seen=2088/90000 tokens=454894 train_loss=0.030772 train_token_accuracy=0.9921 eta_epoch=31:42 eta_total=01:36:36
+train progress: epoch=3/5 batch=699/22500 windows=2796/90000 examples_seen=2796/90000 tokens=609354 train_loss=0.029213 train_token_accuracy=0.9923 eta_epoch=31:18 eta_total=01:35:55
+train progress: epoch=3/5 batch=866/22500 windows=3464/90000 examples_seen=3464/90000 tokens=762584 train_loss=0.031356 train_token_accuracy=0.9919 eta_epoch=31:21 eta_total=01:36:33
+train progress: epoch=3/5 batch=1046/22500 windows=4184/90000 examples_seen=4184/90000 tokens=917615 train_loss=0.030251 train_token_accuracy=0.9922 eta_epoch=30:52 eta_total=01:35:36
+train progress: epoch=3/5 batch=1217/22500 windows=4868/90000 examples_seen=4868/90000 tokens=1070816 train_loss=0.029735 train_token_accuracy=0.9924 eta_epoch=30:42 eta_total=01:35:37
+train progress: epoch=3/5 batch=1393/22500 windows=5572/90000 examples_seen=5572/90000 tokens=1223032 train_loss=0.029904 train_token_accuracy=0.9923 eta_epoch=30:24 eta_total=01:35:13
+train progress: epoch=3/5 batch=1564/22500 windows=6256/90000 examples_seen=6256/90000 tokens=1372931 train_loss=0.030195 train_token_accuracy=0.9922 eta_epoch=30:13 eta_total=01:35:10
+train progress: epoch=3/5 batch=1745/22500 windows=6980/90000 examples_seen=6980/90000 tokens=1531316 train_loss=0.030096 train_token_accuracy=0.9922 eta_epoch=29:50 eta_total=01:34:30
+train progress: epoch=3/5 batch=1924/22500 windows=7696/90000 examples_seen=7696/90000 tokens=1687864 train_loss=0.030053 train_token_accuracy=0.9923 eta_epoch=29:30 eta_total=01:34:02
+train progress: epoch=3/5 batch=2102/22500 windows=8408/90000 examples_seen=8408/90000 tokens=1839273 train_loss=0.030173 train_token_accuracy=0.9921 eta_epoch=29:12 eta_total=01:33:38
+train progress: epoch=3/5 batch=2280/22500 windows=9120/90000 examples_seen=9120/90000 tokens=1987859 train_loss=0.030408 train_token_accuracy=0.9921 eta_epoch=28:55 eta_total=01:33:15
+train progress: epoch=3/5 batch=2457/22500 windows=9828/90000 examples_seen=9828/90000 tokens=2147220 train_loss=0.030387 train_token_accuracy=0.9921 eta_epoch=28:38 eta_total=01:32:55
+train progress: epoch=3/5 batch=2630/22500 windows=10520/90000 examples_seen=10520/90000 tokens=2298828 train_loss=0.030674 train_token_accuracy=0.9920 eta_epoch=28:25 eta_total=01:32:45
+train progress: epoch=3/5 batch=2812/22500 windows=11248/90000 examples_seen=11248/90000 tokens=2453908 train_loss=0.030489 train_token_accuracy=0.9921 eta_epoch=28:05 eta_total=01:32:16
+train progress: epoch=3/5 batch=2989/22500 windows=11956/90000 examples_seen=11956/90000 tokens=2606181 train_loss=0.031139 train_token_accuracy=0.9919 eta_epoch=27:49 eta_total=01:31:59
+train progress: epoch=3/5 batch=3168/22500 windows=12672/90000 examples_seen=12672/90000 tokens=2761664 train_loss=0.030890 train_token_accuracy=0.9919 eta_epoch=27:32 eta_total=01:31:38
+train progress: epoch=3/5 batch=3338/22500 windows=13352/90000 examples_seen=13352/90000 tokens=2917964 train_loss=0.031061 train_token_accuracy=0.9920 eta_epoch=27:21 eta_total=01:31:34
+train progress: epoch=3/5 batch=3516/22500 windows=14064/90000 examples_seen=14064/90000 tokens=3073218 train_loss=0.031147 train_token_accuracy=0.9919 eta_epoch=27:04 eta_total=01:31:15
+train progress: epoch=3/5 batch=3689/22500 windows=14756/90000 examples_seen=14756/90000 tokens=3226463 train_loss=0.031289 train_token_accuracy=0.9919 eta_epoch=26:51 eta_total=01:31:04
+train progress: epoch=3/5 batch=3866/22500 windows=15464/90000 examples_seen=15464/90000 tokens=3380591 train_loss=0.031325 train_token_accuracy=0.9919 eta_epoch=26:35 eta_total=01:30:48
+train progress: epoch=3/5 batch=4045/22500 windows=16180/90000 examples_seen=16180/90000 tokens=3536519 train_loss=0.031236 train_token_accuracy=0.9919 eta_epoch=26:19 eta_total=01:30:28
+train progress: epoch=3/5 batch=4224/22500 windows=16896/90000 examples_seen=16896/90000 tokens=3690097 train_loss=0.031289 train_token_accuracy=0.9919 eta_epoch=26:02 eta_total=01:30:09
+train progress: epoch=3/5 batch=4401/22500 windows=17604/90000 examples_seen=17604/90000 tokens=3843683 train_loss=0.031155 train_token_accuracy=0.9919 eta_epoch=25:47 eta_total=01:29:52
+train progress: epoch=3/5 batch=4575/22500 windows=18300/90000 examples_seen=18300/90000 tokens=3994960 train_loss=0.031264 train_token_accuracy=0.9919 eta_epoch=25:32 eta_total=01:29:39
+train progress: epoch=3/5 batch=4754/22500 windows=19016/90000 examples_seen=19016/90000 tokens=4147143 train_loss=0.031574 train_token_accuracy=0.9919 eta_epoch=25:16 eta_total=01:29:20
+train progress: epoch=3/5 batch=4933/22500 windows=19732/90000 examples_seen=19732/90000 tokens=4300683 train_loss=0.031423 train_token_accuracy=0.9919 eta_epoch=25:00 eta_total=01:29:02
+train progress: epoch=3/5 batch=5108/22500 windows=20432/90000 examples_seen=20432/90000 tokens=4455414 train_loss=0.031138 train_token_accuracy=0.9920 eta_epoch=24:45 eta_total=01:28:48
+train progress: epoch=3/5 batch=5288/22500 windows=21152/90000 examples_seen=21152/90000 tokens=4606487 train_loss=0.031167 train_token_accuracy=0.9920 eta_epoch=24:29 eta_total=01:28:29
+train progress: epoch=3/5 batch=5466/22500 windows=21864/90000 examples_seen=21864/90000 tokens=4759418 train_loss=0.031356 train_token_accuracy=0.9919 eta_epoch=24:13 eta_total=01:28:12
+train progress: epoch=3/5 batch=5645/22500 windows=22580/90000 examples_seen=22580/90000 tokens=4913318 train_loss=0.031093 train_token_accuracy=0.9920 eta_epoch=23:57 eta_total=01:27:54
+train progress: epoch=3/5 batch=5816/22500 windows=23264/90000 examples_seen=23264/90000 tokens=5068254 train_loss=0.031051 train_token_accuracy=0.9920 eta_epoch=23:44 eta_total=01:27:45
+train progress: epoch=3/5 batch=5997/22500 windows=23988/90000 examples_seen=23988/90000 tokens=5218088 train_loss=0.031347 train_token_accuracy=0.9919 eta_epoch=23:27 eta_total=01:27:25
+train progress: epoch=3/5 batch=6168/22500 windows=24672/90000 examples_seen=24672/90000 tokens=5372009 train_loss=0.031371 train_token_accuracy=0.9919 eta_epoch=23:14 eta_total=01:27:15
+train progress: epoch=3/5 batch=6344/22500 windows=25376/90000 examples_seen=25376/90000 tokens=5529875 train_loss=0.031235 train_token_accuracy=0.9920 eta_epoch=22:59 eta_total=01:27:00
+train progress: epoch=3/5 batch=6518/22500 windows=26072/90000 examples_seen=26072/90000 tokens=5681893 train_loss=0.031344 train_token_accuracy=0.9919 eta_epoch=22:45 eta_total=01:26:47
+train progress: epoch=3/5 batch=6691/22500 windows=26764/90000 examples_seen=26764/90000 tokens=5834059 train_loss=0.031404 train_token_accuracy=0.9919 eta_epoch=22:31 eta_total=01:26:35
+train progress: epoch=3/5 batch=6864/22500 windows=27456/90000 examples_seen=27456/90000 tokens=5984635 train_loss=0.031294 train_token_accuracy=0.9919 eta_epoch=22:16 eta_total=01:26:23
+train progress: epoch=3/5 batch=7034/22500 windows=28136/90000 examples_seen=28136/90000 tokens=6137568 train_loss=0.031132 train_token_accuracy=0.9920 eta_epoch=22:03 eta_total=01:26:12
+train progress: epoch=3/5 batch=7213/22500 windows=28852/90000 examples_seen=28852/90000 tokens=6290277 train_loss=0.031108 train_token_accuracy=0.9920 eta_epoch=21:47 eta_total=01:25:55
+train progress: epoch=3/5 batch=7391/22500 windows=29564/90000 examples_seen=29564/90000 tokens=6443470 train_loss=0.031120 train_token_accuracy=0.9920 eta_epoch=21:32 eta_total=01:25:38
+train progress: epoch=3/5 batch=7567/22500 windows=30268/90000 examples_seen=30268/90000 tokens=6604403 train_loss=0.030981 train_token_accuracy=0.9920 eta_epoch=21:17 eta_total=01:25:24
+train progress: epoch=3/5 batch=7743/22500 windows=30972/90000 examples_seen=30972/90000 tokens=6758293 train_loss=0.031112 train_token_accuracy=0.9920 eta_epoch=21:02 eta_total=01:25:09
+train progress: epoch=3/5 batch=7921/22500 windows=31684/90000 examples_seen=31684/90000 tokens=6911991 train_loss=0.031216 train_token_accuracy=0.9920 eta_epoch=20:46 eta_total=01:24:52
+train progress: epoch=3/5 batch=8100/22500 windows=32400/90000 examples_seen=32400/90000 tokens=7067203 train_loss=0.031338 train_token_accuracy=0.9919 eta_epoch=20:30 eta_total=01:24:35
+train progress: epoch=3/5 batch=8280/22500 windows=33120/90000 examples_seen=33120/90000 tokens=7221462 train_loss=0.031350 train_token_accuracy=0.9920 eta_epoch=20:14 eta_total=01:24:17
+train progress: epoch=3/5 batch=8460/22500 windows=33840/90000 examples_seen=33840/90000 tokens=7377179 train_loss=0.031298 train_token_accuracy=0.9919 eta_epoch=19:59 eta_total=01:24:00
+train progress: epoch=3/5 batch=8639/22500 windows=34556/90000 examples_seen=34556/90000 tokens=7530417 train_loss=0.031379 train_token_accuracy=0.9919 eta_epoch=19:43 eta_total=01:23:43
+train progress: epoch=3/5 batch=8814/22500 windows=35256/90000 examples_seen=35256/90000 tokens=7682910 train_loss=0.031200 train_token_accuracy=0.9920 eta_epoch=19:28 eta_total=01:23:29
+train progress: epoch=3/5 batch=8996/22500 windows=35984/90000 examples_seen=35984/90000 tokens=7838899 train_loss=0.031419 train_token_accuracy=0.9919 eta_epoch=19:12 eta_total=01:23:10
+train progress: epoch=3/5 batch=9174/22500 windows=36696/90000 examples_seen=36696/90000 tokens=7993419 train_loss=0.031562 train_token_accuracy=0.9919 eta_epoch=18:56 eta_total=01:22:54
+train progress: epoch=3/5 batch=9358/22500 windows=37432/90000 examples_seen=37432/90000 tokens=8149599 train_loss=0.031523 train_token_accuracy=0.9919 eta_epoch=18:40 eta_total=01:22:34
+train progress: epoch=3/5 batch=9530/22500 windows=38120/90000 examples_seen=38120/90000 tokens=8300954 train_loss=0.031496 train_token_accuracy=0.9919 eta_epoch=18:26 eta_total=01:22:22
+train progress: epoch=3/5 batch=9702/22500 windows=38808/90000 examples_seen=38808/90000 tokens=8455550 train_loss=0.031530 train_token_accuracy=0.9919 eta_epoch=18:12 eta_total=01:22:10
+train progress: epoch=3/5 batch=9879/22500 windows=39516/90000 examples_seen=39516/90000 tokens=8609571 train_loss=0.031535 train_token_accuracy=0.9919 eta_epoch=17:56 eta_total=01:21:55
+train progress: epoch=3/5 batch=10052/22500 windows=40208/90000 examples_seen=40208/90000 tokens=8762257 train_loss=0.031584 train_token_accuracy=0.9919 eta_epoch=17:42 eta_total=01:21:41
+train progress: epoch=3/5 batch=10234/22500 windows=40936/90000 examples_seen=40936/90000 tokens=8914759 train_loss=0.031645 train_token_accuracy=0.9919 eta_epoch=17:26 eta_total=01:21:23
+train progress: epoch=3/5 batch=10410/22500 windows=41640/90000 examples_seen=41640/90000 tokens=9067901 train_loss=0.031626 train_token_accuracy=0.9919 eta_epoch=17:11 eta_total=01:21:08
+train progress: epoch=3/5 batch=10581/22500 windows=42324/90000 examples_seen=42324/90000 tokens=9221140 train_loss=0.031566 train_token_accuracy=0.9919 eta_epoch=16:57 eta_total=01:20:56
+train progress: epoch=3/5 batch=10758/22500 windows=43032/90000 examples_seen=43032/90000 tokens=9369844 train_loss=0.031536 train_token_accuracy=0.9919 eta_epoch=16:42 eta_total=01:20:41
+train progress: epoch=3/5 batch=10936/22500 windows=43744/90000 examples_seen=43744/90000 tokens=9521776 train_loss=0.031521 train_token_accuracy=0.9919 eta_epoch=16:26 eta_total=01:20:25
+train progress: epoch=3/5 batch=11113/22500 windows=44452/90000 examples_seen=44452/90000 tokens=9674250 train_loss=0.031502 train_token_accuracy=0.9919 eta_epoch=16:11 eta_total=01:20:10
+train progress: epoch=3/5 batch=11287/22500 windows=45148/90000 examples_seen=45148/90000 tokens=9832601 train_loss=0.031526 train_token_accuracy=0.9919 eta_epoch=15:57 eta_total=01:19:56
+train progress: epoch=3/5 batch=11465/22500 windows=45860/90000 examples_seen=45860/90000 tokens=9987616 train_loss=0.031494 train_token_accuracy=0.9919 eta_epoch=15:41 eta_total=01:19:39
+train progress: epoch=3/5 batch=11641/22500 windows=46564/90000 examples_seen=46564/90000 tokens=10145142 train_loss=0.031530 train_token_accuracy=0.9919 eta_epoch=15:26 eta_total=01:19:25
+train progress: epoch=3/5 batch=11815/22500 windows=47260/90000 examples_seen=47260/90000 tokens=10297762 train_loss=0.031416 train_token_accuracy=0.9919 eta_epoch=15:12 eta_total=01:19:11
+train progress: epoch=3/5 batch=11991/22500 windows=47964/90000 examples_seen=47964/90000 tokens=10453460 train_loss=0.031425 train_token_accuracy=0.9919 eta_epoch=14:57 eta_total=01:18:56
+train progress: epoch=3/5 batch=12164/22500 windows=48656/90000 examples_seen=48656/90000 tokens=10607491 train_loss=0.031390 train_token_accuracy=0.9920 eta_epoch=14:42 eta_total=01:18:43
+train progress: epoch=3/5 batch=12346/22500 windows=49384/90000 examples_seen=49384/90000 tokens=10762753 train_loss=0.031442 train_token_accuracy=0.9919 eta_epoch=14:26 eta_total=01:18:25
+train progress: epoch=3/5 batch=12526/22500 windows=50104/90000 examples_seen=50104/90000 tokens=10919203 train_loss=0.031418 train_token_accuracy=0.9920 eta_epoch=14:11 eta_total=01:18:08
+train progress: epoch=3/5 batch=12702/22500 windows=50808/90000 examples_seen=50808/90000 tokens=11072892 train_loss=0.031351 train_token_accuracy=0.9920 eta_epoch=13:56 eta_total=01:17:53
+train progress: epoch=3/5 batch=12883/22500 windows=51532/90000 examples_seen=51532/90000 tokens=11228536 train_loss=0.031319 train_token_accuracy=0.9920 eta_epoch=13:40 eta_total=01:17:36
+train progress: epoch=3/5 batch=13054/22500 windows=52216/90000 examples_seen=52216/90000 tokens=11383935 train_loss=0.031255 train_token_accuracy=0.9920 eta_epoch=13:26 eta_total=01:17:23
+train progress: epoch=3/5 batch=13228/22500 windows=52912/90000 examples_seen=52912/90000 tokens=11536828 train_loss=0.031259 train_token_accuracy=0.9920 eta_epoch=13:11 eta_total=01:17:09
+train progress: epoch=3/5 batch=13398/22500 windows=53592/90000 examples_seen=53592/90000 tokens=11692374 train_loss=0.031194 train_token_accuracy=0.9920 eta_epoch=12:57 eta_total=01:16:57
+train progress: epoch=3/5 batch=13575/22500 windows=54300/90000 examples_seen=54300/90000 tokens=11844440 train_loss=0.031154 train_token_accuracy=0.9920 eta_epoch=12:42 eta_total=01:16:42
+train progress: epoch=3/5 batch=13753/22500 windows=55012/90000 examples_seen=55012/90000 tokens=11998911 train_loss=0.031167 train_token_accuracy=0.9920 eta_epoch=12:26 eta_total=01:16:26
+train progress: epoch=3/5 batch=13930/22500 windows=55720/90000 examples_seen=55720/90000 tokens=12153214 train_loss=0.031216 train_token_accuracy=0.9920 eta_epoch=12:11 eta_total=01:16:10
+train progress: epoch=3/5 batch=14102/22500 windows=56408/90000 examples_seen=56408/90000 tokens=12305336 train_loss=0.031229 train_token_accuracy=0.9920 eta_epoch=11:57 eta_total=01:15:57
+train progress: epoch=3/5 batch=14275/22500 windows=57100/90000 examples_seen=57100/90000 tokens=12460056 train_loss=0.031213 train_token_accuracy=0.9920 eta_epoch=11:42 eta_total=01:15:43
+train progress: epoch=3/5 batch=14456/22500 windows=57824/90000 examples_seen=57824/90000 tokens=12610452 train_loss=0.031275 train_token_accuracy=0.9920 eta_epoch=11:26 eta_total=01:15:26
+train progress: epoch=3/5 batch=14631/22500 windows=58524/90000 examples_seen=58524/90000 tokens=12764313 train_loss=0.031233 train_token_accuracy=0.9920 eta_epoch=11:12 eta_total=01:15:12
+train progress: epoch=3/5 batch=14808/22500 windows=59232/90000 examples_seen=59232/90000 tokens=12913514 train_loss=0.031233 train_token_accuracy=0.9920 eta_epoch=10:56 eta_total=01:14:56
+train progress: epoch=3/5 batch=14985/22500 windows=59940/90000 examples_seen=59940/90000 tokens=13066315 train_loss=0.031269 train_token_accuracy=0.9920 eta_epoch=10:41 eta_total=01:14:41
+train progress: epoch=3/5 batch=15157/22500 windows=60628/90000 examples_seen=60628/90000 tokens=13219866 train_loss=0.031219 train_token_accuracy=0.9920 eta_epoch=10:27 eta_total=01:14:28
+train progress: epoch=3/5 batch=15337/22500 windows=61348/90000 examples_seen=61348/90000 tokens=13374434 train_loss=0.031251 train_token_accuracy=0.9920 eta_epoch=10:11 eta_total=01:14:11
+train progress: epoch=3/5 batch=15510/22500 windows=62040/90000 examples_seen=62040/90000 tokens=13529977 train_loss=0.031198 train_token_accuracy=0.9920 eta_epoch=09:57 eta_total=01:13:58
+train progress: epoch=3/5 batch=15688/22500 windows=62752/90000 examples_seen=62752/90000 tokens=13682944 train_loss=0.031191 train_token_accuracy=0.9920 eta_epoch=09:41 eta_total=01:13:42
+train progress: epoch=3/5 batch=15862/22500 windows=63448/90000 examples_seen=63448/90000 tokens=13839097 train_loss=0.031234 train_token_accuracy=0.9920 eta_epoch=09:27 eta_total=01:13:28
+train progress: epoch=3/5 batch=16036/22500 windows=64144/90000 examples_seen=64144/90000 tokens=13994631 train_loss=0.031249 train_token_accuracy=0.9920 eta_epoch=09:12 eta_total=01:13:13
+train progress: epoch=3/5 batch=16219/22500 windows=64876/90000 examples_seen=64876/90000 tokens=14148696 train_loss=0.031293 train_token_accuracy=0.9920 eta_epoch=08:56 eta_total=01:12:56
+train progress: epoch=3/5 batch=16392/22500 windows=65568/90000 examples_seen=65568/90000 tokens=14302048 train_loss=0.031401 train_token_accuracy=0.9919 eta_epoch=08:41 eta_total=01:12:42
+train progress: epoch=3/5 batch=16565/22500 windows=66260/90000 examples_seen=66260/90000 tokens=14458430 train_loss=0.031408 train_token_accuracy=0.9919 eta_epoch=08:27 eta_total=01:12:29
+train progress: epoch=3/5 batch=16735/22500 windows=66940/90000 examples_seen=66940/90000 tokens=14608424 train_loss=0.031403 train_token_accuracy=0.9919 eta_epoch=08:12 eta_total=01:12:16
+train progress: epoch=3/5 batch=16913/22500 windows=67652/90000 examples_seen=67652/90000 tokens=14760942 train_loss=0.031426 train_token_accuracy=0.9919 eta_epoch=07:57 eta_total=01:12:00
+train progress: epoch=3/5 batch=17091/22500 windows=68364/90000 examples_seen=68364/90000 tokens=14917597 train_loss=0.031436 train_token_accuracy=0.9919 eta_epoch=07:42 eta_total=01:11:44
+train progress: epoch=3/5 batch=17273/22500 windows=69092/90000 examples_seen=69092/90000 tokens=15070576 train_loss=0.031437 train_token_accuracy=0.9919 eta_epoch=07:26 eta_total=01:11:27
+train progress: epoch=3/5 batch=17451/22500 windows=69804/90000 examples_seen=69804/90000 tokens=15225282 train_loss=0.031427 train_token_accuracy=0.9919 eta_epoch=07:11 eta_total=01:11:11
+train progress: epoch=3/5 batch=17630/22500 windows=70520/90000 examples_seen=70520/90000 tokens=15378328 train_loss=0.031402 train_token_accuracy=0.9919 eta_epoch=06:56 eta_total=01:10:55
+train progress: epoch=3/5 batch=17800/22500 windows=71200/90000 examples_seen=71200/90000 tokens=15527454 train_loss=0.031401 train_token_accuracy=0.9919 eta_epoch=06:41 eta_total=01:10:42
+train progress: epoch=3/5 batch=17977/22500 windows=71908/90000 examples_seen=71908/90000 tokens=15681146 train_loss=0.031426 train_token_accuracy=0.9919 eta_epoch=06:26 eta_total=01:10:27
+train progress: epoch=3/5 batch=18152/22500 windows=72608/90000 examples_seen=72608/90000 tokens=15834655 train_loss=0.031385 train_token_accuracy=0.9919 eta_epoch=06:11 eta_total=01:10:13
+train progress: epoch=3/5 batch=18322/22500 windows=73288/90000 examples_seen=73288/90000 tokens=15989175 train_loss=0.031334 train_token_accuracy=0.9919 eta_epoch=05:57 eta_total=01:09:59
+train progress: epoch=3/5 batch=18497/22500 windows=73988/90000 examples_seen=73988/90000 tokens=16139903 train_loss=0.031388 train_token_accuracy=0.9919 eta_epoch=05:42 eta_total=01:09:45
+train progress: epoch=3/5 batch=18670/22500 windows=74680/90000 examples_seen=74680/90000 tokens=16291463 train_loss=0.031345 train_token_accuracy=0.9919 eta_epoch=05:27 eta_total=01:09:31
+train progress: epoch=3/5 batch=18852/22500 windows=75408/90000 examples_seen=75408/90000 tokens=16443712 train_loss=0.031297 train_token_accuracy=0.9919 eta_epoch=05:11 eta_total=01:09:14
+train progress: epoch=3/5 batch=19026/22500 windows=76104/90000 examples_seen=76104/90000 tokens=16596765 train_loss=0.031308 train_token_accuracy=0.9920 eta_epoch=04:57 eta_total=01:08:59
+train progress: epoch=3/5 batch=19203/22500 windows=76812/90000 examples_seen=76812/90000 tokens=16750634 train_loss=0.031342 train_token_accuracy=0.9920 eta_epoch=04:42 eta_total=01:08:44
+train progress: epoch=3/5 batch=19378/22500 windows=77512/90000 examples_seen=77512/90000 tokens=16904301 train_loss=0.031350 train_token_accuracy=0.9920 eta_epoch=04:27 eta_total=01:08:29
+train progress: epoch=3/5 batch=19548/22500 windows=78192/90000 examples_seen=78192/90000 tokens=17060367 train_loss=0.031368 train_token_accuracy=0.9919 eta_epoch=04:12 eta_total=01:08:16
+train progress: epoch=3/5 batch=19726/22500 windows=78904/90000 examples_seen=78904/90000 tokens=17217200 train_loss=0.031357 train_token_accuracy=0.9919 eta_epoch=03:57 eta_total=01:08:01
+train progress: epoch=3/5 batch=19900/22500 windows=79600/90000 examples_seen=79600/90000 tokens=17372424 train_loss=0.031353 train_token_accuracy=0.9919 eta_epoch=03:42 eta_total=01:07:46
+train progress: epoch=3/5 batch=20079/22500 windows=80316/90000 examples_seen=80316/90000 tokens=17526728 train_loss=0.031368 train_token_accuracy=0.9919 eta_epoch=03:27 eta_total=01:07:30
+train progress: epoch=3/5 batch=20254/22500 windows=81016/90000 examples_seen=81016/90000 tokens=17677419 train_loss=0.031380 train_token_accuracy=0.9919 eta_epoch=03:12 eta_total=01:07:16
+train progress: epoch=3/5 batch=20425/22500 windows=81700/90000 examples_seen=81700/90000 tokens=17829027 train_loss=0.031382 train_token_accuracy=0.9919 eta_epoch=02:57 eta_total=01:07:02
+train progress: epoch=3/5 batch=20601/22500 windows=82404/90000 examples_seen=82404/90000 tokens=17980821 train_loss=0.031367 train_token_accuracy=0.9919 eta_epoch=02:42 eta_total=01:06:47
+train progress: epoch=3/5 batch=20774/22500 windows=83096/90000 examples_seen=83096/90000 tokens=18133381 train_loss=0.031357 train_token_accuracy=0.9919 eta_epoch=02:27 eta_total=01:06:33
+train progress: epoch=3/5 batch=20952/22500 windows=83808/90000 examples_seen=83808/90000 tokens=18290330 train_loss=0.031371 train_token_accuracy=0.9919 eta_epoch=02:12 eta_total=01:06:17
+train progress: epoch=3/5 batch=21132/22500 windows=84528/90000 examples_seen=84528/90000 tokens=18447964 train_loss=0.031324 train_token_accuracy=0.9919 eta_epoch=01:57 eta_total=01:06:01
+train progress: epoch=3/5 batch=21309/22500 windows=85236/90000 examples_seen=85236/90000 tokens=18602476 train_loss=0.031338 train_token_accuracy=0.9919 eta_epoch=01:42 eta_total=01:05:46
+train progress: epoch=3/5 batch=21487/22500 windows=85948/90000 examples_seen=85948/90000 tokens=18755371 train_loss=0.031341 train_token_accuracy=0.9919 eta_epoch=01:27 eta_total=01:05:30
+train progress: epoch=3/5 batch=21667/22500 windows=86668/90000 examples_seen=86668/90000 tokens=18907135 train_loss=0.031452 train_token_accuracy=0.9919 eta_epoch=01:11 eta_total=01:05:14
+train progress: epoch=3/5 batch=21841/22500 windows=87364/90000 examples_seen=87364/90000 tokens=19064709 train_loss=0.031441 train_token_accuracy=0.9919 eta_epoch=00:56 eta_total=01:05:00
+train progress: epoch=3/5 batch=22020/22500 windows=88080/90000 examples_seen=88080/90000 tokens=19216339 train_loss=0.031465 train_token_accuracy=0.9919 eta_epoch=00:41 eta_total=01:04:44
+train progress: epoch=3/5 batch=22197/22500 windows=88788/90000 examples_seen=88788/90000 tokens=19370533 train_loss=0.031472 train_token_accuracy=0.9919 eta_epoch=00:26 eta_total=01:04:29
+train progress: epoch=3/5 batch=22370/22500 windows=89480/90000 examples_seen=89480/90000 tokens=19519435 train_loss=0.031456 train_token_accuracy=0.9919 eta_epoch=00:11 eta_total=01:04:15
+train progress: epoch=3/5 batch=22500/22500 windows=90000/90000 examples_seen=90000/90000 tokens=19632019 train_loss=0.031461 train_token_accuracy=0.9919 eta_epoch=00:00 eta_total=01:04:03
+epoch 3/5: train_loss=0.031461 val_loss=0.035641 val_token_accuracy=0.9910 optimizer_steps=22500
+train progress: epoch=4/5 batch=171/22500 windows=684/90000 examples_seen=684/90000 tokens=153535 train_loss=0.026043 train_token_accuracy=0.9929 eta_epoch=32:43 eta_total=01:05:41
+train progress: epoch=4/5 batch=348/22500 windows=1392/90000 examples_seen=1392/90000 tokens=303469 train_loss=0.027340 train_token_accuracy=0.9925 eta_epoch=31:55 eta_total=01:04:20
+train progress: epoch=4/5 batch=523/22500 windows=2092/90000 examples_seen=2092/90000 tokens=457404 train_loss=0.027361 train_token_accuracy=0.9926 eta_epoch=31:37 eta_total=01:03:58
+train progress: epoch=4/5 batch=695/22500 windows=2780/90000 examples_seen=2780/90000 tokens=611238 train_loss=0.027489 train_token_accuracy=0.9924 eta_epoch=31:28 eta_total=01:03:56
+train progress: epoch=4/5 batch=878/22500 windows=3512/90000 examples_seen=3512/90000 tokens=764815 train_loss=0.026530 train_token_accuracy=0.9927 eta_epoch=30:52 eta_total=01:02:59
+train progress: epoch=4/5 batch=1053/22500 windows=4212/90000 examples_seen=4212/90000 tokens=917305 train_loss=0.026585 train_token_accuracy=0.9928 eta_epoch=30:38 eta_total=01:02:46
+train progress: epoch=4/5 batch=1221/22500 windows=4884/90000 examples_seen=4884/90000 tokens=1065992 train_loss=0.026124 train_token_accuracy=0.9928 eta_epoch=30:34 eta_total=01:02:54
+train progress: epoch=4/5 batch=1396/22500 windows=5584/90000 examples_seen=5584/90000 tokens=1221647 train_loss=0.027017 train_token_accuracy=0.9926 eta_epoch=30:19 eta_total=01:02:39
+train progress: epoch=4/5 batch=1572/22500 windows=6288/90000 examples_seen=6288/90000 tokens=1374614 train_loss=0.027349 train_token_accuracy=0.9926 eta_epoch=30:02 eta_total=01:02:19
+train progress: epoch=4/5 batch=1752/22500 windows=7008/90000 examples_seen=7008/90000 tokens=1527276 train_loss=0.026943 train_token_accuracy=0.9927 eta_epoch=29:41 eta_total=01:01:52
+train progress: epoch=4/5 batch=1933/22500 windows=7732/90000 examples_seen=7732/90000 tokens=1681655 train_loss=0.026930 train_token_accuracy=0.9927 eta_epoch=29:20 eta_total=01:01:25
+train progress: epoch=4/5 batch=2103/22500 windows=8412/90000 examples_seen=8412/90000 tokens=1834890 train_loss=0.026624 train_token_accuracy=0.9928 eta_epoch=29:10 eta_total=01:01:20
+train progress: epoch=4/5 batch=2274/22500 windows=9096/90000 examples_seen=9096/90000 tokens=1986558 train_loss=0.026729 train_token_accuracy=0.9928 eta_epoch=28:58 eta_total=01:01:12
+train progress: epoch=4/5 batch=2458/22500 windows=9832/90000 examples_seen=9832/90000 tokens=2143812 train_loss=0.026698 train_token_accuracy=0.9928 eta_epoch=28:36 eta_total=01:00:43
+train progress: epoch=4/5 batch=2631/22500 windows=10524/90000 examples_seen=10524/90000 tokens=2296161 train_loss=0.026509 train_token_accuracy=0.9928 eta_epoch=28:23 eta_total=01:00:32
+train progress: epoch=4/5 batch=2806/22500 windows=11224/90000 examples_seen=11224/90000 tokens=2451217 train_loss=0.026874 train_token_accuracy=0.9928 eta_epoch=28:09 eta_total=01:00:18
+train progress: epoch=4/5 batch=2977/22500 windows=11908/90000 examples_seen=11908/90000 tokens=2604793 train_loss=0.027091 train_token_accuracy=0.9927 eta_epoch=27:56 eta_total=01:00:09
+train progress: epoch=4/5 batch=3152/22500 windows=12608/90000 examples_seen=12608/90000 tokens=2759949 train_loss=0.027168 train_token_accuracy=0.9927 eta_epoch=27:42 eta_total=59:55
+train progress: epoch=4/5 batch=3325/22500 windows=13300/90000 examples_seen=13300/90000 tokens=2913746 train_loss=0.027328 train_token_accuracy=0.9927 eta_epoch=27:28 eta_total=59:42
+train progress: epoch=4/5 batch=3500/22500 windows=14000/90000 examples_seen=14000/90000 tokens=3062721 train_loss=0.027461 train_token_accuracy=0.9927 eta_epoch=27:13 eta_total=59:27
+train progress: epoch=4/5 batch=3672/22500 windows=14688/90000 examples_seen=14688/90000 tokens=3219587 train_loss=0.027277 train_token_accuracy=0.9927 eta_epoch=27:00 eta_total=59:15
+train progress: epoch=4/5 batch=3848/22500 windows=15392/90000 examples_seen=15392/90000 tokens=3371718 train_loss=0.027540 train_token_accuracy=0.9927 eta_epoch=26:44 eta_total=58:59
+train progress: epoch=4/5 batch=4023/22500 windows=16092/90000 examples_seen=16092/90000 tokens=3522623 train_loss=0.028227 train_token_accuracy=0.9926 eta_epoch=26:29 eta_total=58:44
+train progress: epoch=4/5 batch=4203/22500 windows=16812/90000 examples_seen=16812/90000 tokens=3673707 train_loss=0.028048 train_token_accuracy=0.9926 eta_epoch=26:12 eta_total=58:24
+train progress: epoch=4/5 batch=4384/22500 windows=17536/90000 examples_seen=17536/90000 tokens=3828420 train_loss=0.028149 train_token_accuracy=0.9926 eta_epoch=25:54 eta_total=58:04
+train progress: epoch=4/5 batch=4556/22500 windows=18224/90000 examples_seen=18224/90000 tokens=3986196 train_loss=0.028156 train_token_accuracy=0.9925 eta_epoch=25:40 eta_total=57:52
+train progress: epoch=4/5 batch=4728/22500 windows=18912/90000 examples_seen=18912/90000 tokens=4136736 train_loss=0.028208 train_token_accuracy=0.9925 eta_epoch=25:27 eta_total=57:40
+train progress: epoch=4/5 batch=4905/22500 windows=19620/90000 examples_seen=19620/90000 tokens=4288330 train_loss=0.028198 train_token_accuracy=0.9925 eta_epoch=25:11 eta_total=57:23
+train progress: epoch=4/5 batch=5077/22500 windows=20308/90000 examples_seen=20308/90000 tokens=4438548 train_loss=0.028216 train_token_accuracy=0.9926 eta_epoch=24:57 eta_total=57:10
+train progress: epoch=4/5 batch=5248/22500 windows=20992/90000 examples_seen=20992/90000 tokens=4594719 train_loss=0.028304 train_token_accuracy=0.9925 eta_epoch=24:44 eta_total=56:58
+train progress: epoch=4/5 batch=5422/22500 windows=21688/90000 examples_seen=21688/90000 tokens=4749382 train_loss=0.028280 train_token_accuracy=0.9925 eta_epoch=24:29 eta_total=56:44
+train progress: epoch=4/5 batch=5597/22500 windows=22388/90000 examples_seen=22388/90000 tokens=4904502 train_loss=0.028194 train_token_accuracy=0.9925 eta_epoch=24:14 eta_total=56:29
+train progress: epoch=4/5 batch=5773/22500 windows=23092/90000 examples_seen=23092/90000 tokens=5056961 train_loss=0.028030 train_token_accuracy=0.9926 eta_epoch=23:58 eta_total=56:13
+train progress: epoch=4/5 batch=5948/22500 windows=23792/90000 examples_seen=23792/90000 tokens=5210277 train_loss=0.027865 train_token_accuracy=0.9926 eta_epoch=23:43 eta_total=55:58
+train progress: epoch=4/5 batch=6120/22500 windows=24480/90000 examples_seen=24480/90000 tokens=5367894 train_loss=0.027830 train_token_accuracy=0.9926 eta_epoch=23:29 eta_total=55:44
+train progress: epoch=4/5 batch=6304/22500 windows=25216/90000 examples_seen=25216/90000 tokens=5518988 train_loss=0.027886 train_token_accuracy=0.9926 eta_epoch=23:11 eta_total=55:24
+train progress: epoch=4/5 batch=6479/22500 windows=25916/90000 examples_seen=25916/90000 tokens=5674751 train_loss=0.027831 train_token_accuracy=0.9926 eta_epoch=22:56 eta_total=55:09
+train progress: epoch=4/5 batch=6659/22500 windows=26636/90000 examples_seen=26636/90000 tokens=5830350 train_loss=0.027772 train_token_accuracy=0.9926 eta_epoch=22:40 eta_total=54:51
+train progress: epoch=4/5 batch=6834/22500 windows=27336/90000 examples_seen=27336/90000 tokens=5988430 train_loss=0.027694 train_token_accuracy=0.9927 eta_epoch=22:25 eta_total=54:36
+train progress: epoch=4/5 batch=7015/22500 windows=28060/90000 examples_seen=28060/90000 tokens=6141826 train_loss=0.027740 train_token_accuracy=0.9927 eta_epoch=22:08 eta_total=54:18
+train progress: epoch=4/5 batch=7189/22500 windows=28756/90000 examples_seen=28756/90000 tokens=6300036 train_loss=0.027714 train_token_accuracy=0.9927 eta_epoch=21:53 eta_total=54:03
+train progress: epoch=4/5 batch=7369/22500 windows=29476/90000 examples_seen=29476/90000 tokens=6455820 train_loss=0.027685 train_token_accuracy=0.9927 eta_epoch=21:37 eta_total=53:46
+train progress: epoch=4/5 batch=7546/22500 windows=30184/90000 examples_seen=30184/90000 tokens=6608955 train_loss=0.027674 train_token_accuracy=0.9927 eta_epoch=21:22 eta_total=53:30
+train progress: epoch=4/5 batch=7723/22500 windows=30892/90000 examples_seen=30892/90000 tokens=6759465 train_loss=0.027671 train_token_accuracy=0.9927 eta_epoch=21:06 eta_total=53:14
+train progress: epoch=4/5 batch=7901/22500 windows=31604/90000 examples_seen=31604/90000 tokens=6914608 train_loss=0.027940 train_token_accuracy=0.9926 eta_epoch=20:51 eta_total=52:58
+train progress: epoch=4/5 batch=8082/22500 windows=32328/90000 examples_seen=32328/90000 tokens=7070271 train_loss=0.027977 train_token_accuracy=0.9926 eta_epoch=20:34 eta_total=52:40
+train progress: epoch=4/5 batch=8260/22500 windows=33040/90000 examples_seen=33040/90000 tokens=7221705 train_loss=0.027925 train_token_accuracy=0.9926 eta_epoch=20:19 eta_total=52:24
+train progress: epoch=4/5 batch=8430/22500 windows=33720/90000 examples_seen=33720/90000 tokens=7377775 train_loss=0.028044 train_token_accuracy=0.9926 eta_epoch=20:05 eta_total=52:12
+train progress: epoch=4/5 batch=8609/22500 windows=34436/90000 examples_seen=34436/90000 tokens=7533547 train_loss=0.027961 train_token_accuracy=0.9926 eta_epoch=19:49 eta_total=51:55
+train progress: epoch=4/5 batch=8792/22500 windows=35168/90000 examples_seen=35168/90000 tokens=7685121 train_loss=0.027897 train_token_accuracy=0.9927 eta_epoch=19:33 eta_total=51:37
+train progress: epoch=4/5 batch=8962/22500 windows=35848/90000 examples_seen=35848/90000 tokens=7842628 train_loss=0.027826 train_token_accuracy=0.9927 eta_epoch=19:19 eta_total=51:25
+train progress: epoch=4/5 batch=9142/22500 windows=36568/90000 examples_seen=36568/90000 tokens=7994515 train_loss=0.028060 train_token_accuracy=0.9926 eta_epoch=19:03 eta_total=51:08
+train progress: epoch=4/5 batch=9323/22500 windows=37292/90000 examples_seen=37292/90000 tokens=8144793 train_loss=0.027989 train_token_accuracy=0.9927 eta_epoch=18:47 eta_total=50:51
+train progress: epoch=4/5 batch=9498/22500 windows=37992/90000 examples_seen=37992/90000 tokens=8298173 train_loss=0.028040 train_token_accuracy=0.9926 eta_epoch=18:32 eta_total=50:36
+train progress: epoch=4/5 batch=9673/22500 windows=38692/90000 examples_seen=38692/90000 tokens=8449694 train_loss=0.028039 train_token_accuracy=0.9926 eta_epoch=18:17 eta_total=50:21
+train progress: epoch=4/5 batch=9849/22500 windows=39396/90000 examples_seen=39396/90000 tokens=8600701 train_loss=0.027987 train_token_accuracy=0.9926 eta_epoch=18:02 eta_total=50:06
+train progress: epoch=4/5 batch=10026/22500 windows=40104/90000 examples_seen=40104/90000 tokens=8754470 train_loss=0.028019 train_token_accuracy=0.9926 eta_epoch=17:47 eta_total=49:51
+train progress: epoch=4/5 batch=10207/22500 windows=40828/90000 examples_seen=40828/90000 tokens=8908059 train_loss=0.028060 train_token_accuracy=0.9926 eta_epoch=17:31 eta_total=49:34
+train progress: epoch=4/5 batch=10389/22500 windows=41556/90000 examples_seen=41556/90000 tokens=9061155 train_loss=0.028097 train_token_accuracy=0.9926 eta_epoch=17:15 eta_total=49:17
+train progress: epoch=4/5 batch=10563/22500 windows=42252/90000 examples_seen=42252/90000 tokens=9217156 train_loss=0.028018 train_token_accuracy=0.9926 eta_epoch=17:00 eta_total=49:02
+train progress: epoch=4/5 batch=10740/22500 windows=42960/90000 examples_seen=42960/90000 tokens=9372637 train_loss=0.027972 train_token_accuracy=0.9926 eta_epoch=16:45 eta_total=48:47
+train progress: epoch=4/5 batch=10919/22500 windows=43676/90000 examples_seen=43676/90000 tokens=9530249 train_loss=0.027933 train_token_accuracy=0.9927 eta_epoch=16:29 eta_total=48:31
+train progress: epoch=4/5 batch=11092/22500 windows=44368/90000 examples_seen=44368/90000 tokens=9685633 train_loss=0.027913 train_token_accuracy=0.9927 eta_epoch=16:15 eta_total=48:17
+train progress: epoch=4/5 batch=11272/22500 windows=45088/90000 examples_seen=45088/90000 tokens=9839875 train_loss=0.027961 train_token_accuracy=0.9926 eta_epoch=15:59 eta_total=48:00
+train progress: epoch=4/5 batch=11446/22500 windows=45784/90000 examples_seen=45784/90000 tokens=9992890 train_loss=0.027992 train_token_accuracy=0.9926 eta_epoch=15:44 eta_total=47:46
+train progress: epoch=4/5 batch=11619/22500 windows=46476/90000 examples_seen=46476/90000 tokens=10145259 train_loss=0.027988 train_token_accuracy=0.9926 eta_epoch=15:30 eta_total=47:32
+train progress: epoch=4/5 batch=11792/22500 windows=47168/90000 examples_seen=47168/90000 tokens=10300285 train_loss=0.028000 train_token_accuracy=0.9926 eta_epoch=15:15 eta_total=47:18
+train progress: epoch=4/5 batch=11968/22500 windows=47872/90000 examples_seen=47872/90000 tokens=10454208 train_loss=0.027958 train_token_accuracy=0.9926 eta_epoch=15:00 eta_total=47:03
+train progress: epoch=4/5 batch=12152/22500 windows=48608/90000 examples_seen=48608/90000 tokens=10607733 train_loss=0.027951 train_token_accuracy=0.9927 eta_epoch=14:44 eta_total=46:46
+train progress: epoch=4/5 batch=12323/22500 windows=49292/90000 examples_seen=49292/90000 tokens=10763136 train_loss=0.027933 train_token_accuracy=0.9927 eta_epoch=14:30 eta_total=46:32
+train progress: epoch=4/5 batch=12505/22500 windows=50020/90000 examples_seen=50020/90000 tokens=10919274 train_loss=0.027929 train_token_accuracy=0.9927 eta_epoch=14:14 eta_total=46:15
+train progress: epoch=4/5 batch=12680/22500 windows=50720/90000 examples_seen=50720/90000 tokens=11076955 train_loss=0.027952 train_token_accuracy=0.9927 eta_epoch=13:59 eta_total=46:01
+train progress: epoch=4/5 batch=12858/22500 windows=51432/90000 examples_seen=51432/90000 tokens=11233263 train_loss=0.027888 train_token_accuracy=0.9927 eta_epoch=13:43 eta_total=45:45
+train progress: epoch=4/5 batch=13032/22500 windows=52128/90000 examples_seen=52128/90000 tokens=11388639 train_loss=0.028012 train_token_accuracy=0.9926 eta_epoch=13:29 eta_total=45:30
+train progress: epoch=4/5 batch=13212/22500 windows=52848/90000 examples_seen=52848/90000 tokens=11543115 train_loss=0.028038 train_token_accuracy=0.9926 eta_epoch=13:13 eta_total=45:14
+train progress: epoch=4/5 batch=13385/22500 windows=53540/90000 examples_seen=53540/90000 tokens=11693709 train_loss=0.028004 train_token_accuracy=0.9926 eta_epoch=12:59 eta_total=45:00
+train progress: epoch=4/5 batch=13555/22500 windows=54220/90000 examples_seen=54220/90000 tokens=11843219 train_loss=0.027956 train_token_accuracy=0.9926 eta_epoch=12:44 eta_total=44:47
+train progress: epoch=4/5 batch=13737/22500 windows=54948/90000 examples_seen=54948/90000 tokens=11995129 train_loss=0.027946 train_token_accuracy=0.9926 eta_epoch=12:28 eta_total=44:30
+train progress: epoch=4/5 batch=13913/22500 windows=55652/90000 examples_seen=55652/90000 tokens=12152114 train_loss=0.027940 train_token_accuracy=0.9926 eta_epoch=12:13 eta_total=44:15
+train progress: epoch=4/5 batch=14091/22500 windows=56364/90000 examples_seen=56364/90000 tokens=12305539 train_loss=0.028051 train_token_accuracy=0.9926 eta_epoch=11:58 eta_total=44:00
+train progress: epoch=4/5 batch=14269/22500 windows=57076/90000 examples_seen=57076/90000 tokens=12456672 train_loss=0.028171 train_token_accuracy=0.9926 eta_epoch=11:43 eta_total=43:44
+train progress: epoch=4/5 batch=14446/22500 windows=57784/90000 examples_seen=57784/90000 tokens=12614358 train_loss=0.028067 train_token_accuracy=0.9926 eta_epoch=11:28 eta_total=43:29
+train progress: epoch=4/5 batch=14623/22500 windows=58492/90000 examples_seen=58492/90000 tokens=12766506 train_loss=0.028064 train_token_accuracy=0.9926 eta_epoch=11:13 eta_total=43:14
+train progress: epoch=4/5 batch=14797/22500 windows=59188/90000 examples_seen=59188/90000 tokens=12924432 train_loss=0.027976 train_token_accuracy=0.9926 eta_epoch=10:58 eta_total=42:59
+train progress: epoch=4/5 batch=14968/22500 windows=59872/90000 examples_seen=59872/90000 tokens=13073366 train_loss=0.027955 train_token_accuracy=0.9926 eta_epoch=10:43 eta_total=42:46
+train progress: epoch=4/5 batch=15138/22500 windows=60552/90000 examples_seen=60552/90000 tokens=13224640 train_loss=0.028015 train_token_accuracy=0.9926 eta_epoch=10:29 eta_total=42:32
+train progress: epoch=4/5 batch=15314/22500 windows=61256/90000 examples_seen=61256/90000 tokens=13378983 train_loss=0.028079 train_token_accuracy=0.9926 eta_epoch=10:14 eta_total=42:17
+train progress: epoch=4/5 batch=15494/22500 windows=61976/90000 examples_seen=61976/90000 tokens=13531801 train_loss=0.028179 train_token_accuracy=0.9926 eta_epoch=09:59 eta_total=42:01
+train progress: epoch=4/5 batch=15675/22500 windows=62700/90000 examples_seen=62700/90000 tokens=13684519 train_loss=0.028218 train_token_accuracy=0.9926 eta_epoch=09:43 eta_total=41:45
+train progress: epoch=4/5 batch=15846/22500 windows=63384/90000 examples_seen=63384/90000 tokens=13843572 train_loss=0.028225 train_token_accuracy=0.9926 eta_epoch=09:29 eta_total=41:31
+train progress: epoch=4/5 batch=16023/22500 windows=64092/90000 examples_seen=64092/90000 tokens=13997626 train_loss=0.028232 train_token_accuracy=0.9926 eta_epoch=09:13 eta_total=41:16
+train progress: epoch=4/5 batch=16198/22500 windows=64792/90000 examples_seen=64792/90000 tokens=14151722 train_loss=0.028185 train_token_accuracy=0.9926 eta_epoch=08:58 eta_total=41:01
+train progress: epoch=4/5 batch=16375/22500 windows=65500/90000 examples_seen=65500/90000 tokens=14306572 train_loss=0.028158 train_token_accuracy=0.9926 eta_epoch=08:43 eta_total=40:46
+train progress: epoch=4/5 batch=16552/22500 windows=66208/90000 examples_seen=66208/90000 tokens=14461455 train_loss=0.028164 train_token_accuracy=0.9926 eta_epoch=08:28 eta_total=40:30
+train progress: epoch=4/5 batch=16728/22500 windows=66912/90000 examples_seen=66912/90000 tokens=14614251 train_loss=0.028252 train_token_accuracy=0.9926 eta_epoch=08:13 eta_total=40:16
+train progress: epoch=4/5 batch=16898/22500 windows=67592/90000 examples_seen=67592/90000 tokens=14768028 train_loss=0.028278 train_token_accuracy=0.9926 eta_epoch=07:59 eta_total=40:02
+train progress: epoch=4/5 batch=17076/22500 windows=68304/90000 examples_seen=68304/90000 tokens=14920926 train_loss=0.028247 train_token_accuracy=0.9926 eta_epoch=07:44 eta_total=39:46
+train progress: epoch=4/5 batch=17257/22500 windows=69028/90000 examples_seen=69028/90000 tokens=15078089 train_loss=0.028241 train_token_accuracy=0.9926 eta_epoch=07:28 eta_total=39:30
+train progress: epoch=4/5 batch=17433/22500 windows=69732/90000 examples_seen=69732/90000 tokens=15231854 train_loss=0.028239 train_token_accuracy=0.9926 eta_epoch=07:13 eta_total=39:15
+train progress: epoch=4/5 batch=17609/22500 windows=70436/90000 examples_seen=70436/90000 tokens=15384075 train_loss=0.028308 train_token_accuracy=0.9926 eta_epoch=06:58 eta_total=39:00
+train progress: epoch=4/5 batch=17790/22500 windows=71160/90000 examples_seen=71160/90000 tokens=15540323 train_loss=0.028292 train_token_accuracy=0.9926 eta_epoch=06:42 eta_total=38:44
+train progress: epoch=4/5 batch=17961/22500 windows=71844/90000 examples_seen=71844/90000 tokens=15696343 train_loss=0.028253 train_token_accuracy=0.9926 eta_epoch=06:28 eta_total=38:30
+train progress: epoch=4/5 batch=18141/22500 windows=72564/90000 examples_seen=72564/90000 tokens=15851227 train_loss=0.028236 train_token_accuracy=0.9926 eta_epoch=06:12 eta_total=38:15
+train progress: epoch=4/5 batch=18322/22500 windows=73288/90000 examples_seen=73288/90000 tokens=16006564 train_loss=0.028256 train_token_accuracy=0.9926 eta_epoch=05:57 eta_total=37:59
+train progress: epoch=4/5 batch=18502/22500 windows=74008/90000 examples_seen=74008/90000 tokens=16157649 train_loss=0.028228 train_token_accuracy=0.9926 eta_epoch=05:41 eta_total=37:43
+train progress: epoch=4/5 batch=18675/22500 windows=74700/90000 examples_seen=74700/90000 tokens=16306353 train_loss=0.028288 train_token_accuracy=0.9926 eta_epoch=05:27 eta_total=37:28
+train progress: epoch=4/5 batch=18852/22500 windows=75408/90000 examples_seen=75408/90000 tokens=16461854 train_loss=0.028244 train_token_accuracy=0.9926 eta_epoch=05:12 eta_total=37:13
+train progress: epoch=4/5 batch=19031/22500 windows=76124/90000 examples_seen=76124/90000 tokens=16614292 train_loss=0.028192 train_token_accuracy=0.9926 eta_epoch=04:56 eta_total=36:58
+train progress: epoch=4/5 batch=19211/22500 windows=76844/90000 examples_seen=76844/90000 tokens=16769541 train_loss=0.028177 train_token_accuracy=0.9926 eta_epoch=04:41 eta_total=36:42
+train progress: epoch=4/5 batch=19395/22500 windows=77580/90000 examples_seen=77580/90000 tokens=16926945 train_loss=0.028172 train_token_accuracy=0.9926 eta_epoch=04:25 eta_total=36:25
+train progress: epoch=4/5 batch=19567/22500 windows=78268/90000 examples_seen=78268/90000 tokens=17084657 train_loss=0.028132 train_token_accuracy=0.9926 eta_epoch=04:10 eta_total=36:11
+train progress: epoch=4/5 batch=19744/22500 windows=78976/90000 examples_seen=78976/90000 tokens=17239419 train_loss=0.028179 train_token_accuracy=0.9926 eta_epoch=03:55 eta_total=35:56
+train progress: epoch=4/5 batch=19917/22500 windows=79668/90000 examples_seen=79668/90000 tokens=17394855 train_loss=0.028191 train_token_accuracy=0.9926 eta_epoch=03:41 eta_total=35:42
+train progress: epoch=4/5 batch=20088/22500 windows=80352/90000 examples_seen=80352/90000 tokens=17550380 train_loss=0.028166 train_token_accuracy=0.9926 eta_epoch=03:26 eta_total=35:28
+train progress: epoch=4/5 batch=20269/22500 windows=81076/90000 examples_seen=81076/90000 tokens=17704982 train_loss=0.028211 train_token_accuracy=0.9926 eta_epoch=03:10 eta_total=35:12
+train progress: epoch=4/5 batch=20451/22500 windows=81804/90000 examples_seen=81804/90000 tokens=17863160 train_loss=0.028202 train_token_accuracy=0.9926 eta_epoch=02:55 eta_total=34:55
+train progress: epoch=4/5 batch=20630/22500 windows=82520/90000 examples_seen=82520/90000 tokens=18013896 train_loss=0.028201 train_token_accuracy=0.9926 eta_epoch=02:40 eta_total=34:40
+train progress: epoch=4/5 batch=20805/22500 windows=83220/90000 examples_seen=83220/90000 tokens=18163272 train_loss=0.028166 train_token_accuracy=0.9926 eta_epoch=02:25 eta_total=34:25
+train progress: epoch=4/5 batch=20984/22500 windows=83936/90000 examples_seen=83936/90000 tokens=18311604 train_loss=0.028141 train_token_accuracy=0.9926 eta_epoch=02:09 eta_total=34:09
+train progress: epoch=4/5 batch=21160/22500 windows=84640/90000 examples_seen=84640/90000 tokens=18465201 train_loss=0.028108 train_token_accuracy=0.9926 eta_epoch=01:54 eta_total=33:54
+train progress: epoch=4/5 batch=21334/22500 windows=85336/90000 examples_seen=85336/90000 tokens=18616488 train_loss=0.028098 train_token_accuracy=0.9926 eta_epoch=01:40 eta_total=33:40
+train progress: epoch=4/5 batch=21507/22500 windows=86028/90000 examples_seen=86028/90000 tokens=18771046 train_loss=0.028078 train_token_accuracy=0.9926 eta_epoch=01:25 eta_total=33:25
+train progress: epoch=4/5 batch=21680/22500 windows=86720/90000 examples_seen=86720/90000 tokens=18926746 train_loss=0.028131 train_token_accuracy=0.9926 eta_epoch=01:10 eta_total=33:11
+train progress: epoch=4/5 batch=21856/22500 windows=87424/90000 examples_seen=87424/90000 tokens=19080165 train_loss=0.028179 train_token_accuracy=0.9926 eta_epoch=00:55 eta_total=32:56
+train progress: epoch=4/5 batch=22040/22500 windows=88160/90000 examples_seen=88160/90000 tokens=19233565 train_loss=0.028246 train_token_accuracy=0.9926 eta_epoch=00:39 eta_total=32:40
+train progress: epoch=4/5 batch=22220/22500 windows=88880/90000 examples_seen=88880/90000 tokens=19387656 train_loss=0.028256 train_token_accuracy=0.9926 eta_epoch=00:24 eta_total=32:24
+train progress: epoch=4/5 batch=22396/22500 windows=89584/90000 examples_seen=89584/90000 tokens=19540568 train_loss=0.028221 train_token_accuracy=0.9926 eta_epoch=00:09 eta_total=32:09
+train progress: epoch=4/5 batch=22500/22500 windows=90000/90000 examples_seen=90000/90000 tokens=19632019 train_loss=0.028206 train_token_accuracy=0.9926 eta_epoch=00:00 eta_total=32:00
+epoch 4/5: train_loss=0.028206 val_loss=0.036133 val_token_accuracy=0.9907 optimizer_steps=22500
+train progress: epoch=5/5 batch=177/22500 windows=708/90000 examples_seen=708/90000 tokens=151450 train_loss=0.022778 train_token_accuracy=0.9934 eta_epoch=31:32 eta_total=31:32
+train progress: epoch=5/5 batch=342/22500 windows=1368/90000 examples_seen=1368/90000 tokens=301665 train_loss=0.023601 train_token_accuracy=0.9936 eta_epoch=32:24 eta_total=32:24
+train progress: epoch=5/5 batch=512/22500 windows=2048/90000 examples_seen=2048/90000 tokens=457628 train_loss=0.022563 train_token_accuracy=0.9939 eta_epoch=32:13 eta_total=32:13
+train progress: epoch=5/5 batch=689/22500 windows=2756/90000 examples_seen=2756/90000 tokens=613934 train_loss=0.022816 train_token_accuracy=0.9938 eta_epoch=31:42 eta_total=31:42
+train progress: epoch=5/5 batch=862/22500 windows=3448/90000 examples_seen=3448/90000 tokens=765735 train_loss=0.023009 train_token_accuracy=0.9938 eta_epoch=31:25 eta_total=31:25
+train progress: epoch=5/5 batch=1042/22500 windows=4168/90000 examples_seen=4168/90000 tokens=917112 train_loss=0.022861 train_token_accuracy=0.9938 eta_epoch=30:57 eta_total=30:57
+train progress: epoch=5/5 batch=1222/22500 windows=4888/90000 examples_seen=4888/90000 tokens=1072091 train_loss=0.024682 train_token_accuracy=0.9934 eta_epoch=30:32 eta_total=30:32
+train progress: epoch=5/5 batch=1402/22500 windows=5608/90000 examples_seen=5608/90000 tokens=1228642 train_loss=0.023819 train_token_accuracy=0.9936 eta_epoch=30:09 eta_total=30:09
+train progress: epoch=5/5 batch=1581/22500 windows=6324/90000 examples_seen=6324/90000 tokens=1380817 train_loss=0.024369 train_token_accuracy=0.9936 eta_epoch=29:50 eta_total=29:50
+train progress: epoch=5/5 batch=1755/22500 windows=7020/90000 examples_seen=7020/90000 tokens=1534485 train_loss=0.024867 train_token_accuracy=0.9936 eta_epoch=29:37 eta_total=29:37
+train progress: epoch=5/5 batch=1929/22500 windows=7716/90000 examples_seen=7716/90000 tokens=1690180 train_loss=0.024806 train_token_accuracy=0.9936 eta_epoch=29:24 eta_total=29:24
+train progress: epoch=5/5 batch=2109/22500 windows=8436/90000 examples_seen=8436/90000 tokens=1847002 train_loss=0.024694 train_token_accuracy=0.9935 eta_epoch=29:05 eta_total=29:05
+train progress: epoch=5/5 batch=2280/22500 windows=9120/90000 examples_seen=9120/90000 tokens=2004265 train_loss=0.024590 train_token_accuracy=0.9935 eta_epoch=28:54 eta_total=28:54
+train progress: epoch=5/5 batch=2452/22500 windows=9808/90000 examples_seen=9808/90000 tokens=2155735 train_loss=0.024837 train_token_accuracy=0.9935 eta_epoch=28:42 eta_total=28:42
+train progress: epoch=5/5 batch=2623/22500 windows=10492/90000 examples_seen=10492/90000 tokens=2309373 train_loss=0.024895 train_token_accuracy=0.9934 eta_epoch=28:30 eta_total=28:30
+train progress: epoch=5/5 batch=2798/22500 windows=11192/90000 examples_seen=11192/90000 tokens=2460317 train_loss=0.024900 train_token_accuracy=0.9934 eta_epoch=28:15 eta_total=28:15
+train progress: epoch=5/5 batch=2978/22500 windows=11912/90000 examples_seen=11912/90000 tokens=2610575 train_loss=0.024908 train_token_accuracy=0.9933 eta_epoch=27:56 eta_total=27:56
+train progress: epoch=5/5 batch=3159/22500 windows=12636/90000 examples_seen=12636/90000 tokens=2761344 train_loss=0.024844 train_token_accuracy=0.9933 eta_epoch=27:38 eta_total=27:38
+train progress: epoch=5/5 batch=3335/22500 windows=13340/90000 examples_seen=13340/90000 tokens=2916309 train_loss=0.024893 train_token_accuracy=0.9933 eta_epoch=27:23 eta_total=27:23
+train progress: epoch=5/5 batch=3512/22500 windows=14048/90000 examples_seen=14048/90000 tokens=3067479 train_loss=0.024902 train_token_accuracy=0.9933 eta_epoch=27:07 eta_total=27:07
+train progress: epoch=5/5 batch=3689/22500 windows=14756/90000 examples_seen=14756/90000 tokens=3220156 train_loss=0.024997 train_token_accuracy=0.9933 eta_epoch=26:51 eta_total=26:51
+train progress: epoch=5/5 batch=3865/22500 windows=15460/90000 examples_seen=15460/90000 tokens=3372634 train_loss=0.025024 train_token_accuracy=0.9933 eta_epoch=26:36 eta_total=26:36
+train progress: epoch=5/5 batch=4042/22500 windows=16168/90000 examples_seen=16168/90000 tokens=3529527 train_loss=0.025136 train_token_accuracy=0.9933 eta_epoch=26:20 eta_total=26:20
+train progress: epoch=5/5 batch=4215/22500 windows=16860/90000 examples_seen=16860/90000 tokens=3686916 train_loss=0.025343 train_token_accuracy=0.9932 eta_epoch=26:06 eta_total=26:06
+train progress: epoch=5/5 batch=4388/22500 windows=17552/90000 examples_seen=17552/90000 tokens=3839119 train_loss=0.025332 train_token_accuracy=0.9932 eta_epoch=25:52 eta_total=25:52
+train progress: epoch=5/5 batch=4565/22500 windows=18260/90000 examples_seen=18260/90000 tokens=3988936 train_loss=0.025164 train_token_accuracy=0.9933 eta_epoch=25:37 eta_total=25:37
+train progress: epoch=5/5 batch=4742/22500 windows=18968/90000 examples_seen=18968/90000 tokens=4140750 train_loss=0.025373 train_token_accuracy=0.9932 eta_epoch=25:21 eta_total=25:21
+train progress: epoch=5/5 batch=4912/22500 windows=19648/90000 examples_seen=19648/90000 tokens=4295828 train_loss=0.025331 train_token_accuracy=0.9932 eta_epoch=25:08 eta_total=25:08
+train progress: epoch=5/5 batch=5088/22500 windows=20352/90000 examples_seen=20352/90000 tokens=4450226 train_loss=0.025363 train_token_accuracy=0.9932 eta_epoch=24:53 eta_total=24:53
+train progress: epoch=5/5 batch=5263/22500 windows=21052/90000 examples_seen=21052/90000 tokens=4604969 train_loss=0.025249 train_token_accuracy=0.9933 eta_epoch=24:38 eta_total=24:38
+train progress: epoch=5/5 batch=5439/22500 windows=21756/90000 examples_seen=21756/90000 tokens=4756556 train_loss=0.025494 train_token_accuracy=0.9932 eta_epoch=24:23 eta_total=24:23
+train progress: epoch=5/5 batch=5621/22500 windows=22484/90000 examples_seen=22484/90000 tokens=4909993 train_loss=0.025385 train_token_accuracy=0.9932 eta_epoch=24:06 eta_total=24:06
+train progress: epoch=5/5 batch=5798/22500 windows=23192/90000 examples_seen=23192/90000 tokens=5064172 train_loss=0.025348 train_token_accuracy=0.9933 eta_epoch=23:50 eta_total=23:50
+train progress: epoch=5/5 batch=5975/22500 windows=23900/90000 examples_seen=23900/90000 tokens=5220816 train_loss=0.025309 train_token_accuracy=0.9933 eta_epoch=23:35 eta_total=23:35
+train progress: epoch=5/5 batch=6146/22500 windows=24584/90000 examples_seen=24584/90000 tokens=5376772 train_loss=0.025286 train_token_accuracy=0.9933 eta_epoch=23:21 eta_total=23:21
+train progress: epoch=5/5 batch=6322/22500 windows=25288/90000 examples_seen=25288/90000 tokens=5528066 train_loss=0.025439 train_token_accuracy=0.9933 eta_epoch=23:06 eta_total=23:06
+train progress: epoch=5/5 batch=6493/22500 windows=25972/90000 examples_seen=25972/90000 tokens=5682476 train_loss=0.025541 train_token_accuracy=0.9932 eta_epoch=22:52 eta_total=22:52
+train progress: epoch=5/5 batch=6671/22500 windows=26684/90000 examples_seen=26684/90000 tokens=5834739 train_loss=0.025584 train_token_accuracy=0.9932 eta_epoch=22:37 eta_total=22:37
+train progress: epoch=5/5 batch=6844/22500 windows=27376/90000 examples_seen=27376/90000 tokens=5989591 train_loss=0.025711 train_token_accuracy=0.9932 eta_epoch=22:22 eta_total=22:22
+train progress: epoch=5/5 batch=7020/22500 windows=28080/90000 examples_seen=28080/90000 tokens=6145996 train_loss=0.025602 train_token_accuracy=0.9932 eta_epoch=22:07 eta_total=22:07
+train progress: epoch=5/5 batch=7196/22500 windows=28784/90000 examples_seen=28784/90000 tokens=6296513 train_loss=0.025834 train_token_accuracy=0.9932 eta_epoch=21:52 eta_total=21:52
+train progress: epoch=5/5 batch=7373/22500 windows=29492/90000 examples_seen=29492/90000 tokens=6453225 train_loss=0.025831 train_token_accuracy=0.9932 eta_epoch=21:36 eta_total=21:36
+train progress: epoch=5/5 batch=7554/22500 windows=30216/90000 examples_seen=30216/90000 tokens=6605015 train_loss=0.025922 train_token_accuracy=0.9932 eta_epoch=21:20 eta_total=21:20
+train progress: epoch=5/5 batch=7734/22500 windows=30936/90000 examples_seen=30936/90000 tokens=6755905 train_loss=0.026193 train_token_accuracy=0.9931 eta_epoch=21:04 eta_total=21:04
+train progress: epoch=5/5 batch=7908/22500 windows=31632/90000 examples_seen=31632/90000 tokens=6917223 train_loss=0.026188 train_token_accuracy=0.9931 eta_epoch=20:49 eta_total=20:49
+train progress: epoch=5/5 batch=8086/22500 windows=32344/90000 examples_seen=32344/90000 tokens=7072676 train_loss=0.026195 train_token_accuracy=0.9931 eta_epoch=20:34 eta_total=20:34
+train progress: epoch=5/5 batch=8263/22500 windows=33052/90000 examples_seen=33052/90000 tokens=7227188 train_loss=0.026680 train_token_accuracy=0.9931 eta_epoch=20:18 eta_total=20:18
+train progress: epoch=5/5 batch=8438/22500 windows=33752/90000 examples_seen=33752/90000 tokens=7378835 train_loss=0.026651 train_token_accuracy=0.9931 eta_epoch=20:04 eta_total=20:04
+train progress: epoch=5/5 batch=8623/22500 windows=34492/90000 examples_seen=34492/90000 tokens=7531470 train_loss=0.026546 train_token_accuracy=0.9931 eta_epoch=19:46 eta_total=19:46
+train progress: epoch=5/5 batch=8800/22500 windows=35200/90000 examples_seen=35200/90000 tokens=7684548 train_loss=0.026479 train_token_accuracy=0.9931 eta_epoch=19:31 eta_total=19:31
+train progress: epoch=5/5 batch=8981/22500 windows=35924/90000 examples_seen=35924/90000 tokens=7840832 train_loss=0.026634 train_token_accuracy=0.9931 eta_epoch=19:15 eta_total=19:15
+train progress: epoch=5/5 batch=9158/22500 windows=36632/90000 examples_seen=36632/90000 tokens=7994912 train_loss=0.026489 train_token_accuracy=0.9931 eta_epoch=19:00 eta_total=19:00
+train progress: epoch=5/5 batch=9334/22500 windows=37336/90000 examples_seen=37336/90000 tokens=8149139 train_loss=0.026548 train_token_accuracy=0.9931 eta_epoch=18:45 eta_total=18:45
+train progress: epoch=5/5 batch=9508/22500 windows=38032/90000 examples_seen=38032/90000 tokens=8305305 train_loss=0.026597 train_token_accuracy=0.9931 eta_epoch=18:30 eta_total=18:30
+train progress: epoch=5/5 batch=9690/22500 windows=38760/90000 examples_seen=38760/90000 tokens=8458132 train_loss=0.026571 train_token_accuracy=0.9931 eta_epoch=18:14 eta_total=18:14
+train progress: epoch=5/5 batch=9867/22500 windows=39468/90000 examples_seen=39468/90000 tokens=8614638 train_loss=0.026511 train_token_accuracy=0.9931 eta_epoch=17:59 eta_total=17:59
+train progress: epoch=5/5 batch=10042/22500 windows=40168/90000 examples_seen=40168/90000 tokens=8767628 train_loss=0.026532 train_token_accuracy=0.9931 eta_epoch=17:44 eta_total=17:44
+train progress: epoch=5/5 batch=10217/22500 windows=40868/90000 examples_seen=40868/90000 tokens=8919567 train_loss=0.026515 train_token_accuracy=0.9931 eta_epoch=17:29 eta_total=17:29
+train progress: epoch=5/5 batch=10395/22500 windows=41580/90000 examples_seen=41580/90000 tokens=9073802 train_loss=0.026542 train_token_accuracy=0.9931 eta_epoch=17:14 eta_total=17:14
+train progress: epoch=5/5 batch=10560/22500 windows=42240/90000 examples_seen=42240/90000 tokens=9227516 train_loss=0.026458 train_token_accuracy=0.9931 eta_epoch=17:01 eta_total=17:01
+train progress: epoch=5/5 batch=10737/22500 windows=42948/90000 examples_seen=42948/90000 tokens=9383114 train_loss=0.026488 train_token_accuracy=0.9931 eta_epoch=16:45 eta_total=16:45
+train progress: epoch=5/5 batch=10912/22500 windows=43648/90000 examples_seen=43648/90000 tokens=9534225 train_loss=0.026464 train_token_accuracy=0.9931 eta_epoch=16:31 eta_total=16:31
+train progress: epoch=5/5 batch=11087/22500 windows=44348/90000 examples_seen=44348/90000 tokens=9689086 train_loss=0.026432 train_token_accuracy=0.9931 eta_epoch=16:16 eta_total=16:16
+train progress: epoch=5/5 batch=11267/22500 windows=45068/90000 examples_seen=45068/90000 tokens=9839381 train_loss=0.026362 train_token_accuracy=0.9931 eta_epoch=16:00 eta_total=16:00
+train progress: epoch=5/5 batch=11445/22500 windows=45780/90000 examples_seen=45780/90000 tokens=9991947 train_loss=0.026450 train_token_accuracy=0.9931 eta_epoch=15:45 eta_total=15:45
+train progress: epoch=5/5 batch=11620/22500 windows=46480/90000 examples_seen=46480/90000 tokens=10147416 train_loss=0.026521 train_token_accuracy=0.9931 eta_epoch=15:30 eta_total=15:30
+train progress: epoch=5/5 batch=11795/22500 windows=47180/90000 examples_seen=47180/90000 tokens=10304202 train_loss=0.026521 train_token_accuracy=0.9931 eta_epoch=15:15 eta_total=15:15
+train progress: epoch=5/5 batch=11972/22500 windows=47888/90000 examples_seen=47888/90000 tokens=10451040 train_loss=0.026566 train_token_accuracy=0.9931 eta_epoch=15:00 eta_total=15:00
+train progress: epoch=5/5 batch=12150/22500 windows=48600/90000 examples_seen=48600/90000 tokens=10602438 train_loss=0.026600 train_token_accuracy=0.9931 eta_epoch=14:44 eta_total=14:44
+train progress: epoch=5/5 batch=12331/22500 windows=49324/90000 examples_seen=49324/90000 tokens=10754488 train_loss=0.026586 train_token_accuracy=0.9931 eta_epoch=14:29 eta_total=14:29
+train progress: epoch=5/5 batch=12502/22500 windows=50008/90000 examples_seen=50008/90000 tokens=10905932 train_loss=0.026592 train_token_accuracy=0.9931 eta_epoch=14:14 eta_total=14:14
+train progress: epoch=5/5 batch=12681/22500 windows=50724/90000 examples_seen=50724/90000 tokens=11063502 train_loss=0.026606 train_token_accuracy=0.9930 eta_epoch=13:59 eta_total=13:59
+train progress: epoch=5/5 batch=12858/22500 windows=51432/90000 examples_seen=51432/90000 tokens=11219435 train_loss=0.026632 train_token_accuracy=0.9930 eta_epoch=13:44 eta_total=13:44
+train progress: epoch=5/5 batch=13038/22500 windows=52152/90000 examples_seen=52152/90000 tokens=11373526 train_loss=0.026581 train_token_accuracy=0.9930 eta_epoch=13:28 eta_total=13:28
+train progress: epoch=5/5 batch=13220/22500 windows=52880/90000 examples_seen=52880/90000 tokens=11526444 train_loss=0.026605 train_token_accuracy=0.9930 eta_epoch=13:12 eta_total=13:12
+train progress: epoch=5/5 batch=13396/22500 windows=53584/90000 examples_seen=53584/90000 tokens=11684105 train_loss=0.026578 train_token_accuracy=0.9931 eta_epoch=12:57 eta_total=12:57
+train progress: epoch=5/5 batch=13574/22500 windows=54296/90000 examples_seen=54296/90000 tokens=11839862 train_loss=0.026578 train_token_accuracy=0.9931 eta_epoch=12:42 eta_total=12:42
+train progress: epoch=5/5 batch=13755/22500 windows=55020/90000 examples_seen=55020/90000 tokens=11992352 train_loss=0.026556 train_token_accuracy=0.9931 eta_epoch=12:26 eta_total=12:26
+train progress: epoch=5/5 batch=13930/22500 windows=55720/90000 examples_seen=55720/90000 tokens=12147405 train_loss=0.026513 train_token_accuracy=0.9931 eta_epoch=12:11 eta_total=12:11
+train progress: epoch=5/5 batch=14102/22500 windows=56408/90000 examples_seen=56408/90000 tokens=12302435 train_loss=0.026556 train_token_accuracy=0.9931 eta_epoch=11:57 eta_total=11:57
+train progress: epoch=5/5 batch=14282/22500 windows=57128/90000 examples_seen=57128/90000 tokens=12455041 train_loss=0.026674 train_token_accuracy=0.9930 eta_epoch=11:41 eta_total=11:41
+train progress: epoch=5/5 batch=14463/22500 windows=57852/90000 examples_seen=57852/90000 tokens=12612097 train_loss=0.026600 train_token_accuracy=0.9931 eta_epoch=11:26 eta_total=11:26
+train progress: epoch=5/5 batch=14643/22500 windows=58572/90000 examples_seen=58572/90000 tokens=12762964 train_loss=0.026590 train_token_accuracy=0.9931 eta_epoch=11:10 eta_total=11:10
+train progress: epoch=5/5 batch=14823/22500 windows=59292/90000 examples_seen=59292/90000 tokens=12918943 train_loss=0.026599 train_token_accuracy=0.9931 eta_epoch=10:55 eta_total=10:55
+train progress: epoch=5/5 batch=15002/22500 windows=60008/90000 examples_seen=60008/90000 tokens=13073177 train_loss=0.026629 train_token_accuracy=0.9930 eta_epoch=10:39 eta_total=10:39
+train progress: epoch=5/5 batch=15181/22500 windows=60724/90000 examples_seen=60724/90000 tokens=13231909 train_loss=0.026578 train_token_accuracy=0.9930 eta_epoch=10:24 eta_total=10:24
+train progress: epoch=5/5 batch=15364/22500 windows=61456/90000 examples_seen=61456/90000 tokens=13388714 train_loss=0.026575 train_token_accuracy=0.9930 eta_epoch=10:08 eta_total=10:08
+train progress: epoch=5/5 batch=15532/22500 windows=62128/90000 examples_seen=62128/90000 tokens=13541034 train_loss=0.026523 train_token_accuracy=0.9931 eta_epoch=09:54 eta_total=09:54
+train progress: epoch=5/5 batch=15704/22500 windows=62816/90000 examples_seen=62816/90000 tokens=13698531 train_loss=0.026497 train_token_accuracy=0.9931 eta_epoch=09:39 eta_total=09:39
+train progress: epoch=5/5 batch=15874/22500 windows=63496/90000 examples_seen=63496/90000 tokens=13852689 train_loss=0.026504 train_token_accuracy=0.9930 eta_epoch=09:25 eta_total=09:25
+train progress: epoch=5/5 batch=16048/22500 windows=64192/90000 examples_seen=64192/90000 tokens=14008698 train_loss=0.026493 train_token_accuracy=0.9930 eta_epoch=09:10 eta_total=09:10
+train progress: epoch=5/5 batch=16224/22500 windows=64896/90000 examples_seen=64896/90000 tokens=14167967 train_loss=0.026471 train_token_accuracy=0.9931 eta_epoch=08:55 eta_total=08:55
+train progress: epoch=5/5 batch=16404/22500 windows=65616/90000 examples_seen=65616/90000 tokens=14321368 train_loss=0.026437 train_token_accuracy=0.9931 eta_epoch=08:40 eta_total=08:40
+train progress: epoch=5/5 batch=16580/22500 windows=66320/90000 examples_seen=66320/90000 tokens=14472612 train_loss=0.026423 train_token_accuracy=0.9931 eta_epoch=08:25 eta_total=08:25
+train progress: epoch=5/5 batch=16763/22500 windows=67052/90000 examples_seen=67052/90000 tokens=14625258 train_loss=0.026412 train_token_accuracy=0.9931 eta_epoch=08:09 eta_total=08:09
+train progress: epoch=5/5 batch=16943/22500 windows=67772/90000 examples_seen=67772/90000 tokens=14781404 train_loss=0.026440 train_token_accuracy=0.9930 eta_epoch=07:54 eta_total=07:54
+train progress: epoch=5/5 batch=17123/22500 windows=68492/90000 examples_seen=68492/90000 tokens=14934307 train_loss=0.026484 train_token_accuracy=0.9930 eta_epoch=07:38 eta_total=07:38
+train progress: epoch=5/5 batch=17305/22500 windows=69220/90000 examples_seen=69220/90000 tokens=15090622 train_loss=0.026483 train_token_accuracy=0.9930 eta_epoch=07:23 eta_total=07:23
+train progress: epoch=5/5 batch=17479/22500 windows=69916/90000 examples_seen=69916/90000 tokens=15245375 train_loss=0.026462 train_token_accuracy=0.9930 eta_epoch=07:08 eta_total=07:08
+train progress: epoch=5/5 batch=17654/22500 windows=70616/90000 examples_seen=70616/90000 tokens=15398470 train_loss=0.026478 train_token_accuracy=0.9930 eta_epoch=06:53 eta_total=06:53
+train progress: epoch=5/5 batch=17828/22500 windows=71312/90000 examples_seen=71312/90000 tokens=15550224 train_loss=0.026486 train_token_accuracy=0.9930 eta_epoch=06:38 eta_total=06:38
+train progress: epoch=5/5 batch=18009/22500 windows=72036/90000 examples_seen=72036/90000 tokens=15706585 train_loss=0.026508 train_token_accuracy=0.9930 eta_epoch=06:23 eta_total=06:23
+train progress: epoch=5/5 batch=18184/22500 windows=72736/90000 examples_seen=72736/90000 tokens=15861303 train_loss=0.026488 train_token_accuracy=0.9930 eta_epoch=06:08 eta_total=06:08
+train progress: epoch=5/5 batch=18365/22500 windows=73460/90000 examples_seen=73460/90000 tokens=16016149 train_loss=0.026458 train_token_accuracy=0.9930 eta_epoch=05:52 eta_total=05:52
+train progress: epoch=5/5 batch=18540/22500 windows=74160/90000 examples_seen=74160/90000 tokens=16169218 train_loss=0.026449 train_token_accuracy=0.9930 eta_epoch=05:37 eta_total=05:37
+train progress: epoch=5/5 batch=18717/22500 windows=74868/90000 examples_seen=74868/90000 tokens=16319828 train_loss=0.026435 train_token_accuracy=0.9930 eta_epoch=05:22 eta_total=05:22
+train progress: epoch=5/5 batch=18893/22500 windows=75572/90000 examples_seen=75572/90000 tokens=16474833 train_loss=0.026407 train_token_accuracy=0.9930 eta_epoch=05:07 eta_total=05:07
+train progress: epoch=5/5 batch=19064/22500 windows=76256/90000 examples_seen=76256/90000 tokens=16631245 train_loss=0.026433 train_token_accuracy=0.9930 eta_epoch=04:53 eta_total=04:53
+train progress: epoch=5/5 batch=19241/22500 windows=76964/90000 examples_seen=76964/90000 tokens=16787934 train_loss=0.026417 train_token_accuracy=0.9930 eta_epoch=04:38 eta_total=04:38
+train progress: epoch=5/5 batch=19419/22500 windows=77676/90000 examples_seen=77676/90000 tokens=16943167 train_loss=0.026432 train_token_accuracy=0.9930 eta_epoch=04:23 eta_total=04:23
+train progress: epoch=5/5 batch=19597/22500 windows=78388/90000 examples_seen=78388/90000 tokens=17097792 train_loss=0.026513 train_token_accuracy=0.9930 eta_epoch=04:07 eta_total=04:07
+train progress: epoch=5/5 batch=19776/22500 windows=79104/90000 examples_seen=79104/90000 tokens=17249238 train_loss=0.026523 train_token_accuracy=0.9930 eta_epoch=03:52 eta_total=03:52
+train progress: epoch=5/5 batch=19953/22500 windows=79812/90000 examples_seen=79812/90000 tokens=17402912 train_loss=0.026515 train_token_accuracy=0.9930 eta_epoch=03:37 eta_total=03:37
+train progress: epoch=5/5 batch=20126/22500 windows=80504/90000 examples_seen=80504/90000 tokens=17554042 train_loss=0.026530 train_token_accuracy=0.9930 eta_epoch=03:22 eta_total=03:22
+train progress: epoch=5/5 batch=20303/22500 windows=81212/90000 examples_seen=81212/90000 tokens=17708385 train_loss=0.026540 train_token_accuracy=0.9930 eta_epoch=03:07 eta_total=03:07
+train progress: epoch=5/5 batch=20487/22500 windows=81948/90000 examples_seen=81948/90000 tokens=17862053 train_loss=0.026546 train_token_accuracy=0.9930 eta_epoch=02:51 eta_total=02:51
+train progress: epoch=5/5 batch=20657/22500 windows=82628/90000 examples_seen=82628/90000 tokens=18015453 train_loss=0.026490 train_token_accuracy=0.9930 eta_epoch=02:37 eta_total=02:37
+train progress: epoch=5/5 batch=20833/22500 windows=83332/90000 examples_seen=83332/90000 tokens=18169305 train_loss=0.026487 train_token_accuracy=0.9930 eta_epoch=02:22 eta_total=02:22
+train progress: epoch=5/5 batch=21008/22500 windows=84032/90000 examples_seen=84032/90000 tokens=18323640 train_loss=0.026448 train_token_accuracy=0.9930 eta_epoch=02:07 eta_total=02:07
+train progress: epoch=5/5 batch=21183/22500 windows=84732/90000 examples_seen=84732/90000 tokens=18480600 train_loss=0.026500 train_token_accuracy=0.9930 eta_epoch=01:52 eta_total=01:52
+train progress: epoch=5/5 batch=21359/22500 windows=85436/90000 examples_seen=85436/90000 tokens=18636086 train_loss=0.026473 train_token_accuracy=0.9930 eta_epoch=01:37 eta_total=01:37
+train progress: epoch=5/5 batch=21536/22500 windows=86144/90000 examples_seen=86144/90000 tokens=18790626 train_loss=0.026481 train_token_accuracy=0.9930 eta_epoch=01:22 eta_total=01:22
+train progress: epoch=5/5 batch=21714/22500 windows=86856/90000 examples_seen=86856/90000 tokens=18948430 train_loss=0.026469 train_token_accuracy=0.9930 eta_epoch=01:07 eta_total=01:07
+train progress: epoch=5/5 batch=21889/22500 windows=87556/90000 examples_seen=87556/90000 tokens=19107322 train_loss=0.026501 train_token_accuracy=0.9930 eta_epoch=00:52 eta_total=00:52
+train progress: epoch=5/5 batch=22060/22500 windows=88240/90000 examples_seen=88240/90000 tokens=19258540 train_loss=0.026530 train_token_accuracy=0.9930 eta_epoch=00:38 eta_total=00:38
+train progress: epoch=5/5 batch=22244/22500 windows=88976/90000 examples_seen=88976/90000 tokens=19414013 train_loss=0.026509 train_token_accuracy=0.9930 eta_epoch=00:22 eta_total=00:22
+train progress: epoch=5/5 batch=22426/22500 windows=89704/90000 examples_seen=89704/90000 tokens=19568535 train_loss=0.026491 train_token_accuracy=0.9930 eta_epoch=00:06 eta_total=00:06
+train progress: epoch=5/5 batch=22500/22500 windows=90000/90000 examples_seen=90000/90000 tokens=19632019 train_loss=0.026473 train_token_accuracy=0.9930 eta_epoch=00:00 eta_total=00:00
+epoch 5/5: train_loss=0.026473 val_loss=0.035554 val_token_accuracy=0.9915 optimizer_steps=22500
+finetune complete
+output_checkpoint: /workspace/ckpt
+best_epoch: 5 validation_loss: 0.035554
