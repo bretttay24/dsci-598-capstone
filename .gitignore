@@ -6,13 +6,6 @@ __pycache__/
 /.env
 notes/
 
-*.safetensors
-*.pt
-*.pth
-*.ckpt
-*.onnx
-*.gguf
-/models/**/*.bin
 scripts/hf_smoke_test.py
 models/references/
 .cache  
@@ -21,7 +14,14 @@ models/opf_pii_phi_v1/
 .env
 agent-file-memory/
 
-# Large data/prediction files (100+ MB), not stored in git; see README for how to regenerate them.
+# Large model/data/prediction files, not stored in git; see README for how to regenerate them.
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.gguf
+/models/**/*.bin
 /data/nvidia-nemotron-pii/train-00000-of-00001.parquet
 /data/nvidia-nemotron-pii/test-00000-of-00001.parquet
 /data/nvidia-nemotron-pii/fine-tuning-files/train.jsonl
