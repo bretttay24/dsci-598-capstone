@@ -3,6 +3,7 @@ __pycache__/
 .pytest_cache/
 .ruff_cache/
 .ipynb_checkpoints/
+/.env
 notes/
 
 *.safetensors
@@ -17,3 +18,5 @@ models/references/
 .cache  
 models/opf_pii_phi_v1/  
 .github/
+.env
+agent-file-memory/

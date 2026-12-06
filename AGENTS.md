@@ -62,6 +62,12 @@ The `documentation/` folder holds procedural how-to guides that I and others can
 | [converting-model-formats](documentation/converting-model-formats/README.md) | Converting checkpoints between opf and Transformers formats |
 | [opf-model-evaluation-with-runpod](documentation/opf-model-evaluation-with-runpod/README.md) | Scoring my model and OpenMed v2 on the test split with `opf eval` |
 
+## Presidio Integration
+
+Presidio originated at Microsoft and is now a community-owned project under [Data Privacy Stack](https://dataprivacystack.org/). Use the [current Presidio website](https://presidio.dataprivacystack.org/) and [upstream repository](https://github.com/data-privacy-stack/presidio), not the former Microsoft locations. The [project transition announcement](https://presidio.dataprivacystack.org/project_transition/) explains the change.
+
+Keep research, decisions, and references in the [Presidio integration notes](notes/presidio-integration-notes/README.md). Put future implementation code in `presidio-integration/`. My planned pipeline uses my native OPF checkpoint as its custom model alongside selected rule-based recognizers. Preserve my 55 entity labels. Running OPF alone is a wrapper check, not the final design.
+
 ## Model and Training Source
 
 The local copy of OpenAI Privacy Filter is in `models/references/privacy-filter-main/`. Treat this directory as the source of truth for the model's behavior, training workflow, supported labels, configuration, and output formats [5].
