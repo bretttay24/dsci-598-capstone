@@ -13,7 +13,7 @@ from presidio_analyzer import AnalyzerEngine, RecognizerRegistry, RecognizerResu
 from presidio_anonymizer import AnonymizerEngine
 from presidio_anonymizer.entities import OperatorConfig
 
-from .opf_recognizer import OpfRecognizer
+from opf_recognizer import OpfRecognizer
 
 _registry = RecognizerRegistry()
 # Only OpfRecognizer is registered, so Presidio's built-in recognizers (EMAIL_ADDRESS,

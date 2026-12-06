@@ -19,7 +19,7 @@ import time
 
 from agent_hooks import ALLOW, AgentContext, Decision, Transform, Verdict
 
-from .presidio_hooks_rehydrate import _insert_placeholders_in_content, _rehydrate_content
+from presidio_hooks_rehydrate import _insert_placeholders_in_content, _rehydrate_content
 
 
 class PresidioInputGuardHook:

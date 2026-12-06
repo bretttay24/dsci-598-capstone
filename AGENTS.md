@@ -66,7 +66,7 @@ The `documentation/` folder holds procedural how-to guides that I and others can
 
 Presidio originated at Microsoft and is now a community-owned project under [Data Privacy Stack](https://dataprivacystack.org/). Use the [current Presidio website](https://presidio.dataprivacystack.org/) and [upstream repository](https://github.com/data-privacy-stack/presidio), not the former Microsoft locations. The [project transition announcement](https://presidio.dataprivacystack.org/project_transition/) explains the change.
 
-Keep research, decisions, and references in the [Presidio integration notes](notes/presidio-integration-notes/README.md). Put future implementation code in `presidio-integration/`. My planned pipeline uses my native OPF checkpoint as its custom model alongside selected rule-based recognizers. Preserve my 55 entity labels. Running OPF alone is a wrapper check, not the final design.
+Keep research, decisions, and references in the [Presidio integration notes](notes/presidio-integration-notes/README.md). Put implementation code in `scripts/`, alongside `opf_recognizer.py` and the Agent Hooks scripts. My planned pipeline uses my native OPF checkpoint as its custom model alongside selected rule-based recognizers. Preserve my 55 entity labels. Running OPF alone is a wrapper check, not the final design.
 
 ## Model and Training Source
 

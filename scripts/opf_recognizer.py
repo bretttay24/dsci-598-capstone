@@ -8,7 +8,7 @@ from opf import OPF
 from presidio_analyzer import LocalRecognizer, RecognizerResult
 
 
-CHECKPOINT = Path(__file__).resolve().parents[2] / "models/opf_pii_phi_fine_tuned/opf-info/ckpt"
+CHECKPOINT = Path(__file__).resolve().parents[1] / "models/opf_pii_phi_fine_tuned/opf-info/ckpt"
 
 
 class OpfRecognizer(LocalRecognizer):
