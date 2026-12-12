@@ -15,7 +15,7 @@ Both formats hold exactly the same numbers. They differ in how the weights are n
 
 The project compares two models on the same test data, and each one starts in a different format.
 
-- **My fine-tuned model started in OPF format.** I trained it with `opf train`, as described in the [Runpod training guide](../opf-model-trianing-with-runpod/README.md). I converted the checkpoint to Transformers format but have not verified its predictions there. My reported test scores come from OPF.
+- **My fine-tuned model started in OPF format.** I trained it with `opf train`, as described in the [Runpod training guide](../opf-model-training-with-runpod/README.md). I converted the checkpoint to Transformers format but have not verified its predictions there. My reported test scores come from OPF.
 - **OpenMed v2 starts in Transformers format.** OpenMed publishes its model only in that format [3]. Converting it to opf format lets me score it with `opf eval`, the same tool and the same scoring rules I used for my own model. That keeps the comparison fair.
 
 ## How the Conversion Stays Exact
@@ -41,7 +41,7 @@ models/
     └── opf-info/ckpt/            <- opf format
 ```
 
-The large `.safetensors` weight files are not stored in git.
+The large `.safetensors` weight files are not stored in git. My fine-tuned model is on Hugging Face at [bretttay24/opf_pii_phi](https://huggingface.co/bretttay24/opf_pii_phi). The OPF checkpoint is at the top level, and the Transformers export is in the `transformers/` folder. OpenAI and OpenMed publish their own models on Hugging Face [2, 3]. My converted OpenMed weights are not published. I have not scored either model in Transformers format, neither my export nor OpenMed's published model. All my reported scores come from the opf checkpoints.
 
 ## How-To Guides
 

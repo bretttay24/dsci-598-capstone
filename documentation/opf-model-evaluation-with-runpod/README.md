@@ -37,13 +37,13 @@ Both models are scored the same way.
 
 ## What the Test Set Shows
 
-I used only the training split to fine-tune my model and [choose the checkpoint](../opf-model-trianing-with-runpod/04-train-with-tmux.md#2-start-the-full-training-run). OpenMed lists Nemotron-PII as a training source but does not say whether it used any records from the test split [2].
+I used only the training split to fine-tune my model and [choose the checkpoint](../opf-model-training-with-runpod/04-train-with-tmux.md#2-start-the-full-training-run). OpenMed lists Nemotron-PII as a training source but does not say whether it used any records from the test split [2].
 
 These scores measure performance on synthetic test records. They do not establish how either model performs on real personal or health information.
 
 ## How the Guides Fit Together
 
-The evaluation builds on two other guides. The pod setup comes from the [Runpod training guide](../opf-model-trianing-with-runpod/README.md), and OpenMed v2 has to pass through the [conversion guide](../converting-model-formats/README.md) before `opf eval` can read it. The steps below then score each model in turn.
+The evaluation builds on two other guides. The pod setup comes from the [Runpod training guide](../opf-model-training-with-runpod/README.md), and OpenMed v2 has to pass through the [conversion guide](../converting-model-formats/README.md) before `opf eval` can read it. The steps below then score each model in turn.
 
 | Path | Description |
 | --- | --- |

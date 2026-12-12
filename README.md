@@ -7,6 +7,17 @@ I fine-tuned [OpenAI Privacy Filter](https://huggingface.co/openai/privacy-filte
 > [!NOTE]
 > OpenMed's [Privacy Filter Nemotron v2](https://huggingface.co/OpenMed/privacy-filter-nemotron-v2), released under the [Apache 2.0 license](https://www.apache.org/licenses/LICENSE-2.0), inspired this project [3]. I fine-tuned OpenAI's base model and used OpenMed's model for comparison.
 
+## Model and Dataset on Hugging Face
+
+I published my fine-tuned model and my prepared data on Hugging Face.
+
+| Resource | Description |
+| --- | --- |
+| [bretttay24/opf_pii_phi](https://huggingface.co/bretttay24/opf_pii_phi) | My fine-tuned model in both OPF and Transformers formats |
+| [bretttay24/nemotron-pii-opf](https://huggingface.co/datasets/bretttay24/nemotron-pii-opf) | My converted training and test files and the label list |
+
+NVIDIA hosts the original Parquet files on its [Nemotron-PII dataset page](https://huggingface.co/datasets/nvidia/Nemotron-PII) [1]. My saved prediction files and my converted copy of OpenMed's weights are not published.
+
 ## Evaluation Results
 
 I evaluated my checkpoint and OpenMed's `privacy-filter-nemotron-v2` [3] on the same 100,000 synthetic test records using `opf eval` in typed mode. The table reports scores for spans, or stretches of text, where the category matters. Each model name links to its saved metrics.
@@ -28,7 +39,9 @@ I fine-tuned the model with `opf train` on Runpod. Of the 100,000 records in the
 
 ## Model Formats
 
-I converted OpenMed's published Transformers model to OPF so I could evaluate both checkpoints with the same tool. I also converted my fine-tuned OPF checkpoint to Hugging Face Transformers format. I have not verified predictions from my Transformers export. The scores above come from the OPF checkpoints.
+I converted OpenMed's published Transformers model to OPF so I could evaluate both checkpoints with the same tool. I also converted my fine-tuned OPF checkpoint to Hugging Face Transformers format.
+
+My [model repository](https://huggingface.co/bretttay24/opf_pii_phi) holds both formats. The OPF checkpoint is at the top level, and the Transformers export is in the `transformers/` folder. I have not scored either model in Transformers format, neither my export nor OpenMed's published model. The scores above come from the OPF checkpoints.
 
 ## Repository Guide
 
@@ -37,9 +50,13 @@ I converted OpenMed's published Transformers model to OPF so I could evaluate bo
 | [Data exploration notebook](data-exploration-nvidia-nemotron-pii.ipynb) | Explore the source records and their annotations. |
 | [Data preparation walkthrough](data/scripts/explanation-of-prepare-nemotron-to-opf-script.md) | Follow the conversion from Nemotron spans to OPF training examples. |
 | [Model overview](models/README.md) | Identify my checkpoint, the OpenAI base model, and the OpenMed comparison model. |
-| [Runpod training guide](documentation/opf-model-trianing-with-runpod/README.md) | Follow the setup, training run, and checkpoint download. |
+| [Runpod training guide](documentation/opf-model-training-with-runpod/README.md) | Follow the setup, training run, and checkpoint download. |
 | [Checkpoint conversion guide](documentation/converting-model-formats/README.md) | See how I converted between OPF and Transformers formats. |
 | [Runpod evaluation guide](documentation/opf-model-evaluation-with-runpod/README.md) | Follow the evaluation procedure and locate the outputs from each run. |
+
+## License
+
+I release this repository under the [Apache 2.0 license](LICENSE), the same license as OpenAI's base model.
 
 ## References
 

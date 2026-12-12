@@ -10,8 +10,8 @@ Nemotron-PII contains synthetic text labeled for personally identifiable informa
 | --- | --- |
 | [prepare_nemotron_opf.py](prepare_nemotron_opf.py) | Converts the source records and builds the category list. |
 | [../nvidia-nemotron-pii/README.md](../nvidia-nemotron-pii/README.md) | Describes the source dataset and its fields. |
-| [../nvidia-nemotron-pii/fine-tuning-files/train.jsonl](../nvidia-nemotron-pii/fine-tuning-files/train.jsonl) | Converted records from the source train split. |
-| [../nvidia-nemotron-pii/fine-tuning-files/test.jsonl](../nvidia-nemotron-pii/fine-tuning-files/test.jsonl) | Converted records from the source test split. |
+| [train.jsonl](https://huggingface.co/datasets/bretttay24/nemotron-pii-opf/blob/main/data/train.jsonl) | Converted records from the source train split, published on my Hugging Face dataset page. |
+| [test.jsonl](https://huggingface.co/datasets/bretttay24/nemotron-pii-opf/blob/main/data/test.jsonl) | Converted records from the source test split, published on my Hugging Face dataset page. |
 | [../nvidia-nemotron-pii/fine-tuning-files/label_space.json](../nvidia-nemotron-pii/fine-tuning-files/label_space.json) | The ordered list of categories found in both splits combined. |
 
 The local source files are listed below. The script can also read multiple matching files for each split.
@@ -36,7 +36,7 @@ The script separates reading, conversion, and writing into small functions. [3]
 
 ## What Is a Span?
 
-A span marks a piece of text by its character positions. Here is the full sentence from [line 74,950 of the converted training file](../nvidia-nemotron-pii/fine-tuning-files/train.jsonl#L74950).
+A span marks a piece of text by its character positions. Here is the full sentence from line 74,950 of [train.jsonl](https://huggingface.co/datasets/bretttay24/nemotron-pii-opf/blob/main/data/train.jsonl).
 
 > Saba's blood type is B positive.
 

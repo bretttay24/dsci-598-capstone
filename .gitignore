@@ -14,7 +14,7 @@ models/opf_pii_phi_v1/
 .env
 agent-file-memory/
 
-# Large model/data/prediction files, not stored in git; see README for how to regenerate them.
+# Large model/data/prediction files, not stored in git; see README for where they are on Hugging Face.
 *.safetensors
 *.pt
 *.pth
@@ -28,3 +28,4 @@ agent-file-memory/
 /data/nvidia-nemotron-pii/fine-tuning-files/test.jsonl
 /models/opf_pii_phi_fine_tuned/opf-info/opf-eval-v2/v2_predictions.jsonl
 /models/privacy-filter-nemotron-v2/opf-info/eval_openmed/openmed_predictions.jsonl
+hf_setup/

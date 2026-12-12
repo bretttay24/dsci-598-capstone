@@ -12,7 +12,7 @@ Like my own checkpoint, it has no `viterbi_calibration.json` file. Both models a
 
 ## 1. Copy the Checkpoint to the Pod
 
-Copy the checkpoint folder to `/workspace/openmed_ckpt/` on the pod. I use the same method as for the data files in [Step 3 of the training guide](../opf-model-trianing-with-runpod/03-setup-and-smoke-test.md#4-add-the-fine-tuning-files). The weights file is about 2.8 gigabytes (GB), so the copy takes a while.
+Copy the checkpoint folder to `/workspace/openmed_ckpt/` on the pod. I use the same method as for the data files in [Step 3 of the training guide](../opf-model-training-with-runpod/03-setup-and-smoke-test.md#4-add-the-fine-tuning-files). The weights file is about 2.8 gigabytes (GB), so the copy takes a while.
 
 Then check the file size on the pod.
 
@@ -52,7 +52,7 @@ Right after the conversion, I scored the converted model on the first 500 test e
 
 ## 5. Copy the Results
 
-Copy the four files from `/workspace/eval_openmed/` to `models/privacy-filter-nemotron-v2/opf-info/eval_openmed/` on your computer. Verify the copies before you [stop the pod](../opf-model-trianing-with-runpod/04-train-with-tmux.md#6-stop-the-pod-or-evaluate-the-model).
+Copy the four files from `/workspace/eval_openmed/` to `models/privacy-filter-nemotron-v2/opf-info/eval_openmed/` on your computer. Verify the copies before you [stop the pod](../opf-model-training-with-runpod/04-train-with-tmux.md#6-stop-the-pod-or-evaluate-the-model).
 
 ## Results
 
