@@ -1,4 +1,4 @@
-## Technical Challenge: Fine-Tuning and Evaluating on a Rented GPU
+# Technical Challenge: Fine-Tuning and Evaluating on a Rented GPU
 
 **Challenge.** Fine-tuning OpenAI Privacy Filter (OPF) took research to set up. Fine-tuning changes every weight in the model, so it needs a graphics processing unit (GPU) with a lot of memory. My fine-tuning data, which I converted from NVIDIA's Nemotron-PII dataset, has a [training file](https://huggingface.co/datasets/bretttay24/nemotron-pii-opf/blob/main/data/train.jsonl) and a [test file](https://huggingface.co/datasets/bretttay24/nemotron-pii-opf/blob/main/data/test.jsonl) with 100,000 records each. Training and evaluating on that much data was more than my computer could handle.
 

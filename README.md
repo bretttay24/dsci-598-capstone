@@ -53,6 +53,7 @@ My [model repository](https://huggingface.co/bretttay24/opf_pii_phi) holds both 
 | [Runpod training guide](documentation/opf-model-training-with-runpod/README.md) | Follow the setup, training run, and checkpoint download. |
 | [Checkpoint conversion guide](documentation/converting-model-formats/README.md) | See how I converted between OPF and Transformers formats. |
 | [Runpod evaluation guide](documentation/opf-model-evaluation-with-runpod/README.md) | Follow the evaluation procedure and locate the outputs from each run. |
+| [Technical challenges](documentation/challenges/README.md) | Read short write-ups of problems I ran into and how I resolved them. |
 
 ## License
 

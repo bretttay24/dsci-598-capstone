@@ -1,4 +1,4 @@
-## Technical Challenge: Converting OpenMed's Model
+# Technical Challenge: Converting OpenMed's Model
 
 **Challenge.** I wanted to score my fine-tuned model and OpenMed v2 with the same tool and the same scoring rules. OpenAI's `opf eval` command only reads OpenAI Privacy Filter (OPF) format, but OpenMed publishes its model only in Hugging Face Transformers format. Both formats hold the same weights, but they name, group, and store them differently. OpenMed's file also stores one small group of weights, called attention sinks, in different units than Transformers normally expects.
 

@@ -1,8 +1,8 @@
-## Technical Challenge: Converting the Training Data
+# Technical Challenge: Converting the Training Data
 
 **Challenge.** NVIDIA publishes Nemotron-PII as Parquet files, but OpenAI Privacy Filter (OPF) trains and evaluates on JSON Lines (JSONL) files, which store one record per line [1, 2]. The two formats also name their fields differently. Nemotron-PII calls the list of entities `spans` and names each entity's type `label`. OPF expects that list to be called `label` and each type to be called `category`.
 
-**Resolution.** I used AI to help me write a conversion script that reads each Parquet record and writes it as one line of JSONL. It keeps the document text and the `start` and `end` position of every entity, and only renames the fields. It also checks every span and stops if a position falls outside the text. All 200,000 records passed. I published the converted files on Hugging Face.
+**Resolution.** I used AI to help me write a conversion script that reads each Parquet record and writes it as one line of JSONL. It keeps the document text and the `start` and `end` position of every entity. It renames the fields and leaves out the columns OPF does not use, such as `uid` and `locale`. It also checks every span and stops if a position falls outside the text. All 200,000 records passed. I published the converted files on Hugging Face.
 
 Here is a short example record before and after conversion.
 

@@ -61,6 +61,7 @@ The `documentation/` folder holds procedural how-to guides that I and others can
 | [opf-model-training-with-runpod](documentation/opf-model-training-with-runpod/README.md) | Fine-tuning the model with `opf train` on a rented Runpod graphics processing unit |
 | [converting-model-formats](documentation/converting-model-formats/README.md) | Converting checkpoints between opf and Transformers formats |
 | [opf-model-evaluation-with-runpod](documentation/opf-model-evaluation-with-runpod/README.md) | Scoring my model and OpenMed v2 on the test split with `opf eval` |
+| [challenges](documentation/challenges/README.md) | Short write-ups of technical challenges and how I resolved them |
 
 ## Presidio Integration
 
