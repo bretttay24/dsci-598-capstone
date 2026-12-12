@@ -28,6 +28,7 @@ I converted the Nemotron-PII data into my [Hugging Face dataset](https://hugging
 
 | Path | Description |
 | --- | --- |
+| [Comparison notebook](opf-model-eval-comparison.ipynb) | Full results, including recall by category |
 | [Data overview](data/README.md) | How I converted the data and where each file lives |
 | [Model overview](models/README.md) | My model, OpenAI's base model, and OpenMed's model |
 
@@ -38,10 +39,19 @@ I load my model from its OPF checkpoint and wrap it as a Presidio recognizer.
 | Path | Description |
 | --- | --- |
 | [opf_recognizer.py](scripts/opf_recognizer.py) | The recognizer code |
+| [Presidio demo notebook](presidio_and_presidio_opf.ipynb) | Presidio with and without my model |
+| [Overlapping identification](documentation/challenges/overlapping-identification.ipynb) | What happens when my model and Presidio label the same text |
 
 ## Phase 3: Keep Personal Data Out of Agent Conversations
 
-I wrote three sample filters that run my model and Presidio inside an agent built with Microsoft Agent Framework.
+I wrote three sample filters that run my model and Presidio inside an agent built with Microsoft Agent Framework. Each filter masks personal data at a different point in the agent's run.
+
+| Path | Description |
+| --- | --- |
+| [presidio_hooks_anonymize.py](scripts/presidio_hooks_anonymize.py) | Masks personal data before the model call and does not restore it |
+| [presidio_hooks_rehydrate.py](scripts/presidio_hooks_rehydrate.py) | Masks personal data before the model call and restores it in the reply |
+| [presidio_hooks_input_guard.py](scripts/presidio_hooks_input_guard.py) | Masks personal data as soon as the request comes in and restores it in the reply |
+| [Agent Hooks demo notebook](presidio_hooks_microsoft_agent_framework.ipynb) | All three filters running on a demo agent, with traces |
 
 ## Key Notebooks
 
