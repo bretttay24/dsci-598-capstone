@@ -56,7 +56,7 @@ My [model repository](https://huggingface.co/bretttay24/opf_pii_phi) holds both 
 
 ## License
 
-I release this repository under the [Apache 2.0 license](LICENSE), the same license as OpenAI's base model.
+I release my own code and documentation in this repository under the [Apache 2.0 license](LICENSE). Third-party files keep their own licenses. NVIDIA's [dataset card](data/nvidia-nemotron-pii/README.md) and my [label space](data/nvidia-nemotron-pii/fine-tuning-files/label_space.json), which is derived from NVIDIA's data, are under CC BY 4.0, OpenMed's [model card](models/privacy-filter-nemotron-v2/README.md) belongs to OpenMed, and the files in `models/base-privacy-filter/` come from OpenAI's [model repository](https://huggingface.co/openai/privacy-filter).
 
 ## References
 

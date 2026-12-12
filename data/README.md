@@ -6,7 +6,7 @@ This directory contains the project datasets and conversion script. It also link
 
 | Path | Description |
 | --- | --- |
-| [nvidia-nemotron-pii/](nvidia-nemotron-pii/README.md) | Contains the primary Nemotron-PII dataset. Its train and test splits are Parquet files with text and span annotations for Personally Identifiable Information (PII) and Protected Health Information (PHI). The `fine-tuning-files/` directory holds the converted files. |
+| [nvidia-nemotron-pii/](nvidia-nemotron-pii/README.md) | Contains the primary Nemotron-PII dataset. Its train and test splits are Parquet files with text and span annotations for Personally Identifiable Information (PII) and Protected Health Information (PHI). The Parquet files are not stored in git. You can download them from NVIDIA's [data folder](https://huggingface.co/datasets/nvidia/Nemotron-PII/tree/main/data). The `fine-tuning-files/` directory holds the converted files. |
 | [scripts/](scripts/prepare_nemotron_opf.py) | Contains the script that converts Nemotron Parquet files to the OpenAI Privacy Filter (OPF) training format. |
 | [data-exploration-nvidia-nemotron-pii.ipynb](../data-exploration-nvidia-nemotron-pii.ipynb) | Notebook for exploring the Nemotron dataset. |
 
