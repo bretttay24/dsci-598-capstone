@@ -13,36 +13,58 @@ Phases 2 and 3 are proof-of-concept demos. I have not scored them on a dataset, 
 > [!NOTE]
 > OpenMed's [Privacy Filter Nemotron v2](https://huggingface.co/OpenMed/privacy-filter-nemotron-v2) inspired this project [5]. I fine-tuned OpenAI's base model myself and used OpenMed's model for comparison.
 
+## Model and Dataset on Hugging Face
+
+I published the two main outputs of this project on Hugging Face. The model is the result of Phase 1 and the detector used in Phases 2 and 3. The dataset is the data I trained and evaluated it on. Both links below go to Hugging Face, not to files in this repository.
+
+| Hugging Face page | Description |
+| --- | --- |
+| [Model: bretttay24/opf_pii_phi](https://huggingface.co/bretttay24/opf_pii_phi) | My fine-tuned model. The OPF checkpoint is at the top level, and the Transformers export is in the `transformers/` folder. |
+| [Dataset: bretttay24/nemotron-pii-opf](https://huggingface.co/datasets/bretttay24/nemotron-pii-opf) | My converted Nemotron-PII training and test files, plus the list of 55 categories |
+
 ## Phase 1: Build the Model
 
-I converted the Nemotron-PII data to the format OPF trains on, fine-tuned OPF on a rented graphics processing unit (GPU), and kept the checkpoint with the lowest validation loss. I then scored my model and OpenMed v2 on the same 100,000 synthetic test records. My model had a span recall of 93.39% compared with 93.35% for OpenMed v2. OpenMed v2 had a higher span F1 score, 95.18% compared with 94.86%. These results come from synthetic text and may not carry over to real documents.
+I converted the Nemotron-PII data into my [Hugging Face dataset](https://huggingface.co/datasets/bretttay24/nemotron-pii-opf), fine-tuned OPF on a rented graphics processing unit (GPU), and published the result as my [Hugging Face model](https://huggingface.co/bretttay24/opf_pii_phi). I kept the checkpoint with the lowest validation loss. I then scored my model and OpenMed v2 on the same 100,000 synthetic test records. My model had a span recall of 93.39% compared with 93.35% for OpenMed v2. OpenMed v2 had a higher span F1 score, 95.18% compared with 94.86%. These results come from synthetic text and may not carry over to real documents.
 
 | Path | Description |
 | --- | --- |
-| [bretttay24/opf_pii_phi](https://huggingface.co/bretttay24/opf_pii_phi) | My fine-tuned model on Hugging Face, in OPF and Transformers formats |
-| [bretttay24/nemotron-pii-opf](https://huggingface.co/datasets/bretttay24/nemotron-pii-opf) | My converted training and test files on Hugging Face |
 | [Data overview](data/README.md) | How I converted the data and where each file lives |
-| [Runpod training guide](documentation/opf-model-training-with-runpod/README.md) | How I fine-tuned the model |
-| [Runpod evaluation guide](documentation/opf-model-evaluation-with-runpod/README.md) | How I scored both models |
-| [Comparison notebook](opf-model-eval-comparison.ipynb) | Full results, including recall by category |
 | [Model overview](models/README.md) | My model, OpenAI's base model, and OpenMed's model |
-| [Checkpoint conversion guide](documentation/converting-model-formats/README.md) | How I converted between OPF and Transformers formats |
 
 ## Phase 2: Add the Model to Presidio
 
+I load my model from its OPF checkpoint and wrap it as a Presidio recognizer.
+
 | Path | Description |
 | --- | --- |
-| [Presidio and OpfRecognizer](documentation/integrating-privacy-filter-with-presidio/presidio-concepts-and-opf-recognizer.md) | How my recognizer plugs the model into Presidio |
 | [opf_recognizer.py](scripts/opf_recognizer.py) | The recognizer code |
-| [Presidio demo notebook](presidio_and_presidio_opf.ipynb) | Presidio with and without my model |
-| [Overlapping identification](documentation/challenges/overlapping-identification.ipynb) | What happens when my model and Presidio label the same text |
 
 ## Phase 3: Keep Personal Data Out of Agent Conversations
 
-| Path | Description |
-| --- | --- |
-| [Presidio in Agent Hooks](documentation/integrating-presidio-to-agent-hooks/presidio-in-agent-hooks.md) | How the filter runs inside an agent and the three sample filters |
-| [Agent Hooks demo notebook](presidio_hooks_microsoft_agent_framework.ipynb) | The sample filters running on a demo agent |
+I wrote three sample filters that run my model and Presidio inside an agent built with Microsoft Agent Framework.
+
+## Key Notebooks
+
+| Path | Phase | Description |
+| --- | --- | --- |
+| [data-exploration-nvidia-nemotron-pii.ipynb](data-exploration-nvidia-nemotron-pii.ipynb) | 1 | Checks that my conversion preserved the records and labels, and explores the label counts |
+| [opf-fine-tuned-training.ipynb](opf-fine-tuned-training.ipynb) | 1 | Training and validation curves from my fine-tuning run |
+| [opf-model-eval-comparison.ipynb](opf-model-eval-comparison.ipynb) | 1 | Full comparison of my model and OpenMed v2, including recall by category |
+| [presidio_and_presidio_opf.ipynb](presidio_and_presidio_opf.ipynb) | 2 | Presidio with and without my model |
+| [overlapping-identification.ipynb](documentation/challenges/overlapping-identification.ipynb) | 2 | What happens when my model and Presidio label the same text |
+| [presidio_hooks_microsoft_agent_framework.ipynb](presidio_hooks_microsoft_agent_framework.ipynb) | 3 | The three sample filters running on a demo agent, with traces |
+
+## How-To Guides
+
+Each guide lives in its own folder under `documentation/` and explains what I did in enough detail to repeat it.
+
+| Path | Phase | Description |
+| --- | --- | --- |
+| [opf-model-training-with-runpod/](documentation/opf-model-training-with-runpod/README.md) | 1 | Fine-tune OPF on a rented GPU from Runpod |
+| [opf-model-evaluation-with-runpod/](documentation/opf-model-evaluation-with-runpod/README.md) | 1 | Score my model and OpenMed v2 with `opf eval` |
+| [converting-model-formats/](documentation/converting-model-formats/README.md) | 1 | Convert checkpoints between OPF and Transformers formats |
+| [integrating-privacy-filter-with-presidio/](documentation/integrating-privacy-filter-with-presidio/presidio-concepts-and-opf-recognizer.md) | 2 | Plug my model into Presidio as a recognizer |
+| [integrating-presidio-to-agent-hooks/](documentation/integrating-presidio-to-agent-hooks/presidio-in-agent-hooks.md) | 3 | Run the filter inside an agent with Agent Hooks |
 
 ## Technical Challenges
 
