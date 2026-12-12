@@ -6,12 +6,12 @@ I scored my fine-tuned model on all 100,000 examples in the test file. I used th
 
 ## Before You Start
 
-- The pod is running, the `opf` tool is installed, and the test file is in `/workspace/data/fine-tuning-files/`. Steps 1 to 3 of the [training guide](../opf-model-trianing-with-runpod/README.md) cover this.
+- The pod is running, the `opf` tool is installed, and the test file is in `/workspace/data/fine-tuning-files/`. Steps 1 to 3 of the [training guide](../opf-model-training-with-runpod/README.md) cover this.
 - The trained checkpoint is still in `/workspace/ckpt/` from the training run.
 
 ## 1. Start a tmux Session
 
-The full evaluation takes about half an hour. Running it inside a terminal multiplexer (tmux) session keeps it going if the connection to the pod drops. The [training guide](../opf-model-trianing-with-runpod/04-train-with-tmux.md#why-tmux-is-necessary) explains why.
+The full evaluation takes about half an hour. Running it inside a terminal multiplexer (tmux) session keeps it going if the connection to the pod drops. The [training guide](../opf-model-training-with-runpod/04-train-with-tmux.md#why-tmux-is-necessary) explains why.
 
 I closed the training session and started a fresh one.
 
@@ -66,7 +66,7 @@ Copy the four files from `/workspace/eval/` to `models/opf_pii_phi_fine_tuned/op
 | Path | Description |
 | --- | --- |
 | [v2_metrics.json](../../models/opf_pii_phi_fine_tuned/opf-info/opf-eval-v2/v2_metrics.json) | Saved evaluation scores |
-| [v2_predictions.jsonl](../../models/opf_pii_phi_fine_tuned/opf-info/opf-eval-v2/v2_predictions.jsonl) | Predicted spans for every test example |
+| `v2_predictions.jsonl` | Predicted spans for every test example. I keep this file locally because it is too large for git, and it is not published. |
 | [v2_timings.json](../../models/opf_pii_phi_fine_tuned/opf-info/opf-eval-v2/v2_timings.json) | Runtime and evaluation settings |
 | [v2_eval.log](../../models/opf_pii_phi_fine_tuned/opf-info/opf-eval-v2/v2_eval.log) | Full output, including scores by category |
 

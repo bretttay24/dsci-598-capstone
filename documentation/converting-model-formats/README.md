@@ -15,7 +15,7 @@ Both formats hold exactly the same numbers. They differ in how the weights are n
 
 The project compares two models on the same test data, and each one starts in a different format.
 
-- **My fine-tuned model started in OPF format.** I trained it with `opf train`, as described in the [Runpod training guide](../opf-model-trianing-with-runpod/README.md). I converted the checkpoint to Transformers format but have not verified its predictions there. My reported test scores come from OPF.
+- **My fine-tuned model started in OPF format.** I trained it with `opf train`, as described in the [Runpod training guide](../opf-model-training-with-runpod/README.md). I converted the checkpoint to Transformers format but have not verified its predictions there. My reported test scores come from OPF.
 - **OpenMed v2 starts in Transformers format.** OpenMed publishes its model only in that format [3]. Converting it to opf format lets me score it with `opf eval`, the same tool and the same scoring rules I used for my own model. That keeps the comparison fair.
 
 ## How the Conversion Stays Exact
@@ -26,7 +26,7 @@ The forward script applies the rules. The reverse script undoes them and then ru
 
 ## Where the Models Live
 
-Each model folder keeps its two formats side by side.
+This is how I set up the models on my computer. Each model folder keeps its two formats side by side.
 
 ```text
 models/
@@ -41,7 +41,15 @@ models/
     └── opf-info/ckpt/            <- opf format
 ```
 
-The large `.safetensors` weight files are not stored in git.
+The weight files, named `model.safetensors`, are about 2.8 gigabytes (GB) each. That is too large to store in this GitHub repository, so these folders on GitHub hold only smaller files, such as configuration files, tokenizers, and evaluation results. The full models are on Hugging Face.
+
+| Hugging Face page | Local folder | Description |
+| --- | --- | --- |
+| [openai/privacy-filter](https://huggingface.co/openai/privacy-filter) | `models/base-privacy-filter/` | OpenAI's base model. The Transformers files are at the top level, and the opf files are in the [original/](https://huggingface.co/openai/privacy-filter/tree/main/original) folder [2]. |
+| [bretttay24/opf_pii_phi](https://huggingface.co/bretttay24/opf_pii_phi) | `models/opf_pii_phi_fine_tuned/` | My fine-tuned model. The [opf checkpoint](https://huggingface.co/bretttay24/opf_pii_phi/blob/main/model.safetensors) is at the top level, and the [Transformers export](https://huggingface.co/bretttay24/opf_pii_phi/tree/main/transformers) is in the `transformers/` folder. |
+| [OpenMed/privacy-filter-nemotron-v2](https://huggingface.co/OpenMed/privacy-filter-nemotron-v2) | `models/privacy-filter-nemotron-v2/` | OpenMed's model, published only in Transformers format [3]. I did not publish my converted opf copy. |
+
+I have not scored either model in Transformers format, neither my export nor OpenMed's published model. All my reported scores come from the opf checkpoints.
 
 ## How-To Guides
 

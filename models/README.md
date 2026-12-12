@@ -5,7 +5,7 @@ I used OpenAI Privacy Filter (OPF) to train my model and compare it with OpenMed
 | Path | Description |
 | --- | --- |
 | [base-privacy-filter/](base-privacy-filter/) | OpenAI's original model detects eight categories of sensitive information. OpenAI released it under the Apache 2.0 license [1]. |
-| [opf_pii_phi_fine_tuned/](opf_pii_phi_fine_tuned/) | My model. I fine-tuned OpenAI's base model on the Nemotron-PII training split using `opf train`. |
+| [opf_pii_phi_fine_tuned/](opf_pii_phi_fine_tuned/) | My model. I fine-tuned OpenAI's base model on the Nemotron-PII training split using `opf train`. The weights can be downloaded from my [Hugging Face model page](https://huggingface.co/bretttay24/opf_pii_phi). |
 | [privacy-filter-nemotron-v2/](privacy-filter-nemotron-v2/README.md) | OpenMed adapted OpenAI's model to detect 55 Nemotron categories and released it under the Apache 2.0 license [2]. |
 
 In both comparison folders, `hf/` holds the configuration and tokenizer files for Hugging Face Transformers. `opf-info/` holds the model checkpoint and files from my OPF runs, including logs and evaluation results.

@@ -22,7 +22,7 @@ I adapted the base model from 8 categories to the 55 entity categories in my pre
 ├── documentation/
 │   ├── converting-model-formats/
 │   ├── opf-model-evaluation-with-runpod/
-│   └── opf-model-trianing-with-runpod/
+│   └── opf-model-training-with-runpod/
 ├── models/
 │   ├── base-privacy-filter/
 │   │   └── original/
@@ -50,7 +50,7 @@ Each model can be stored in two formats. The Hugging Face Transformers format is
 - `models/base-privacy-filter/` is OpenAI's base model from Hugging Face, kept for reference [6]. The Transformers files are at the top of the folder and the opf files are in `original/`. Having both formats of one model is how the conversion scripts in `scripts/` were proven exact.
 - `models/references/privacy-filter-main/` is OpenAI's Privacy Filter source code from GitHub. It holds no model weights. The Model and Training Source section below explains how to use it.
 - OpenMed v2's Transformers file stores its attention sinks in opf's base-2 units instead of the natural-log units Transformers expects. Use its converted opf checkpoint in `opf-info/ckpt/` for `opf eval`.
-- The large `.safetensors` weight files are not stored in git.
+- The large `.safetensors` weight files are not stored in git. My fine-tuned model is on Hugging Face at [bretttay24/opf_pii_phi](https://huggingface.co/bretttay24/opf_pii_phi), with the OPF checkpoint at the top level and the Transformers export in `transformers/`. My converted training and test JSONL files and `label_space.json` are at [bretttay24/nemotron-pii-opf](https://huggingface.co/datasets/bretttay24/nemotron-pii-opf). My converted OpenMed weights are not published.
 
 ## Documentation
 
@@ -58,9 +58,10 @@ The `documentation/` folder holds procedural how-to guides that I and others can
 
 | Path | Description |
 | --- | --- |
-| [opf-model-trianing-with-runpod](documentation/opf-model-trianing-with-runpod/README.md) | Fine-tuning the model with `opf train` on a rented Runpod graphics processing unit |
+| [opf-model-training-with-runpod](documentation/opf-model-training-with-runpod/README.md) | Fine-tuning the model with `opf train` on a rented Runpod graphics processing unit |
 | [converting-model-formats](documentation/converting-model-formats/README.md) | Converting checkpoints between opf and Transformers formats |
 | [opf-model-evaluation-with-runpod](documentation/opf-model-evaluation-with-runpod/README.md) | Scoring my model and OpenMed v2 on the test split with `opf eval` |
+| [challenges](documentation/challenges/README.md) | Short write-ups of technical challenges and how I resolved them |
 
 ## Presidio Integration
 

@@ -2,9 +2,6 @@
 
 This guide shows how I fine-tuned the OpenAI Privacy Filter (OPF) model on a rented cloud computer from Runpod. I controlled everything from Visual Studio Code (VS Code) on my own laptop. 
 
-> [!NOTE]
-> I used 90,000 training records to fine-tune the model and the remaining 10,000 training records to choose the checkpoint. I kept the test file separate for [evaluation](../opf-model-evaluation-with-runpod/README.md).
-
 ## What the Project Does
 
 OPF is an open model from OpenAI. It finds and masks personally identifiable information (PII) in text, such as names, email addresses, and phone numbers [1]. The model has 1.5 billion parameters in total, but only about 50 million of them are active for each piece of text it reads [1].
@@ -13,7 +10,7 @@ Fine-tuning means taking a model that is already trained and training it a littl
 
 ## Why a Cloud GPU
 
-A GPU is a processor built to do many math operations at the same time. Training a model needs a lot of that kind of math.
+A GPU is a processor built to do many math operations at the same time. Training a model needs a lot of that.
 
 My training file has 100,000 examples and my test file has another 100,000 examples. That is too much to train on a laptop in a reasonable time. Runpod rents GPUs by the second. I rented one NVIDIA A100 with 80 gigabytes (GB) of GPU memory for about $2.20 per hour.
 
@@ -50,15 +47,6 @@ Secure Shell (SSH) is the secure connection between the two machines. A pod is R
 | [04-train-with-tmux.md](04-train-with-tmux.md) | Run the full training inside a terminal multiplexer (tmux) session, monitor it, and copy the results to my computer |
 
 The screenshots live in the `images` folder next to these files.
-
-## Project Status
-
-- [x] Create a Runpod pod with an A100 GPU
-- [x] Connect VS Code to the pod
-- [x] Install OPF and run the smoke test
-- [x] Finish the full five-epoch training run
-- [x] Download the checkpoint with its [training summary](../../models/opf_pii_phi_fine_tuned/opf-info/ckpt/finetune_summary.json) and the [training log](../../models/opf_pii_phi_fine_tuned/opf-info/train.log)
-- [ ] Plot training and validation curves
 
 The evaluation of the trained model is tracked in the [evaluation guide](../opf-model-evaluation-with-runpod/README.md).
 
